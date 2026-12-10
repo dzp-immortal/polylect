@@ -1,0 +1,497 @@
+generated_by: scripts/sentences.py
+scenarios:
+- branches:
+  - gloss: 你要什么
+    hanzi: 侬要啥
+    id: turn-sc0001-01
+    kind: opening
+    roman: non iau sa
+  - gloss: 一杯四块
+    hanzi: 一杯四块
+    id: turn-sc0001-02
+    kind: new_response
+    roman: iq pe sy khue
+  can_do: 能点一杯饮料并确认价格
+  comprehension_answers:
+  - answer: 一杯果汁
+    id: cq-sc0001-01
+    question: 学习者要点啥？
+  - answer: 四块
+    id: cq-sc0001-02
+    question: 一杯几钿？
+  cycles:
+  - note: 带示范排练，允许提示
+    phase: rehearsal
+  - note: 撤支架正式任务，换新回应
+    phase: formal
+  - note: 对方追问或误解后完成修复
+    phase: repair
+  evaluation_conditions:
+    max_replays: 1
+    note: 输入理解与延迟测试均在无字幕、无示范条件下进行；条件逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  evidence_split:
+    interaction: RepairRespond：新回应与修复分支
+    note: 三类证据分开保存，不加权合成一个分数。
+    production: ScenarioTask：角色产出，人工 rubric
+    receptive: Comprehend：无字幕首答 + 揭示核对
+  exemplar_context:
+    action: 点一杯果汁
+    followup: 听到「一杯四块」后确认价格
+    polite: 点单前先回应「侬好」
+    target: 我要一杯果汁
+  id: sc0001
+  input_pack:
+    comprehension_questions:
+    - cq-sc0001-01
+    - cq-sc0001-02
+    dialogue_audio: null
+    repair_strategies:
+    - request_repeat
+    - confirm_price
+    response_branches:
+    - turn-sc0001-01
+    - turn-sc0001-02
+    transcript:
+    - hanzi: 侬好
+      roman: non hau
+      speaker: 对方
+    - hanzi: 我要一杯果汁
+      roman: ngu iau iq pe ku tseq
+      speaker: 学习者
+    - hanzi: 一杯四块
+      roman: iq pe sy khue
+      speaker: 对方
+    - hanzi: 谢谢侬
+      roman: zia zia non
+      speaker: 学习者
+  name: 点饮料
+  rubric:
+  - dimension: task_completion
+    weight: 0.4
+  - dimension: production_intelligibility
+    weight: 0.3
+  - dimension: fluency
+    weight: 0.2
+  - dimension: politeness
+    weight: 0.1
+  sentences:
+  - s0001
+  - s0002
+  - s0003
+  - s0004
+- branches:
+  - gloss: 你好
+    hanzi: 侬好
+    id: turn-sc0002-01
+    kind: opening
+    roman: non hau
+  - gloss: 他是老师
+    hanzi: 伊是老师
+    id: turn-sc0002-02
+    kind: new_response
+    roman: i zy lau sy
+  can_do: 能说名字和职业，并询问对方
+  comprehension_answers:
+  - answer: 王明
+    id: cq-sc0002-01
+    question: 学习者叫啥名字？
+  - answer: 司机
+    id: cq-sc0002-02
+    question: 学习者做啥工作？
+  cycles:
+  - note: 带示范排练，允许提示
+    phase: rehearsal
+  - note: 撤支架正式任务，换新回应
+    phase: formal
+  - note: 对方追问或误解后完成修复
+    phase: repair
+  evaluation_conditions:
+    max_replays: 1
+    note: 输入理解与延迟测试均在无字幕、无示范条件下进行；条件逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  evidence_split:
+    interaction: RepairRespond：新回应与修复分支
+    note: 三类证据分开保存，不加权合成一个分数。
+    production: ScenarioTask：角色产出，人工 rubric
+    receptive: Comprehend：无字幕首答 + 揭示核对
+  exemplar_context:
+    action: 说出名字和职业
+    followup: 对方认错职业时用「勿是」更正
+    polite: 先回应「侬好」再介绍自己
+    target: 我是王明
+  id: sc0002
+  input_pack:
+    comprehension_questions:
+    - cq-sc0002-01
+    - cq-sc0002-02
+    dialogue_audio: null
+    repair_strategies:
+    - confirm_identity
+    - ask_clarify
+    response_branches:
+    - turn-sc0002-01
+    - turn-sc0002-02
+    transcript:
+    - hanzi: 侬好
+      roman: non hau
+      speaker: 对方
+    - hanzi: 我是王明
+      roman: ngu zy waon min
+      speaker: 学习者
+    - hanzi: 伊是老师
+      roman: i zy lau sy
+      speaker: 对方
+    - hanzi: 勿是，我是司机
+      roman: veq zy ngu zy sy ci
+      speaker: 学习者
+  name: 自我介绍
+  rubric:
+  - dimension: task_completion
+    weight: 0.4
+  - dimension: production_intelligibility
+    weight: 0.3
+  - dimension: fluency
+    weight: 0.2
+  - dimension: politeness
+    weight: 0.1
+  sentences:
+  - s0005
+  - s0006
+  - s0007
+- branches:
+  - gloss: 在前边
+    hanzi: 勒前边
+    id: turn-sc0003-01
+    kind: new_response
+    roman: leq zi pi
+  - gloss: 没关系
+    hanzi: 勿要紧
+    id: turn-sc0003-02
+    kind: closing
+    roman: veq iau cin
+  can_do: 能问「X 在哪」并听懂方向
+  comprehension_answers:
+  - answer: 前边
+    id: cq-sc0003-01
+    question: 厕所在哪里？
+  - answer: 不用谢
+    id: cq-sc0003-02
+    question: 对方说「勿要紧」是啥意思？
+  cycles:
+  - note: 带示范排练，允许提示
+    phase: rehearsal
+  - note: 撤支架正式任务，换新回应
+    phase: formal
+  - note: 对方追问或误解后完成修复
+    phase: repair
+  evaluation_conditions:
+    max_replays: 1
+    note: 输入理解与延迟测试均在无字幕、无示范条件下进行；条件逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  evidence_split:
+    interaction: RepairRespond：新回应与修复分支
+    note: 三类证据分开保存，不加权合成一个分数。
+    production: ScenarioTask：角色产出，人工 rubric
+    receptive: Comprehend：无字幕首答 + 揭示核对
+  exemplar_context:
+    action: 问厕所并听懂方位
+    followup: 对方只说「勒前边」时复述方位确认
+    polite: 问路前加「请问」
+    target: 请问，厕所勒阿里
+  id: sc0003
+  input_pack:
+    comprehension_questions:
+    - cq-sc0003-01
+    - cq-sc0003-02
+    dialogue_audio: null
+    repair_strategies:
+    - request_repeat
+    - confirm_key_point
+    response_branches:
+    - turn-sc0003-01
+    - turn-sc0003-02
+    transcript:
+    - hanzi: 请问，厕所勒阿里
+      roman: tshin ven tshy su leq a li
+      speaker: 学习者
+    - hanzi: 勒前边
+      roman: leq zi pi
+      speaker: 对方
+    - hanzi: 谢谢侬
+      roman: zia zia non
+      speaker: 学习者
+    - hanzi: 勿要紧
+      roman: veq iau cin
+      speaker: 对方
+  name: 问路
+  rubric:
+  - dimension: task_completion
+    weight: 0.4
+  - dimension: production_intelligibility
+    weight: 0.3
+  - dimension: fluency
+    weight: 0.2
+  - dimension: politeness
+    weight: 0.1
+  sentences:
+  - s0008
+  - s0009
+  - s0010
+  - s0011
+- branches:
+  - gloss: 你要什么
+    hanzi: 侬要啥
+    id: turn-sc0004-01
+    kind: opening
+    roman: non iau sa
+  - gloss: 苹果三块
+    hanzi: 苹果三块
+    id: turn-sc0004-02
+    kind: new_response
+    roman: bin ku se khue
+  can_do: 能问价、说数量并道谢
+  comprehension_answers:
+  - answer: 三块
+    id: cq-sc0004-01
+    question: 苹果几钿？
+  - answer: 三个
+    id: cq-sc0004-02
+    question: 学习者买了几个苹果？
+  cycles:
+  - note: 带示范排练，允许提示
+    phase: rehearsal
+  - note: 撤支架正式任务，换新回应
+    phase: formal
+  - note: 对方追问或误解后完成修复
+    phase: repair
+  evaluation_conditions:
+    max_replays: 1
+    note: 输入理解与延迟测试均在无字幕、无示范条件下进行；条件逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  evidence_split:
+    interaction: RepairRespond：新回应与修复分支
+    note: 三类证据分开保存，不加权合成一个分数。
+    production: ScenarioTask：角色产出，人工 rubric
+    receptive: Comprehend：无字幕首答 + 揭示核对
+  exemplar_context:
+    action: 问苹果价并买三个
+    followup: 对方报价后说出数量
+    polite: 买完说「谢谢侬」
+    target: 苹果几钿
+  id: sc0004
+  input_pack:
+    comprehension_questions:
+    - cq-sc0004-01
+    - cq-sc0004-02
+    dialogue_audio: null
+    repair_strategies:
+    - confirm_price
+    - confirm_quantity
+    response_branches:
+    - turn-sc0004-01
+    - turn-sc0004-02
+    transcript:
+    - hanzi: 侬要啥
+      roman: non iau sa
+      speaker: 对方
+    - hanzi: 苹果几钿
+      roman: bin ku ci di
+      speaker: 学习者
+    - hanzi: 苹果三块
+      roman: bin ku se khue
+      speaker: 对方
+    - hanzi: 我要三个苹果，谢谢侬
+      roman: ngu iau se ku bin ku zia zia non
+      speaker: 学习者
+  name: 买东西
+  rubric:
+  - dimension: task_completion
+    weight: 0.4
+  - dimension: production_intelligibility
+    weight: 0.3
+  - dimension: fluency
+    weight: 0.2
+  - dimension: politeness
+    weight: 0.1
+  sentences:
+  - s0012
+  - s0013
+  - s0014
+- branches:
+  - gloss: 没关系
+    hanzi: 勿要紧
+    id: turn-sc0005-01
+    kind: new_response
+    roman: veq iau cin
+  - gloss: 不客气
+    hanzi: 勿客气
+    id: turn-sc0005-02
+    kind: closing
+    roman: veq khaq chi
+  can_do: 能在合适场合说谢谢、对勿起
+  comprehension_answers:
+  - answer: 迟到了
+    id: cq-sc0005-01
+    question: 学习者为啥说「对勿起」？
+  - answer: 接受了
+    id: cq-sc0005-02
+    question: 老师接受道歉了吗？
+  cycles:
+  - note: 带示范排练，允许提示
+    phase: rehearsal
+  - note: 撤支架正式任务，换新回应
+    phase: formal
+  - note: 对方追问或误解后完成修复
+    phase: repair
+  evaluation_conditions:
+    max_replays: 1
+    note: 输入理解与延迟测试均在无字幕、无示范条件下进行；条件逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  evidence_split:
+    interaction: RepairRespond：新回应与修复分支
+    note: 三类证据分开保存，不加权合成一个分数。
+    production: ScenarioTask：角色产出，人工 rubric
+    receptive: Comprehend：无字幕首答 + 揭示核对
+  exemplar_context:
+    action: 向老师道歉
+    followup: 对方说「勿要紧」后再道谢
+    polite: 道歉时带称呼
+    target: 老师，对勿起
+  id: sc0005
+  input_pack:
+    comprehension_questions:
+    - cq-sc0005-01
+    - cq-sc0005-02
+    dialogue_audio: null
+    repair_strategies:
+    - request_repeat
+    - ask_clarify
+    response_branches:
+    - turn-sc0005-01
+    - turn-sc0005-02
+    transcript:
+    - hanzi: 老师，对勿起
+      roman: lau sy te veq chi
+      speaker: 学习者
+    - hanzi: 勿要紧
+      roman: veq iau cin
+      speaker: 对方
+    - hanzi: 谢谢侬
+      roman: zia zia non
+      speaker: 学习者
+    - hanzi: 勿客气
+      roman: veq khaq chi
+      speaker: 对方
+  name: 道谢道歉
+  rubric:
+  - dimension: task_completion
+    weight: 0.4
+  - dimension: production_intelligibility
+    weight: 0.3
+  - dimension: fluency
+    weight: 0.2
+  - dimension: politeness
+    weight: 0.1
+  sentences:
+  - s0015
+  - s0016
+  - s0017
+- branches:
+  - gloss: 你慢走
+    hanzi: 侬慢走
+    id: turn-sc0006-01
+    kind: new_response
+    roman: non me tseu
+  - gloss: 明天见
+    hanzi: 明朝会
+    id: turn-sc0006-02
+    kind: closing
+    roman: min tsau we
+  can_do: 能约定下次见面并道别
+  comprehension_answers:
+  - answer: 明朝
+    id: cq-sc0006-01
+    question: 约好啥辰光再见面？
+  - answer: 走好，别着急
+    id: cq-sc0006-02
+    question: 对方说「侬慢走」是啥意思？
+  cycles:
+  - note: 带示范排练，允许提示
+    phase: rehearsal
+  - note: 撤支架正式任务，换新回应
+    phase: formal
+  - note: 对方追问或误解后完成修复
+    phase: repair
+  evaluation_conditions:
+    max_replays: 1
+    note: 输入理解与延迟测试均在无字幕、无示范条件下进行；条件逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  evidence_split:
+    interaction: RepairRespond：新回应与修复分支
+    note: 三类证据分开保存，不加权合成一个分数。
+    production: ScenarioTask：角色产出，人工 rubric
+    receptive: Comprehend：无字幕首答 + 揭示核对
+  exemplar_context:
+    action: 道别并约定明天见
+    followup: 对方说「侬慢走」后回应「明朝会」
+    polite: 道别时带称呼
+    target: 老师，再会
+  id: sc0006
+  input_pack:
+    comprehension_questions:
+    - cq-sc0006-01
+    - cq-sc0006-02
+    dialogue_audio: null
+    repair_strategies:
+    - confirm_next_meeting
+    - request_repeat
+    response_branches:
+    - turn-sc0006-01
+    - turn-sc0006-02
+    transcript:
+    - hanzi: 老师，再会
+      roman: lau sy tse we
+      speaker: 学习者
+    - hanzi: 侬慢走
+      roman: non me tseu
+      speaker: 对方
+    - hanzi: 明朝会
+      roman: min tsau we
+      speaker: 学习者
+    - hanzi: 明朝会
+      roman: min tsau we
+      speaker: 对方
+  name: 说再见
+  rubric:
+  - dimension: task_completion
+    weight: 0.4
+  - dimension: production_intelligibility
+    weight: 0.3
+  - dimension: fluency
+    weight: 0.2
+  - dimension: politeness
+    weight: 0.1
+  sentences:
+  - s0018
+  - s0019
+  - s0020
+schema_version: 1

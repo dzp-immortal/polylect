@@ -1,0 +1,417 @@
+generated_by: scripts/sentences.py
+schema_version: 1
+sentences:
+- audio: null
+  fills:
+    数量: 一杯
+    饮料: 果汁
+  frame: 我要{数量}{饮料}
+  gloss: 我想点一杯果汁
+  hanzi: 我要一杯果汁
+  hanzi_trad: 我要一杯果汁
+  id: s0001
+  items:
+  - w0253
+  - w0375
+  - w0203
+  - w0298
+  roman: ngu iau iq pe ku tseq
+  scenario: sc0001
+  slots:
+  - name: 数量
+    values:
+    - 一杯
+    - 两杯
+    - 三杯
+  - name: 饮料
+    values:
+    - 果汁
+    - 红酒
+    - 白酒
+- audio: null
+  fills:
+    饮料: 果汁
+  frame: '{饮料}几钿'
+  gloss: 果汁多少钱
+  hanzi: 果汁几钿
+  hanzi_trad: 果汁幾鈿
+  id: s0002
+  items:
+  - w0203
+  - w0298
+  roman: ku tseq ci di
+  scenario: sc0001
+  slots:
+  - name: 饮料
+    values:
+    - 果汁
+    - 红酒
+    - 白酒
+- audio: null
+  fills:
+    价钱: 四
+    数量: 一
+  frame: '{数量}杯{价钱}块'
+  gloss: 一杯四块
+  hanzi: 一杯四块
+  hanzi_trad: 一杯四塊
+  id: s0003
+  items:
+  - w0253
+  - w0375
+  - w0344
+  roman: iq pe sy khue
+  scenario: sc0001
+  slots:
+  - name: 数量
+    values:
+    - 一
+    - 两
+    - 三
+  - name: 价钱
+    values:
+    - 四
+    - 五
+    - 十
+- audio: null
+  fills: {}
+  frame: 勿要，谢谢侬
+  gloss: 不用了，谢谢
+  hanzi: 勿要，谢谢侬
+  hanzi_trad: 勿要謝謝儂
+  id: s0004
+  items:
+  - w0005
+  - w0235
+  - w0010
+  roman: veq iau zia zia non
+  scenario: sc0001
+  slots: []
+- audio: null
+  fills:
+    名字: 王明
+  frame: 我是{名字}
+  gloss: 我叫王明
+  hanzi: 我是王明
+  hanzi_trad: 我是王明
+  id: s0005
+  items:
+  - w0264
+  roman: ngu zy waon min
+  scenario: sc0002
+  slots:
+  - name: 名字
+    values:
+    - 王明
+    - 李明
+- audio: null
+  fills:
+    职业: 老师
+  frame: 我是{职业}
+  gloss: 我是老师
+  hanzi: 我是老师
+  hanzi_trad: 我是老師
+  id: s0006
+  items:
+  - w0264
+  - w0101
+  - w0102
+  roman: ngu zy lau sy
+  scenario: sc0002
+  slots:
+  - name: 职业
+    values:
+    - 老师
+    - 司机
+    - 护士
+- audio: null
+  fills:
+    职业: 司机
+  frame: 侬是{职业}伐
+  gloss: 你是司机吗
+  hanzi: 侬是司机伐
+  hanzi_trad: 儂是司機伐
+  id: s0007
+  items:
+  - w0010
+  - w0264
+  - w0109
+  - w0110
+  roman: non zy sy ci vaq
+  scenario: sc0002
+  slots:
+  - name: 职业
+    values:
+    - 司机
+    - 老师
+    - 护士
+- audio: null
+  fills:
+    地方: 厕所
+  frame: '{地方}勒阿里'
+  gloss: 厕所在哪里
+  hanzi: 厕所勒阿里
+  hanzi_trad: 廁所勒阿里
+  id: s0008
+  items:
+  - w0188
+  - w0189
+  - w0136
+  roman: tshy su leq a li
+  scenario: sc0003
+  slots:
+  - name: 地方
+    values:
+    - 厕所
+    - 车站
+    - 公园
+- audio: null
+  fills:
+    地方: 车站
+    方位: 前边
+  frame: '{地方}勒{方位}'
+  gloss: 车站在前边
+  hanzi: 车站勒前边
+  hanzi_trad: 車站勒前邊
+  id: s0009
+  items:
+  - w0180
+  - w0181
+  - w0140
+  - w0268
+  roman: tsho ze leq zi pi
+  scenario: sc0003
+  slots:
+  - name: 地方
+    values:
+    - 车站
+    - 公园
+    - 厕所
+  - name: 方位
+    values:
+    - 前边
+    - 对面
+    - 旁边
+- audio: null
+  fills:
+    地方: 公园
+    方位: 对面
+  frame: '{地方}勒{方位}，谢谢侬'
+  gloss: 公园在对面，谢谢
+  hanzi: 公园勒对面，谢谢侬
+  hanzi_trad: 公園勒對面謝謝儂
+  id: s0010
+  items:
+  - w0178
+  - w0179
+  - w0271
+  - w0269
+  - w0235
+  - w0010
+  roman: kon yoe leq te mi zia zia non
+  scenario: sc0003
+  slots:
+  - name: 地方
+    values:
+    - 公园
+    - 车站
+    - 厕所
+  - name: 方位
+    values:
+    - 对面
+    - 前边
+    - 旁边
+- audio: null
+  fills:
+    地方: 厕所
+  frame: 请问，{地方}勒阿里
+  gloss: 请问，厕所在哪里
+  hanzi: 请问，厕所勒阿里
+  hanzi_trad: 請問廁所勒阿里
+  id: s0011
+  items:
+  - w0394
+  - w0188
+  - w0189
+  - w0136
+  roman: tshin ven tshy su leq a li
+  scenario: sc0003
+  slots:
+  - name: 地方
+    values:
+    - 厕所
+    - 车站
+    - 公园
+- audio: null
+  fills:
+    东西: 苹果
+  frame: '{东西}几钿'
+  gloss: 苹果多少钱
+  hanzi: 苹果几钿
+  hanzi_trad: 蘋果幾鈿
+  id: s0012
+  items:
+  - w0202
+  - w0203
+  roman: bin ku ci di
+  scenario: sc0004
+  slots:
+  - name: 东西
+    values:
+    - 苹果
+    - 西瓜
+    - 面包
+- audio: null
+  fills:
+    东西: 苹果
+    数量: 三个
+  frame: 我要{数量}{东西}
+  gloss: 我要三个苹果
+  hanzi: 我要三个苹果
+  hanzi_trad: 我要三個蘋果
+  id: s0013
+  items:
+  - w0254
+  - w0202
+  - w0203
+  roman: ngu iau se ku bin ku
+  scenario: sc0004
+  slots:
+  - name: 数量
+    values:
+    - 一个
+    - 三个
+  - name: 东西
+    values:
+    - 苹果
+    - 西瓜
+    - 面包
+- audio: null
+  fills:
+    东西: 苹果
+    价钱: 三
+  frame: '{东西}{价钱}块'
+  gloss: 苹果三块
+  hanzi: 苹果三块
+  hanzi_trad: 蘋果三塊
+  id: s0014
+  items:
+  - w0202
+  - w0203
+  roman: bin ku se khue
+  scenario: sc0004
+  slots:
+  - name: 东西
+    values:
+    - 苹果
+    - 西瓜
+    - 面包
+  - name: 价钱
+    values:
+    - 三
+    - 四
+    - 十
+- audio: null
+  fills: {}
+  frame: 谢谢侬
+  gloss: 谢谢你
+  hanzi: 谢谢侬
+  hanzi_trad: 謝謝儂
+  id: s0015
+  items:
+  - w0235
+  - w0010
+  roman: zia zia non
+  scenario: sc0005
+  slots: []
+- audio: null
+  fills:
+    称呼: 老师
+  frame: '{称呼}，对勿起'
+  gloss: 老师，对不起
+  hanzi: 老师，对勿起
+  hanzi_trad: 老師對勿起
+  id: s0016
+  items:
+  - w0101
+  - w0102
+  - w0271
+  - w0005
+  - w0257
+  roman: lau sy te veq chi
+  scenario: sc0005
+  slots:
+  - name: 称呼
+    values:
+    - 老师
+    - 司机
+    - 护士
+- audio: null
+  fills:
+    称呼: 老师
+  frame: '{称呼}，麻烦侬'
+  gloss: 老师，麻烦你
+  hanzi: 老师，麻烦侬
+  hanzi_trad: 老師麻煩儂
+  id: s0017
+  items:
+  - w0101
+  - w0102
+  - w0238
+  - w0239
+  - w0010
+  roman: lau sy mo ve non
+  scenario: sc0005
+  slots:
+  - name: 称呼
+    values:
+    - 老师
+    - 司机
+    - 护士
+- audio: null
+  fills: {}
+  frame: 明朝会
+  gloss: 明天见
+  hanzi: 明朝会
+  hanzi_trad: 明朝會
+  id: s0018
+  items: []
+  roman: min tsau we
+  scenario: sc0006
+  slots: []
+- audio: null
+  fills:
+    称呼: 侬
+  frame: '{称呼}慢走'
+  gloss: 你慢走
+  hanzi: 侬慢走
+  hanzi_trad: 儂慢走
+  id: s0019
+  items:
+  - w0010
+  - w0226
+  roman: non me tseu
+  scenario: sc0006
+  slots:
+  - name: 称呼
+    values:
+    - 侬
+    - 老师
+- audio: null
+  fills:
+    称呼: 老师
+  frame: '{称呼}，再会'
+  gloss: 老师，再见
+  hanzi: 老师，再会
+  hanzi_trad: 老師再會
+  id: s0020
+  items:
+  - w0101
+  - w0102
+  roman: lau sy tse we
+  scenario: sc0006
+  slots:
+  - name: 称呼
+    values:
+    - 老师
+    - 司机

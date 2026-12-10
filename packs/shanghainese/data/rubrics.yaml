@@ -1,0 +1,531 @@
+generated_by: scripts/rubric.py
+rubrics:
+- can_do_rule:
+    kind: short_board
+    must_pass: task_completion
+    note: 任务未完成或关键内容不可懂即不通过；平均分不能抵消短板。Comprehend 与 RepairRespond 证据另列。
+  comprehensibility_scale:
+  - descriptor: 非常费力
+    level: 0
+  - descriptor: 费力
+    level: 1
+  - descriptor: 较轻松
+    level: 2
+  - descriptor: 轻松
+    level: 3
+  conditions:
+    max_replays: 1
+    note: 延迟迁移至少在无字幕、无示范、换载体条件下测一次；熟悉度、语速、重播次数、准备时间逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  dimensions:
+  - label: 任务完成
+    levels:
+    - descriptor: 未完成
+      level: 0
+    - descriptor: 完成部分信息
+      level: 1
+    - descriptor: 完成主要目的
+      level: 2
+    - descriptor: 完成且能应对新回应
+      level: 3
+    name: task_completion
+    weight: 0.4
+  - label: 产出可懂度
+    levels:
+    - descriptor: 关键内容无法转写或事实回答
+      level: 0
+    - descriptor: 只能恢复零散关键词，主要意图未恢复
+      level: 1
+    - descriptor: 主要内容可转写/回答，少量非关键遗漏
+      level: 2
+    - descriptor: 关键内容全部恢复，意图明确
+      level: 3
+    name: production_intelligibility
+    weight: 0.3
+  - label: 流利度
+    levels:
+    - descriptor: 无法成句
+      level: 0
+    - descriptor: 多次长停顿
+      level: 1
+    - descriptor: 有停顿但不影响任务
+      level: 2
+    - descriptor: 在目标时限内完成，修复不阻塞任务
+      level: 3
+    name: fluency
+    weight: 0.2
+  - label: 得体
+    levels:
+    - descriptor: 明显冒犯或错场合
+      level: 0
+    - descriptor: 基本礼貌但生硬
+      level: 1
+    - descriptor: 合适
+      level: 2
+    - descriptor: 自然，符合关系
+      level: 3
+    name: politeness
+    weight: 0.1
+  exemplars:
+  - kind: text
+    level: 0
+    text: 只说「果汁」，没有量词也没有价格确认。
+  - kind: text
+    level: 1
+    text: 说「一杯果汁」但听者只恢复「果汁」，价格没有确认。
+  - kind: text
+    level: 2
+    text: 说「我要一杯果汁」，价格复述后点头确认。
+  - kind: text
+    level: 3
+    text: 说「我要一杯果汁」；听到「一杯四块」后回答「好，谢谢侬」。
+  id: rb-drink-001
+  scenario: sc0001
+  separation:
+    comprehensibility: 听完后、看答案前的 0-3 费力评分；单独记录，不并入可懂度。
+    intelligibility: 听者实际恢复的转写或事实回答；按冻结的答案键判定，不用费力感替代。
+    note: 两者分别留证，也不与任务完成加权分合成一个分数。
+- can_do_rule:
+    kind: short_board
+    must_pass: task_completion
+    note: 任务未完成或关键内容不可懂即不通过；平均分不能抵消短板。Comprehend 与 RepairRespond 证据另列。
+  comprehensibility_scale:
+  - descriptor: 非常费力
+    level: 0
+  - descriptor: 费力
+    level: 1
+  - descriptor: 较轻松
+    level: 2
+  - descriptor: 轻松
+    level: 3
+  conditions:
+    max_replays: 1
+    note: 延迟迁移至少在无字幕、无示范、换载体条件下测一次；熟悉度、语速、重播次数、准备时间逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  dimensions:
+  - label: 任务完成
+    levels:
+    - descriptor: 未完成
+      level: 0
+    - descriptor: 完成部分信息
+      level: 1
+    - descriptor: 完成主要目的
+      level: 2
+    - descriptor: 完成且能应对新回应
+      level: 3
+    name: task_completion
+    weight: 0.4
+  - label: 产出可懂度
+    levels:
+    - descriptor: 关键内容无法转写或事实回答
+      level: 0
+    - descriptor: 只能恢复零散关键词，主要意图未恢复
+      level: 1
+    - descriptor: 主要内容可转写/回答，少量非关键遗漏
+      level: 2
+    - descriptor: 关键内容全部恢复，意图明确
+      level: 3
+    name: production_intelligibility
+    weight: 0.3
+  - label: 流利度
+    levels:
+    - descriptor: 无法成句
+      level: 0
+    - descriptor: 多次长停顿
+      level: 1
+    - descriptor: 有停顿但不影响任务
+      level: 2
+    - descriptor: 在目标时限内完成，修复不阻塞任务
+      level: 3
+    name: fluency
+    weight: 0.2
+  - label: 得体
+    levels:
+    - descriptor: 明显冒犯或错场合
+      level: 0
+    - descriptor: 基本礼貌但生硬
+      level: 1
+    - descriptor: 合适
+      level: 2
+    - descriptor: 自然，符合关系
+      level: 3
+    name: politeness
+    weight: 0.1
+  exemplars:
+  - kind: text
+    level: 0
+    text: 沉默或只说「王」。
+  - kind: text
+    level: 1
+    text: 说「王明」，职业没有说清。
+  - kind: text
+    level: 2
+    text: 说「我是王明，我是司机」，名字与职业都可恢复。
+  - kind: text
+    level: 3
+    text: 说「我是王明，我是司机」；对方认错时回答「勿是，我是司机」。
+  id: rb-intro-001
+  scenario: sc0002
+  separation:
+    comprehensibility: 听完后、看答案前的 0-3 费力评分；单独记录，不并入可懂度。
+    intelligibility: 听者实际恢复的转写或事实回答；按冻结的答案键判定，不用费力感替代。
+    note: 两者分别留证，也不与任务完成加权分合成一个分数。
+- can_do_rule:
+    kind: short_board
+    must_pass: task_completion
+    note: 任务未完成或关键内容不可懂即不通过；平均分不能抵消短板。Comprehend 与 RepairRespond 证据另列。
+  comprehensibility_scale:
+  - descriptor: 非常费力
+    level: 0
+  - descriptor: 费力
+    level: 1
+  - descriptor: 较轻松
+    level: 2
+  - descriptor: 轻松
+    level: 3
+  conditions:
+    max_replays: 1
+    note: 延迟迁移至少在无字幕、无示范、换载体条件下测一次；熟悉度、语速、重播次数、准备时间逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  dimensions:
+  - label: 任务完成
+    levels:
+    - descriptor: 未完成
+      level: 0
+    - descriptor: 完成部分信息
+      level: 1
+    - descriptor: 完成主要目的
+      level: 2
+    - descriptor: 完成且能应对新回应
+      level: 3
+    name: task_completion
+    weight: 0.4
+  - label: 产出可懂度
+    levels:
+    - descriptor: 关键内容无法转写或事实回答
+      level: 0
+    - descriptor: 只能恢复零散关键词，主要意图未恢复
+      level: 1
+    - descriptor: 主要内容可转写/回答，少量非关键遗漏
+      level: 2
+    - descriptor: 关键内容全部恢复，意图明确
+      level: 3
+    name: production_intelligibility
+    weight: 0.3
+  - label: 流利度
+    levels:
+    - descriptor: 无法成句
+      level: 0
+    - descriptor: 多次长停顿
+      level: 1
+    - descriptor: 有停顿但不影响任务
+      level: 2
+    - descriptor: 在目标时限内完成，修复不阻塞任务
+      level: 3
+    name: fluency
+    weight: 0.2
+  - label: 得体
+    levels:
+    - descriptor: 明显冒犯或错场合
+      level: 0
+    - descriptor: 基本礼貌但生硬
+      level: 1
+    - descriptor: 合适
+      level: 2
+    - descriptor: 自然，符合关系
+      level: 3
+    name: politeness
+    weight: 0.1
+  exemplars:
+  - kind: text
+    level: 0
+    text: 只说「厕所」，没有问句。
+  - kind: text
+    level: 1
+    text: 说「厕所勒阿里」，但听者需要重复两遍才恢复。
+  - kind: text
+    level: 2
+    text: 说「请问，厕所勒阿里」，方向「前边」复述正确。
+  - kind: text
+    level: 3
+    text: 问路后复述「勒前边」，并追问「是前边伐」确认。
+  id: rb-directions-001
+  scenario: sc0003
+  separation:
+    comprehensibility: 听完后、看答案前的 0-3 费力评分；单独记录，不并入可懂度。
+    intelligibility: 听者实际恢复的转写或事实回答；按冻结的答案键判定，不用费力感替代。
+    note: 两者分别留证，也不与任务完成加权分合成一个分数。
+- can_do_rule:
+    kind: short_board
+    must_pass: task_completion
+    note: 任务未完成或关键内容不可懂即不通过；平均分不能抵消短板。Comprehend 与 RepairRespond 证据另列。
+  comprehensibility_scale:
+  - descriptor: 非常费力
+    level: 0
+  - descriptor: 费力
+    level: 1
+  - descriptor: 较轻松
+    level: 2
+  - descriptor: 轻松
+    level: 3
+  conditions:
+    max_replays: 1
+    note: 延迟迁移至少在无字幕、无示范、换载体条件下测一次；熟悉度、语速、重播次数、准备时间逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  dimensions:
+  - label: 任务完成
+    levels:
+    - descriptor: 未完成
+      level: 0
+    - descriptor: 完成部分信息
+      level: 1
+    - descriptor: 完成主要目的
+      level: 2
+    - descriptor: 完成且能应对新回应
+      level: 3
+    name: task_completion
+    weight: 0.4
+  - label: 产出可懂度
+    levels:
+    - descriptor: 关键内容无法转写或事实回答
+      level: 0
+    - descriptor: 只能恢复零散关键词，主要意图未恢复
+      level: 1
+    - descriptor: 主要内容可转写/回答，少量非关键遗漏
+      level: 2
+    - descriptor: 关键内容全部恢复，意图明确
+      level: 3
+    name: production_intelligibility
+    weight: 0.3
+  - label: 流利度
+    levels:
+    - descriptor: 无法成句
+      level: 0
+    - descriptor: 多次长停顿
+      level: 1
+    - descriptor: 有停顿但不影响任务
+      level: 2
+    - descriptor: 在目标时限内完成，修复不阻塞任务
+      level: 3
+    name: fluency
+    weight: 0.2
+  - label: 得体
+    levels:
+    - descriptor: 明显冒犯或错场合
+      level: 0
+    - descriptor: 基本礼貌但生硬
+      level: 1
+    - descriptor: 合适
+      level: 2
+    - descriptor: 自然，符合关系
+      level: 3
+    name: politeness
+    weight: 0.1
+  exemplars:
+  - kind: text
+    level: 0
+    text: 只说「苹果」，没有问价也没有数量。
+  - kind: text
+    level: 1
+    text: 问「苹果几钿」，但数量说不清。
+  - kind: text
+    level: 2
+    text: 问价后说「我要三个苹果」，价格复述正确。
+  - kind: text
+    level: 3
+    text: 问价、说数量，并回答「好，三个苹果，谢谢侬」。
+  id: rb-shopping-001
+  scenario: sc0004
+  separation:
+    comprehensibility: 听完后、看答案前的 0-3 费力评分；单独记录，不并入可懂度。
+    intelligibility: 听者实际恢复的转写或事实回答；按冻结的答案键判定，不用费力感替代。
+    note: 两者分别留证，也不与任务完成加权分合成一个分数。
+- can_do_rule:
+    kind: short_board
+    must_pass: task_completion
+    note: 任务未完成或关键内容不可懂即不通过；平均分不能抵消短板。Comprehend 与 RepairRespond 证据另列。
+  comprehensibility_scale:
+  - descriptor: 非常费力
+    level: 0
+  - descriptor: 费力
+    level: 1
+  - descriptor: 较轻松
+    level: 2
+  - descriptor: 轻松
+    level: 3
+  conditions:
+    max_replays: 1
+    note: 延迟迁移至少在无字幕、无示范、换载体条件下测一次；熟悉度、语速、重播次数、准备时间逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  dimensions:
+  - label: 任务完成
+    levels:
+    - descriptor: 未完成
+      level: 0
+    - descriptor: 完成部分信息
+      level: 1
+    - descriptor: 完成主要目的
+      level: 2
+    - descriptor: 完成且能应对新回应
+      level: 3
+    name: task_completion
+    weight: 0.4
+  - label: 产出可懂度
+    levels:
+    - descriptor: 关键内容无法转写或事实回答
+      level: 0
+    - descriptor: 只能恢复零散关键词，主要意图未恢复
+      level: 1
+    - descriptor: 主要内容可转写/回答，少量非关键遗漏
+      level: 2
+    - descriptor: 关键内容全部恢复，意图明确
+      level: 3
+    name: production_intelligibility
+    weight: 0.3
+  - label: 流利度
+    levels:
+    - descriptor: 无法成句
+      level: 0
+    - descriptor: 多次长停顿
+      level: 1
+    - descriptor: 有停顿但不影响任务
+      level: 2
+    - descriptor: 在目标时限内完成，修复不阻塞任务
+      level: 3
+    name: fluency
+    weight: 0.2
+  - label: 得体
+    levels:
+    - descriptor: 明显冒犯或错场合
+      level: 0
+    - descriptor: 基本礼貌但生硬
+      level: 1
+    - descriptor: 合适
+      level: 2
+    - descriptor: 自然，符合关系
+      level: 3
+    name: politeness
+    weight: 0.1
+  exemplars:
+  - kind: text
+    level: 0
+    text: 没有道歉，或场合明显不对。
+  - kind: text
+    level: 1
+    text: 说「对勿起」但没带称呼，听者不确定对谁说。
+  - kind: text
+    level: 2
+    text: 说「老师，对勿起」，对方接受后道谢。
+  - kind: text
+    level: 3
+    text: 说「老师，对勿起」；对方说「勿要紧」后回答「谢谢侬，我明朝早到」。
+  id: rb-thanks-001
+  scenario: sc0005
+  separation:
+    comprehensibility: 听完后、看答案前的 0-3 费力评分；单独记录，不并入可懂度。
+    intelligibility: 听者实际恢复的转写或事实回答；按冻结的答案键判定，不用费力感替代。
+    note: 两者分别留证，也不与任务完成加权分合成一个分数。
+- can_do_rule:
+    kind: short_board
+    must_pass: task_completion
+    note: 任务未完成或关键内容不可懂即不通过；平均分不能抵消短板。Comprehend 与 RepairRespond 证据另列。
+  comprehensibility_scale:
+  - descriptor: 非常费力
+    level: 0
+  - descriptor: 费力
+    level: 1
+  - descriptor: 较轻松
+    level: 2
+  - descriptor: 轻松
+    level: 3
+  conditions:
+    max_replays: 1
+    note: 延迟迁移至少在无字幕、无示范、换载体条件下测一次；熟悉度、语速、重播次数、准备时间逐次记录。
+    preparation_ms: 0
+    speaker_familiarity: familiar | unfamiliar
+    speech_rate: normal | slowed
+    support_visible: false
+  dimensions:
+  - label: 任务完成
+    levels:
+    - descriptor: 未完成
+      level: 0
+    - descriptor: 完成部分信息
+      level: 1
+    - descriptor: 完成主要目的
+      level: 2
+    - descriptor: 完成且能应对新回应
+      level: 3
+    name: task_completion
+    weight: 0.4
+  - label: 产出可懂度
+    levels:
+    - descriptor: 关键内容无法转写或事实回答
+      level: 0
+    - descriptor: 只能恢复零散关键词，主要意图未恢复
+      level: 1
+    - descriptor: 主要内容可转写/回答，少量非关键遗漏
+      level: 2
+    - descriptor: 关键内容全部恢复，意图明确
+      level: 3
+    name: production_intelligibility
+    weight: 0.3
+  - label: 流利度
+    levels:
+    - descriptor: 无法成句
+      level: 0
+    - descriptor: 多次长停顿
+      level: 1
+    - descriptor: 有停顿但不影响任务
+      level: 2
+    - descriptor: 在目标时限内完成，修复不阻塞任务
+      level: 3
+    name: fluency
+    weight: 0.2
+  - label: 得体
+    levels:
+    - descriptor: 明显冒犯或错场合
+      level: 0
+    - descriptor: 基本礼貌但生硬
+      level: 1
+    - descriptor: 合适
+      level: 2
+    - descriptor: 自然，符合关系
+      level: 3
+    name: politeness
+    weight: 0.1
+  exemplars:
+  - kind: text
+    level: 0
+    text: 直接走开，没有道别。
+  - kind: text
+    level: 1
+    text: 说「再会」，但没有约定下次。
+  - kind: text
+    level: 2
+    text: 说「老师，再会」，并回答「明朝会」。
+  - kind: text
+    level: 3
+    text: 说「老师，再会」；对方说「侬慢走」后回答「好，明朝会」。
+  id: rb-farewell-001
+  scenario: sc0006
+  separation:
+    comprehensibility: 听完后、看答案前的 0-3 费力评分；单独记录，不并入可懂度。
+    intelligibility: 听者实际恢复的转写或事实回答；按冻结的答案键判定，不用费力感替代。
+    note: 两者分别留证，也不与任务完成加权分合成一个分数。
+schema_version: 1
