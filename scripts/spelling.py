@@ -111,7 +111,10 @@ def _zero_initial(spelling: str) -> Syllable | None:
         if not remainder:
             return Syllable(spelling, "gh", base, zero_initial=True)
         if prefix == "y" and remainder in FINAL_SET:
-            # `ya` = ɦ + `a`; but `yi` was handled by the longer prefix above.
+            # `y-` precedes i-medial finals: `yaon` is ɦ + `iaon`, not `aon`.
+            i_medial = "i" + remainder
+            if i_medial in FINAL_SET:
+                return Syllable(spelling, "gh", i_medial, zero_initial=True)
             return Syllable(spelling, "gh", remainder, zero_initial=True)
         if prefix in {"yi", "yu", "wu", "w"}:
             final = base + remainder

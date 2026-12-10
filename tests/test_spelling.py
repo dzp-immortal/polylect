@@ -60,7 +60,10 @@ class ZeroInitialTest(unittest.TestCase):
         self.assertEqual(split("y").final, "y")
 
     def test_prefixed_forms_keep_the_medial(self) -> None:
-        self.assertEqual(split("yiu").final, "iu")
+        self.assertEqual(split("yi").final, "i")
+        self.assertEqual(split("yau").final, "iau")
+        self.assertEqual(split("yaon").final, "iaon")
+        self.assertEqual(split("yu").final, "iu")
         self.assertEqual(split("wua").final, "ua")
 
 
@@ -103,17 +106,14 @@ class SpellingRealDataTest(unittest.TestCase):
                 out[spelling] = out.get(spelling, 0) + 1
         self.assertEqual(out, {"jiaen": 1})
 
-    def test_42_of_43_finals_occur_in_live_data(self) -> None:
+    def test_all_43_finals_occur_in_live_data(self) -> None:
         finals = set()
         for spelling in self._readings():
             try:
                 finals.add(split(spelling).final)
             except UnclassifiedFinal:
                 continue
-        # `iaon` appears only in commented-out dictionary rows; the splitter
-        # still supports it (see test_all_43_finals_are_supported_by_the_splitter).
-        self.assertEqual(set(FINALS) - finals, {"iaon"})
-        self.assertEqual(len(finals), 42)
+        self.assertEqual(set(FINALS) - finals, set())
 
     def test_syllabic_nasal_rows(self) -> None:
         counts: dict[str, int] = {}
@@ -127,6 +127,10 @@ class SpellingRealDataTest(unittest.TestCase):
         self.assertEqual(counts["mh"], 4)
         self.assertEqual(counts["nh"], 2)
         self.assertEqual(counts["nk"], 1)
+
+    def test_zero_initial_y_before_i_medial(self) -> None:
+        self.assertEqual(split("yaon").final, "iaon")
+        self.assertTrue(split("yaon").zero_initial)
 
 
 if __name__ == "__main__":
