@@ -14,9 +14,33 @@ from scripts.inventory import (
     INITIALS,
     TONES5,
     TONES8,
+    build,
     build_from_reference,
     validate,
 )
+from scripts.ngli import Dictionary, Entry
+
+_SYLLABIC = {"m", "n", "ng"}
+
+
+def _synthetic_dictionary() -> Dictionary:
+    """Entries that realise every example without touching the snapshot."""
+    entries: dict[tuple[str, str], Entry] = {}
+    line = 0
+    for _final, _ipa, _openness, example in FINALS:
+        line += 1
+        spelling = _final if _final in _SYLLABIC else "p" + _final
+        entries[(example, spelling)] = Entry(example, spelling, None, line)
+    for symbol, _ipa, _manner, _place, _voiced, example in INITIALS:
+        line += 1
+        if symbol == "∅":
+            spelling = "i"
+        elif symbol in _SYLLABIC:
+            spelling = symbol
+        else:
+            spelling = symbol + "a"
+        entries[(example, spelling)] = Entry(example, spelling, None, line)
+    return Dictionary(tuple(entries.values()))
 
 
 class InventoryShapeTest(unittest.TestCase):
@@ -24,7 +48,7 @@ class InventoryShapeTest(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls) -> None:
-        cls.document = build_from_reference()
+        cls.document = build(_synthetic_dictionary())
 
     def test_counts(self) -> None:
         self.assertEqual(len(self.document["finals"]), 43)
@@ -84,7 +108,7 @@ class InventoryValidationTest(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls) -> None:
-        cls.document = build_from_reference()
+        cls.document = build(_synthetic_dictionary())
 
     def test_bad_count_is_caught(self) -> None:
         broken = copy.deepcopy(self.document)
