@@ -1,0 +1,969 @@
+generated_by: scripts/templates.py
+mapping_source: 'temporary: (level - 3) * 3, D29; p05/p95 = median +/- 2.5 semitones
+  (D41, drift budget); P2 recalibrates against corpus'
+schema_version: 1
+source: packs/shanghainese/linguistics.md A4-A5
+templates:
+- id: YinPing-1
+  median:
+  - 6.0
+  - 0.0
+  n: 1
+  n_speakers: 0
+  p05:
+  - 3.5
+  - -2.5
+  p95:
+  - 8.5
+  - 2.5
+  shape: null
+  source: literature
+  tone5: YinPing
+  tone_kind: citation
+  variants:
+  - curve:
+    - - 5
+      - 3
+    provenance: literature:陰平 citation contour
+    weight: 1.0
+- id: YinPing-2
+  median:
+  - 6.0
+  - 6.0
+  - -3.0
+  - -6.0
+  n: 2
+  n_speakers: 0
+  p05:
+  - 3.5
+  - 3.5
+  - -5.5
+  - -8.5
+  p95:
+  - 8.5
+  - 8.5
+  - -0.5
+  - -3.5
+  shape: A
+  source: literature
+  tone5: YinPing
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 5
+      - 5
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YinPing-3
+  median:
+  - 6.0
+  - 6.0
+  - 0.0
+  - 0.0
+  - -3.0
+  - -6.0
+  n: 3
+  n_speakers: 0
+  p05:
+  - 3.5
+  - 3.5
+  - -2.5
+  - -2.5
+  - -5.5
+  - -8.5
+  p95:
+  - 8.5
+  - 8.5
+  - 2.5
+  - 2.5
+  - -0.5
+  - -3.5
+  shape: A
+  source: literature
+  tone5: YinPing
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 5
+      - 5
+    - - 3
+      - 3
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YinPing-4
+  median:
+  - 6.0
+  - 6.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - -3.0
+  - -6.0
+  n: 4
+  n_speakers: 0
+  p05:
+  - 3.5
+  - 3.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -5.5
+  - -8.5
+  p95:
+  - 8.5
+  - 8.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - -0.5
+  - -3.5
+  shape: A
+  source: literature
+  tone5: YinPing
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 5
+      - 5
+    - - 3
+      - 3
+    - - 3
+      - 3
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YinPing-5
+  median:
+  - 6.0
+  - 6.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - -3.0
+  - -6.0
+  n: 5
+  n_speakers: 0
+  p05:
+  - 3.5
+  - 3.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -5.5
+  - -8.5
+  p95:
+  - 8.5
+  - 8.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - -0.5
+  - -3.5
+  shape: A
+  source: literature
+  tone5: YinPing
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 5
+      - 5
+    - - 3
+      - 3
+    - - 3
+      - 3
+    - - 3
+      - 3
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YinQu-1
+  median:
+  - 0.0
+  - 3.0
+  n: 1
+  n_speakers: 0
+  p05:
+  - -2.5
+  - 0.5
+  p95:
+  - 2.5
+  - 5.5
+  shape: null
+  source: literature
+  tone5: YinQu
+  tone_kind: citation
+  variants:
+  - curve:
+    - - 3
+      - 4
+    provenance: literature:陰去 citation contour
+    weight: 1.0
+- id: YinQu-2
+  median:
+  - 0.0
+  - 0.0
+  - 3.0
+  - 3.0
+  n: 2
+  n_speakers: 0
+  p05:
+  - -2.5
+  - -2.5
+  - 0.5
+  - 0.5
+  p95:
+  - 2.5
+  - 2.5
+  - 5.5
+  - 5.5
+  shape: B
+  source: literature
+  tone5: YinQu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 3
+      - 3
+    - - 4
+      - 4
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YinQu-3
+  median:
+  - 0.0
+  - 0.0
+  - 6.0
+  - 6.0
+  - -3.0
+  - -6.0
+  n: 3
+  n_speakers: 0
+  p05:
+  - -2.5
+  - -2.5
+  - 3.5
+  - 3.5
+  - -5.5
+  - -8.5
+  p95:
+  - 2.5
+  - 2.5
+  - 8.5
+  - 8.5
+  - -0.5
+  - -3.5
+  shape: B
+  source: literature
+  tone5: YinQu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 3
+      - 3
+    - - 5
+      - 5
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YinQu-4
+  median:
+  - 0.0
+  - 0.0
+  - 6.0
+  - 6.0
+  - 0.0
+  - 0.0
+  - -3.0
+  - -6.0
+  n: 4
+  n_speakers: 0
+  p05:
+  - -2.5
+  - -2.5
+  - 3.5
+  - 3.5
+  - -2.5
+  - -2.5
+  - -5.5
+  - -8.5
+  p95:
+  - 2.5
+  - 2.5
+  - 8.5
+  - 8.5
+  - 2.5
+  - 2.5
+  - -0.5
+  - -3.5
+  shape: B
+  source: literature
+  tone5: YinQu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 3
+      - 3
+    - - 5
+      - 5
+    - - 3
+      - 3
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YinQu-5
+  median:
+  - 0.0
+  - 0.0
+  - 6.0
+  - 6.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - -3.0
+  - -6.0
+  n: 5
+  n_speakers: 0
+  p05:
+  - -2.5
+  - -2.5
+  - 3.5
+  - 3.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -5.5
+  - -8.5
+  p95:
+  - 2.5
+  - 2.5
+  - 8.5
+  - 8.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - -0.5
+  - -3.5
+  shape: B
+  source: literature
+  tone5: YinQu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 3
+      - 3
+    - - 5
+      - 5
+    - - 3
+      - 3
+    - - 3
+      - 3
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YangQu-1
+  median:
+  - -3.0
+  - 0.0
+  n: 1
+  n_speakers: 0
+  p05:
+  - -5.5
+  - -2.5
+  p95:
+  - -0.5
+  - 2.5
+  shape: null
+  source: literature
+  tone5: YangQu
+  tone_kind: citation
+  variants:
+  - curve:
+    - - 2
+      - 3
+    provenance: literature:陽去 citation contour
+    weight: 1.0
+- id: YangQu-2
+  median:
+  - -3.0
+  - -3.0
+  - 3.0
+  - 3.0
+  n: 2
+  n_speakers: 0
+  p05:
+  - -5.5
+  - -5.5
+  - 0.5
+  - 0.5
+  p95:
+  - -0.5
+  - -0.5
+  - 5.5
+  - 5.5
+  shape: C
+  source: literature
+  tone5: YangQu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 2
+      - 2
+    - - 4
+      - 4
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YangQu-3
+  median:
+  - -3.0
+  - -3.0
+  - 6.0
+  - 6.0
+  - -3.0
+  - -6.0
+  n: 3
+  n_speakers: 0
+  p05:
+  - -5.5
+  - -5.5
+  - 3.5
+  - 3.5
+  - -5.5
+  - -8.5
+  p95:
+  - -0.5
+  - -0.5
+  - 8.5
+  - 8.5
+  - -0.5
+  - -3.5
+  shape: C
+  source: literature
+  tone5: YangQu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 2
+      - 2
+    - - 5
+      - 5
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YangQu-4
+  median:
+  - -3.0
+  - -3.0
+  - 6.0
+  - 6.0
+  - 0.0
+  - 0.0
+  - -3.0
+  - -6.0
+  n: 4
+  n_speakers: 0
+  p05:
+  - -5.5
+  - -5.5
+  - 3.5
+  - 3.5
+  - -2.5
+  - -2.5
+  - -5.5
+  - -8.5
+  p95:
+  - -0.5
+  - -0.5
+  - 8.5
+  - 8.5
+  - 2.5
+  - 2.5
+  - -0.5
+  - -3.5
+  shape: C
+  source: literature
+  tone5: YangQu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 2
+      - 2
+    - - 5
+      - 5
+    - - 3
+      - 3
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YangQu-5
+  median:
+  - -3.0
+  - -3.0
+  - 6.0
+  - 6.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - -3.0
+  - -6.0
+  n: 5
+  n_speakers: 0
+  p05:
+  - -5.5
+  - -5.5
+  - 3.5
+  - 3.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -5.5
+  - -8.5
+  p95:
+  - -0.5
+  - -0.5
+  - 8.5
+  - 8.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - -0.5
+  - -3.5
+  shape: C
+  source: literature
+  tone5: YangQu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 2
+      - 2
+    - - 5
+      - 5
+    - - 3
+      - 3
+    - - 3
+      - 3
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YinRu-1
+  median:
+  - 6.0
+  - 6.0
+  n: 1
+  n_speakers: 0
+  p05:
+  - 3.5
+  - 3.5
+  p95:
+  - 8.5
+  - 8.5
+  shape: null
+  source: literature
+  tone5: YinRu
+  tone_kind: citation
+  variants:
+  - curve:
+    - - 5
+      - 5
+    provenance: literature:陰入 citation contour
+    weight: 1.0
+- id: YinRu-2
+  median:
+  - 0.0
+  - 0.0
+  - 3.0
+  - 3.0
+  n: 2
+  n_speakers: 0
+  p05:
+  - -2.5
+  - -2.5
+  - 0.5
+  - 0.5
+  p95:
+  - 2.5
+  - 2.5
+  - 5.5
+  - 5.5
+  shape: B
+  source: literature
+  tone5: YinRu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 3
+      - 3
+    - - 4
+      - 4
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YinRu-3
+  median:
+  - 0.0
+  - 0.0
+  - 6.0
+  - 6.0
+  - -3.0
+  - -6.0
+  n: 3
+  n_speakers: 0
+  p05:
+  - -2.5
+  - -2.5
+  - 3.5
+  - 3.5
+  - -5.5
+  - -8.5
+  p95:
+  - 2.5
+  - 2.5
+  - 8.5
+  - 8.5
+  - -0.5
+  - -3.5
+  shape: B
+  source: literature
+  tone5: YinRu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 3
+      - 3
+    - - 5
+      - 5
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YinRu-4
+  median:
+  - 0.0
+  - 0.0
+  - 6.0
+  - 6.0
+  - 0.0
+  - 0.0
+  - -3.0
+  - -6.0
+  n: 4
+  n_speakers: 0
+  p05:
+  - -2.5
+  - -2.5
+  - 3.5
+  - 3.5
+  - -2.5
+  - -2.5
+  - -5.5
+  - -8.5
+  p95:
+  - 2.5
+  - 2.5
+  - 8.5
+  - 8.5
+  - 2.5
+  - 2.5
+  - -0.5
+  - -3.5
+  shape: B
+  source: literature
+  tone5: YinRu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 3
+      - 3
+    - - 5
+      - 5
+    - - 3
+      - 3
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YinRu-5
+  median:
+  - 0.0
+  - 0.0
+  - 6.0
+  - 6.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - -3.0
+  - -6.0
+  n: 5
+  n_speakers: 0
+  p05:
+  - -2.5
+  - -2.5
+  - 3.5
+  - 3.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -5.5
+  - -8.5
+  p95:
+  - 2.5
+  - 2.5
+  - 8.5
+  - 8.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - -0.5
+  - -3.5
+  shape: B
+  source: literature
+  tone5: YinRu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 3
+      - 3
+    - - 5
+      - 5
+    - - 3
+      - 3
+    - - 3
+      - 3
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YangRu-1
+  median:
+  - -6.0
+  - -3.0
+  n: 1
+  n_speakers: 0
+  p05:
+  - -8.5
+  - -5.5
+  p95:
+  - -3.5
+  - -0.5
+  shape: null
+  source: literature
+  tone5: YangRu
+  tone_kind: citation
+  variants:
+  - curve:
+    - - 1
+      - 2
+    provenance: literature:陽入 citation contour
+    weight: 1.0
+- id: YangRu-2
+  median:
+  - -6.0
+  - -6.0
+  - -3.0
+  - 0.0
+  n: 2
+  n_speakers: 0
+  p05:
+  - -8.5
+  - -8.5
+  - -5.5
+  - -2.5
+  p95:
+  - -3.5
+  - -3.5
+  - -0.5
+  - 2.5
+  shape: D
+  source: literature
+  tone5: YangRu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 1
+      - 1
+    - - 2
+      - 3
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YangRu-3
+  median:
+  - -6.0
+  - -6.0
+  - -3.0
+  - -3.0
+  - -3.0
+  - 0.0
+  n: 3
+  n_speakers: 0
+  p05:
+  - -8.5
+  - -8.5
+  - -5.5
+  - -5.5
+  - -5.5
+  - -2.5
+  p95:
+  - -3.5
+  - -3.5
+  - -0.5
+  - -0.5
+  - -0.5
+  - 2.5
+  shape: D
+  source: literature
+  tone5: YangRu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 1
+      - 1
+    - - 2
+      - 2
+    - - 2
+      - 3
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
+- id: YangRu-4
+  median:
+  - -6.0
+  - -6.0
+  - -3.0
+  - -3.0
+  - -3.0
+  - -3.0
+  - -3.0
+  - 0.0
+  n: 4
+  n_speakers: 0
+  p05:
+  - -8.5
+  - -8.5
+  - -5.5
+  - -5.5
+  - -5.5
+  - -5.5
+  - -5.5
+  - -2.5
+  p95:
+  - -3.5
+  - -3.5
+  - -0.5
+  - -0.5
+  - -0.5
+  - -0.5
+  - -0.5
+  - 2.5
+  shape: D
+  source: literature
+  tone5: YangRu
+  tone_kind: sandhi
+  unresolved: 0.18
+  unresolved_note: 高橋2015 报告 16% 第三变体无曲线，另 2% 未解释残差（D35）
+  variants:
+  - curve:
+    - - 1
+      - 1
+    - - 2
+      - 2
+    - - 2
+      - 2
+    - - 2
+      - 3
+    provenance: literature:高橋2015
+    weight: 0.59
+  - curve:
+    - - 2
+      - 2
+    - - 5
+      - 5
+    - - 3
+      - 3
+    - - 2
+      - 1
+    provenance: literature:高橋2015
+    weight: 0.23
+- id: YangRu-5
+  median:
+  - -3.0
+  - -3.0
+  - 6.0
+  - 6.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - -3.0
+  - -6.0
+  n: 5
+  n_speakers: 0
+  p05:
+  - -5.5
+  - -5.5
+  - 3.5
+  - 3.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -2.5
+  - -5.5
+  - -8.5
+  p95:
+  - -0.5
+  - -0.5
+  - 8.5
+  - 8.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - 2.5
+  - -0.5
+  - -3.5
+  shape: D
+  source: literature
+  tone5: YangRu
+  tone_kind: sandhi
+  variants:
+  - curve:
+    - - 2
+      - 2
+    - - 5
+      - 5
+    - - 3
+      - 3
+    - - 3
+      - 3
+    - - 2
+      - 1
+    provenance: literature:上海市区方言志1988
+    weight: 1.0
