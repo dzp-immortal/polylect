@@ -184,6 +184,32 @@ def build_pools(
     return build_single_pool(dictionary, tones), build_compound_pool(dictionary, tones)
 
 
+def exclusion_counts(
+    dictionary: Dictionary, tones: Callable[[str], frozenset[str]]
+) -> dict[str, int]:
+    """Why characters were dropped, first reason wins (data-notes R4).
+
+    Order matches the requirement: polyphonic spelling, then no Guangyun
+    record, then more than one tone class.
+    """
+    grouped: dict[str, list[Entry]] = {}
+    for entry in dictionary.singles:
+        grouped.setdefault(entry.hanzi, []).append(entry)
+    counts = {"polyphonic": 0, "no_guangyun": 0, "ambiguous_tone8": 0, "accepted": 0}
+    for hanzi, rows in grouped.items():
+        if len({row.spelling for row in rows}) > 1:
+            counts["polyphonic"] += 1
+            continue
+        tone8 = tones(hanzi)
+        if not tone8:
+            counts["no_guangyun"] += 1
+        elif len(tone8) > 1:
+            counts["ambiguous_tone8"] += 1
+        else:
+            counts["accepted"] += 1
+    return counts
+
+
 def summary(singles: list[Candidate], compounds: list[Candidate]) -> dict[str, object]:
     """Counts for the coverage report and evidence."""
     by_length: dict[int, int] = {}

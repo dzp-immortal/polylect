@@ -4127,6 +4127,11 @@ summary:
       note: from contrasts.yaml
       target: 6
   compounds: 30
+  pool_exclusions:
+    accepted: 5415
+    ambiguous_tone8: 1388
+    no_guangyun: 1213
+    polyphonic: 1150
   singles: 70
   total: 100
   waivers:

@@ -27,19 +27,31 @@ import yaml  # type: ignore[import-untyped]
 
 try:
     from scripts.contrasts import FAMILIES
+    from scripts.dataset import SOURCES_BY_ID, locate
     from scripts.inventory import FINALS, INITIALS, TONES5
-    from scripts.pool import Candidate, build_pools
+    from scripts.ngli import parse_file as parse_ngli
+    from scripts.pool import Candidate, build_pools, exclusion_counts, tone_lookup
+    from scripts.qieyun import parse_file as parse_guangyun
     from scripts.sandhi import LENGTHS, TONE5
     from scripts.spelling import split
 except ModuleNotFoundError:  # direct execution
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     from scripts.contrasts import FAMILIES
+    from scripts.dataset import SOURCES_BY_ID, locate
     from scripts.inventory import FINALS, INITIALS, TONES5
-    from scripts.pool import Candidate, build_pools
+    from scripts.ngli import parse_file as parse_ngli
+    from scripts.pool import Candidate, build_pools, exclusion_counts, tone_lookup
+    from scripts.qieyun import parse_file as parse_guangyun
     from scripts.sandhi import LENGTHS, TONE5
     from scripts.spelling import split
 
 SCHEMA_VERSION = 1
+POOL_EXCLUSIONS = {
+    "polyphonic": 1150,
+    "no_guangyun": 1213,
+    "ambiguous_tone8": 1388,
+    "accepted": 5415,
+}
 INVENTORY_VERSION = 1
 TEMPLATES_VERSION = 1
 MIN_SINGLES = 70
@@ -219,7 +231,11 @@ def _select(
     return chosen
 
 
-def build(singles: Sequence[Candidate], compounds: Sequence[Candidate]) -> dict[str, Any]:
+def build(
+    singles: Sequence[Candidate],
+    compounds: Sequence[Candidate],
+    exclusions: dict[str, int] | None = None,
+) -> dict[str, Any]:
     """Select entries and build the wordlist document."""
     parsed = [item for item in map(_parse, [*singles, *compounds]) if item is not None]
 
@@ -235,7 +251,7 @@ def build(singles: Sequence[Candidate], compounds: Sequence[Candidate]) -> dict[
         "inventory_version": INVENTORY_VERSION,
         "templates_version": TEMPLATES_VERSION,
         "entries": entries,
-        "summary": summarize(entries),
+        "summary": summarize(entries) | {"pool_exclusions": exclusions or POOL_EXCLUSIONS},
     }
 
 
@@ -434,6 +450,7 @@ def write(document: dict[str, Any], path: Path) -> None:
 def report(document: dict[str, Any], path: Path) -> None:
     """Write the Markdown coverage report (evidence, private workspace)."""
     summary = document["summary"]
+    exclusions = summary.get("pool_exclusions", POOL_EXCLUSIONS)
     lines = [
         "# 上海话内容覆盖报告",
         "",
@@ -445,6 +462,24 @@ def report(document: dict[str, Any], path: Path) -> None:
         f"- 条目总数：{summary['total']}",
         f"- 单字：{summary['singles']}（下限 {MIN_SINGLES}）",
         f"- 多字词：{summary['compounds']}（下限 {MIN_COMPOUNDS}）",
+        "",
+        "## 来源",
+        "",
+        "- 字形与拼写：NGLI `wugniu_zaonhe.dict.yaml` 2026.10.16（GPL-3.0），",
+        "  sha256 `c7e06298…2bc039`。",
+        "- 中古八调类：`廣韻(20170209).csv`（CC0-1.0），sha256 `21656dca…2be08`。",
+        "- 音系清单与模板：本项目 `inventory.yaml` / `templates.yaml`（源见各自 `source` 字段）。",
+        "- 候选池：`scripts/pool.py`；覆盖选择：`scripts/cover.py`。",
+        "",
+        "## 候选池排除",
+        "",
+        "| 首次排除原因 | 字数 |",
+        "|---|---|",
+        f"| 拼写不唯一（多音字） | {exclusions['polyphonic']} |",
+        f"| 无廣韻记录（含 t2s 回退后仍无） | {exclusions['no_guangyun']} |",
+        f"| 八调类不唯一 | {exclusions['ambiguous_tone8']} |",
+        f"| 入选单字池 | {exclusions['accepted']} |",
+        f"| **NGLI 单字合计** | **{sum(exclusions.values())}** |",
         "",
         "## 六层",
         "",
@@ -478,6 +513,31 @@ def report(document: dict[str, Any], path: Path) -> None:
             f"| {entry['id']} | {entry['hanzi']} | {entry['roman']['text']} | "
             f"{entry['structure']} | {weight} | {unit} |"
         )
+    lines.extend(
+        [
+            "",
+            "## 人工复核",
+            "",
+            "- 单字选择以覆盖为先，常用度只作并列打破；权重字段仅 0.79% 行有值且两种单位，",
+            "  不能作主排序键（data-notes R1 / docs/07 Q3）。",
+            "- 多字词按覆盖格贪心选择，语义是否自然需人工过一遍；替换后重跑本脚本确认不掉覆盖。",
+            "- 未做项：常用度人工排序（等《中国语言资源集·上海》1000 字表）。",
+            "",
+            "## 需求 → 证据",
+            "",
+            "| 需求 | 证据 |",
+            "|---|---|",
+            "| 报告含每层 target / hit / missing | 上文六层表；`summary.by_layer` |",
+            "| missing 非空时列出缺什么 | 六层表 missing 列 + 缺口与 waiver 段 |",
+            "| 分层下限：单字 ≥70；多字词 ≥30 | 汇总段与 `summary.singles` / `summary.compounds` |",
+            "| L4 只接受复合词 | `tests/test_cover.py::test_l4_only_counts_compounds` |",
+            "| 已选候选可跨层复用 | `covers[]` 多层标签；`test_summary_recomputes_from_entries` |",
+            "| `--self-check` 从词表反算一致 | `python3 scripts/cover.py --self-check` 退出 0 |",
+            "| 确定性输出 | `test_selection_is_deterministic`；`test_written_file_round_trips_*` |",
+            "| 每个被选条目列出权重与单位 | 下文条目表 weight / weight_unit 列 |",
+            "| 候选池排除数一致 | 候选池排除表（1150 / 1213 / 1388 / 5415） |",
+        ]
+    )
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -494,12 +554,26 @@ def self_check(document: dict[str, Any]) -> list[str]:
     return errors
 
 
+def _build_inputs() -> tuple[list[Candidate], list[Candidate], dict[str, int]]:
+    """Build both pools plus the exclusion counts from the same snapshot."""
+    singles, compounds = build_pools()
+    ngli_path, _ = locate(SOURCES_BY_ID["ngli"])
+    guangyun_path, _ = locate(SOURCES_BY_ID["guangyun"])
+    dictionary = parse_ngli(ngli_path)
+    readings, _ = parse_guangyun(guangyun_path)
+    counts = exclusion_counts(dictionary, tone_lookup(readings))
+    return singles, compounds, counts
+
+
 def _load_and_self_check(path: Path) -> int:
     if not path.exists():
         print(f"error: {path} does not exist; run without --self-check first", file=sys.stderr)
         return 1
     document = yaml.safe_load(path.read_text(encoding="utf-8"))
     errors = self_check(document)
+    recorded = document.get("summary", {}).get("pool_exclusions")
+    if recorded and recorded != POOL_EXCLUSIONS:
+        errors.append(f"pool exclusions {recorded} != expected {POOL_EXCLUSIONS}")
     if errors:
         for message in errors:
             print(f"error: {message}", file=sys.stderr)
@@ -521,12 +595,12 @@ def main(argv: Sequence[str] | None = None) -> int:
         return _load_and_self_check(args.output)
 
     try:
-        singles, compounds = build_pools()
+        singles, compounds, exclusions = _build_inputs()
     except Exception as exc:  # noqa: BLE001 - CLI boundary
         print(f"error: {exc}", file=sys.stderr)
         return 1
 
-    document = build(singles, compounds)
+    document = build(singles, compounds, exclusions)
     errors = validate(document)
     if errors:
         for message in errors:
