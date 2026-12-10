@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.venv/
+venv/
+
+# Rust
+target/
+
+# Android / Gradle
+.gradle/
+app-android/build/
+app-android/local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local logs and build output
+*.log
+build/
+dist/

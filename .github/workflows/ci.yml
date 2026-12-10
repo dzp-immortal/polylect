@@ -1,0 +1,134 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  metadata:
+    name: Release metadata
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check release metadata
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          import re
+          import subprocess
+          import sys
+          import tomllib
+
+          root = pathlib.Path(".")
+
+          def read(path: str) -> str:
+              return (root / path).read_text(encoding="utf-8")
+
+          errors: list[str] = []
+
+          pyproject = tomllib.loads(read("pyproject.toml"))
+          project = pyproject.get("project", {})
+          if project.get("name") != "polylect-content":
+              errors.append("pyproject [project].name must be polylect-content")
+          if "PyYAML>=6.0" not in project.get("dependencies", []):
+              errors.append("pyproject dependencies must include PyYAML>=6.0")
+          if project.get("license") != "GPL-3.0-only":
+              errors.append("pyproject license must be GPL-3.0-only")
+          if project.get("requires-python") != ">=3.11":
+              errors.append("pyproject requires-python must be >=3.11")
+
+          tool = pyproject.get("tool", {})
+          ruff = tool.get("ruff", {})
+          if ruff.get("line-length") != 100:
+              errors.append("ruff line-length must be 100")
+          if ruff.get("target-version") != "py311":
+              errors.append("ruff target-version must be py311")
+          ruff_lint = ruff.get("lint", {})
+          wanted = ["E", "F", "W", "I", "UP", "B", "SIM", "PTH", "RET", "ARG", "PL"]
+          if ruff_lint.get("select") != wanted:
+              errors.append(f"ruff lint select must be {wanted}")
+          mypy = tool.get("mypy", {})
+          if mypy.get("strict") is not True:
+              errors.append("mypy strict must be true")
+          if mypy.get("python_version") != "3.11":
+              errors.append("mypy python_version must be 3.11")
+
+          version = read("VERSION").strip()
+          if not re.fullmatch(r"\d+\.\d+\.\d+", version):
+              errors.append(f"VERSION is not x.y.z: {version!r}")
+          elif project.get("version") != version:
+              errors.append(f"pyproject version {project.get('version')!r} != VERSION {version!r}")
+          elif f"`{version}`" not in read("README.md"):
+              errors.append(f"README.md does not mention current VERSION {version}")
+
+          for path, marker in (
+              ("LICENSE", "GNU GENERAL PUBLIC LICENSE"),
+              ("LICENSES/Apache-2.0.txt", "Apache License"),
+          ):
+              if not (root / path).is_file():
+                  errors.append(f"missing {path}")
+              elif marker not in read(path).splitlines()[0]:
+                  errors.append(f"{path} does not start with {marker!r}")
+
+          tracked = subprocess.run(
+              ["git", "ls-files"], check=True, capture_output=True, text=True
+          ).stdout.splitlines()
+          required = {
+              ".github/workflows/ci.yml",
+              ".gitignore",
+              "LICENSE",
+              "LICENSES/Apache-2.0.txt",
+              "README.md",
+              "VERSION",
+              "pyproject.toml",
+          }
+          for name in sorted(required - set(tracked)):
+              errors.append(f"missing tracked release file: {name}")
+
+          if errors:
+              print("release metadata check failed:", file=sys.stderr)
+              for error in errors:
+                  print(f"  - {error}", file=sys.stderr)
+              raise SystemExit(1)
+          print(f"release metadata ok: {len(tracked)} tracked files, VERSION {version}")
+          PY
+
+  quality:
+    name: Quality gates
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install toolchain
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install "PyYAML>=6.0" "mypy==2.4.0" "ruff==0.17.6"
+      - name: Detect Python sources
+        id: sources
+        run: |
+          if [ -d scripts ] || [ -d tests ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::No Python sources yet; lint, typecheck and test activate when scripts/ and tests/ are added."
+          fi
+      - name: Lint
+        if: steps.sources.outputs.present == 'true'
+        run: ruff check scripts tests
+      - name: Typecheck
+        if: steps.sources.outputs.present == 'true'
+        run: mypy scripts tests --strict
+      - name: Test
+        if: steps.sources.outputs.present == 'true'
+        run: python3 -m unittest discover -s tests -v
