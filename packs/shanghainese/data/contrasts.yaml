@@ -25,27 +25,27 @@ contrasts:
   id: voicing-005
   kind: voicing
 - a: 丅
-  b: 噩
+  b: 惑
   differing_feature: final.coda
   id: entering-001
   kind: entering
 - a: 丅
-  b: 惑
+  b: 或
   differing_feature: final.coda
   id: entering-002
   kind: entering
 - a: 丅
-  b: 或
+  b: 斛
   differing_feature: final.coda
   id: entering-003
   kind: entering
 - a: 丅
-  b: 斛
+  b: 槲
   differing_feature: final.coda
   id: entering-004
   kind: entering
 - a: 丅
-  b: 槲
+  b: 涸
   differing_feature: final.coda
   id: entering-005
   kind: entering
@@ -75,7 +75,7 @@ contrasts:
   id: oe_uoe-001
   kind: oe_uoe
 - a: 广
-  b: 鯇
+  b: 皖
   differing_feature: final
   id: oe_uoe-002
   kind: oe_uoe
@@ -103,7 +103,7 @@ summary:
     required: 2
     target: 2
   entering:
-    found: 819
+    found: 808
     pass: true
     required: 5
     target: 5
@@ -113,12 +113,12 @@ summary:
     required: 2
     target: 2
   oe_uoe:
-    found: 12
+    found: 13
     pass: true
     required: 2
     target: 2
   voicing:
-    found: 41364
+    found: 41180
     pass: true
     required: 3
     target: 5

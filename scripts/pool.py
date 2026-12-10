@@ -124,14 +124,6 @@ def build_single_pool(
     return pool
 
 
-def _polyphonic(dictionary: Dictionary) -> frozenset[str]:
-    """Characters with more than one distinct NGLI spelling."""
-    grouped: dict[str, set[str]] = {}
-    for entry in dictionary.entries:
-        grouped.setdefault(entry.hanzi, set()).add(entry.spelling)
-    return frozenset(hanzi for hanzi, spellings in grouped.items() if len(spellings) > 1)
-
-
 def build_compound_pool(
     dictionary: Dictionary,
     tones: Callable[[str], frozenset[str]],
@@ -139,9 +131,14 @@ def build_compound_pool(
     min_length: int = 2,
     max_length: int = 5,
 ) -> list[Candidate]:
-    """Compounds whose characters are single-read and have one tone class."""
+    """Compounds whose characters each have exactly one tone class.
+
+    A compound row carries its own spelling, so a character that is
+    polyphonic in isolation is not ambiguous here: the row fixes the
+    reading. The tone-class uniqueness is what makes the cell
+    deterministic.
+    """
     order = _ngli_order(dictionary)
-    polyphonic = _polyphonic(dictionary)
     seen: set[str] = set()
     pool: list[Candidate] = []
     for entry in dictionary.compounds:
@@ -153,9 +150,6 @@ def build_compound_pool(
         classes: list[str] = []
         ok = True
         for char in entry.hanzi:
-            if char in polyphonic:
-                ok = False
-                break
             tone8 = tones(char)
             if len(tone8) != 1:
                 ok = False

@@ -17,11 +17,13 @@ from scripts.spelling import (
 
 class TightThroatTest(unittest.TestCase):
     def test_digraph_initials_win_over_single_letters(self) -> None:
-        self.assertEqual(split("mh").final, "m")
-        self.assertEqual(split("nh").final, "n")
-        self.assertEqual(split("nk").final, "ng")
-        self.assertEqual(split("lha").initial, "lh")
-        self.assertEqual(split("kna").initial, "kn")
+        for spelling, final in (("mh", "m"), ("nh", "n"), ("nk", "ng")):
+            self.assertEqual(split(spelling).final, final)
+        # Variants fold onto their base phoneme but must still win the
+        # longest-match split; `lha` is l + ha, not lh + a with a lost `h`.
+        self.assertEqual(split("lha").initial, "l")
+        self.assertEqual(split("lha").final, "a")
+        self.assertEqual(split("kna").initial, "gn")
         self.assertEqual(split("zha").initial, "zh")
 
     def test_standalone_nasals_are_syllabic(self) -> None:
@@ -35,29 +37,36 @@ class TightThroatTest(unittest.TestCase):
             self.assertEqual(syllable.final, final)
 
     def test_nk_is_not_n_plus_k(self) -> None:
-        self.assertEqual(split("nka").initial, "nk")
+        # `nka` must not split as n + ka; the tight-throat nasal folds to ng.
+        self.assertEqual(split("nka").initial, "ng")
         self.assertEqual(split("nka").final, "a")
 
 
 class ZeroInitialTest(unittest.TestCase):
     def test_orthographic_variants_normalise_to_gh(self) -> None:
-        pairs = (("yi", "i"), ("yu", "iu"), ("wu", "u"), ("w", "u"))
-        for spelled, bare in pairs:
-            self.assertEqual(split(spelled).initial, split(bare).initial)
-            self.assertEqual(split(spelled).final, split(bare).final)
-        for spelling in ("yi", "y", "yu", "wu", "w"):
-            self.assertEqual(split(spelling).initial, "gh")
-            self.assertTrue(split(spelling).zero_initial)
-
-    def test_bare_finals_are_zero_initial(self) -> None:
-        for spelling in ("a", "i", "u", "iu", "er", "an"):
+        for spelling, final in (("yi", "i"), ("yu", "iu"), ("wu", "u"), ("w", "u")):
             syllable = split(spelling)
             self.assertEqual(syllable.initial, "gh")
+            self.assertEqual(syllable.final, final)
+            self.assertTrue(syllable.zero_initial)
+        self.assertEqual(split("y").final, "y")
+
+    def test_bare_finals_are_zero_initial(self) -> None:
+        # The wiki lists ∅ as its own initial; bare finals belong to it.
+        for spelling in ("a", "i", "u", "iu", "er", "an"):
+            syllable = split(spelling)
+            self.assertEqual(syllable.initial, "∅")
             self.assertEqual(syllable.final, spelling)
             self.assertTrue(syllable.zero_initial)
 
     def test_y_alone_is_the_apical_final(self) -> None:
         self.assertEqual(split("y").final, "y")
+
+    def test_tight_throat_nasals_normalise_to_their_base(self) -> None:
+        for spelling, base in (("mh", "m"), ("nh", "n"), ("nk", "ng")):
+            self.assertEqual(split(spelling).initial, base)
+        self.assertEqual(split("lha").initial, "l")
+        self.assertEqual(split("kna").initial, "gn")
 
     def test_prefixed_forms_keep_the_medial(self) -> None:
         self.assertEqual(split("yi").final, "i")

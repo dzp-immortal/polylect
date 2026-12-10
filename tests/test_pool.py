@@ -108,14 +108,15 @@ class CompoundPoolTest(unittest.TestCase):
         cls.dictionary = _dictionary()
         cls.pool = build_compound_pool(cls.dictionary, _tone_of)
 
-    def test_keeps_only_clean_compounds(self) -> None:
+    def test_keeps_compounds_with_unique_tone_classes(self) -> None:
+        # The compound row fixes each reading, so a character that is
+        # polyphonic in isolation is fine when both readings share one
+        # tone class; uniqueness of the class is what matters.
         names = {candidate.hanzi for candidate in self.pool}
         self.assertEqual(names, {"阿八", "八茶", "讀好", "阿八茶"})
 
-    def test_polyphonic_parts_are_excluded(self) -> None:
+    def test_characters_without_tone8_are_excluded(self) -> None:
         names = {candidate.hanzi for candidate in self.pool}
-        self.assertNotIn("行八", names)
-        self.assertNotIn("阿行", names)
         self.assertNotIn("阿𠀀", names)
 
     def test_length_and_tone_alignment(self) -> None:

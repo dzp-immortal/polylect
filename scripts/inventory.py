@@ -226,10 +226,8 @@ def build(dictionary: Dictionary) -> dict[str, Any]:
         )
 
     initials = []
-    symbols = {row[0] for row in INITIALS}
     for symbol, ipa, manner, place, voiced, example in INITIALS:
-        check = "gh" if symbol == "∅" else symbol
-        if check not in initials_index.get(example, set()):
+        if symbol not in initials_index.get(example, set()):
             raise InventoryError(f"initial {symbol}: example {example!r} not found in NGLI")
         initials.append(
             {
@@ -243,6 +241,7 @@ def build(dictionary: Dictionary) -> dict[str, Any]:
             }
         )
 
+    symbols = {row[0] for row in INITIALS}
     variants = []
     for symbol, base, ipa, kind in INITIAL_VARIANTS:
         if base not in symbols:

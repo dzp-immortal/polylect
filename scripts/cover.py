@@ -1,0 +1,521 @@
+"""Build the word list and the six-layer coverage report (P10).
+
+Two candidate paths (D30): single characters and compounds. Selection
+is greedy over the six coverage layers L1-L6; a chosen candidate is
+never removed and may count toward several layers at once. Layer L4
+only accepts compounds (a single character cannot cover a sandhi
+cell). Output is deterministic: the same inputs always produce the
+same word list, with stable tie-breaking by pool order.
+
+The coverage report is written to the private workspace (it is
+evidence, not product data); ``--strict`` exits 1 when any layer has a
+gap. ``--self-check`` recomputes coverage from the written word list
+and compares it with the report.
+"""
+
+from __future__ import annotations
+
+import argparse
+import os
+import sys
+from collections.abc import Sequence
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any
+
+import yaml  # type: ignore[import-untyped]
+
+try:
+    from scripts.contrasts import FAMILIES
+    from scripts.inventory import FINALS, INITIALS, TONES5
+    from scripts.pool import Candidate, build_pools
+    from scripts.sandhi import LENGTHS, TONE5
+    from scripts.spelling import split
+except ModuleNotFoundError:  # direct execution
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from scripts.contrasts import FAMILIES
+    from scripts.inventory import FINALS, INITIALS, TONES5
+    from scripts.pool import Candidate, build_pools
+    from scripts.sandhi import LENGTHS, TONE5
+    from scripts.spelling import split
+
+SCHEMA_VERSION = 1
+INVENTORY_VERSION = 1
+TEMPLATES_VERSION = 1
+MIN_SINGLES = 70
+MIN_COMPOUNDS = 30
+OUTPUT = Path(__file__).resolve().parents[1] / "packs" / "shanghainese" / "data" / "wordlist.yaml"
+# The report is evidence and lives in the private workspace, not this repo.
+DEFAULT_REPORT = Path(
+    os.environ.get(
+        "POLYLECT_WORKSPACE",
+        Path.home() / "work" / "hobby" / "language" / "polylect",
+    )
+) / "docs" / "coverage-report.md"
+
+# Middle Chinese tone name -> symbol, and the five-way merge.
+NAME_TO_TONE8 = {
+    "陰平": "YinPing",
+    "陽平": "YangPing",
+    "陰上": "YinShang",
+    "陽上": "YangShang",
+    "陰去": "YinQu",
+    "陽去": "YangQu",
+    "陰入": "YinRu",
+    "陽入": "YangRu",
+}
+TONE8_TO_TONE5 = {
+    "YinPing": "YinPing",
+    "YangPing": "YangQu",
+    "YinShang": "YinQu",
+    "YangShang": "YangQu",
+    "YinQu": "YinQu",
+    "YangQu": "YangQu",
+    "YinRu": "YinRu",
+    "YangRu": "YangRu",
+}
+TONE8_SYMBOLS = tuple(NAME_TO_TONE8.values())
+FINAL_SYMBOLS = {row[0] for row in FINALS}
+INITIAL_SYMBOLS = {row[0] for row in INITIALS}
+
+
+class CoverError(RuntimeError):
+    """Raised when the word list cannot be built."""
+
+
+@dataclass
+class Layers:
+    """Coverage state per layer."""
+
+    l1: set[str] = field(default_factory=set)
+    l2: set[str] = field(default_factory=set)
+    l3: set[str] = field(default_factory=set)
+    l4: set[tuple[str, int]] = field(default_factory=set)
+    l5: set[str] = field(default_factory=set)
+
+    def missing(self) -> dict[str, list[str]]:
+        return {
+            "L1": sorted(FINAL_SYMBOLS - self.l1),
+            "L2": sorted(INITIAL_SYMBOLS - self.l2),
+            "L3": [tone for tone in TONE8_SYMBOLS if tone not in self.l3],
+            "L4": [
+                f"{tone5}-{n}"
+                for tone5 in TONE5
+                for n in LENGTHS
+                if (tone5, n) not in self.l4
+            ],
+            "L5": [tone for tone in TONE5 if tone not in self.l5],
+        }
+
+
+@dataclass
+class Parsed:
+    """A candidate split into syllables with tone classes."""
+
+    candidate: Candidate
+    initials: tuple[str, ...]
+    finals: tuple[str, ...]
+    tone8: tuple[str, ...]
+
+    @property
+    def tone5(self) -> str:
+        return TONE8_TO_TONE5[self.tone8[0]]
+
+
+def _parse_tokens(candidate: Candidate) -> tuple[list[str], list[str], list[str]] | None:
+    tokens = candidate.spelling.split()
+    if len(tokens) != len(candidate.hanzi) or len(candidate.tones8) != len(candidate.hanzi):
+        return None
+    initials: list[str] = []
+    finals: list[str] = []
+    tone8s: list[str] = []
+    for token, tone_name in zip(tokens, candidate.tones8, strict=True):
+        tone8 = NAME_TO_TONE8.get(tone_name)
+        if tone8 is None:
+            return None
+        try:
+            syllable = split(token)
+        except ValueError:
+            return None
+        initials.append(syllable.initial)
+        finals.append(syllable.final)
+        tone8s.append(tone8)
+    return initials, finals, tone8s
+
+
+def _parse(candidate: Candidate) -> Parsed | None:
+    parsed = _parse_tokens(candidate)
+    if parsed is None:
+        return None
+    initials, finals, tone8s = parsed
+    return Parsed(candidate, tuple(initials), tuple(finals), tuple(tone8s))
+
+
+def _cover(parsed: Parsed, layers: Layers) -> int:
+    """How many currently-missing slots this candidate would fill."""
+    gained = sum(
+        1 for final in parsed.finals if final in FINAL_SYMBOLS and final not in layers.l1
+    )
+    gained += sum(
+        1 for initial in parsed.initials if initial in INITIAL_SYMBOLS and initial not in layers.l2
+    )
+    gained += sum(1 for tone8 in parsed.tone8 if tone8 not in layers.l3)
+    if not parsed.candidate.is_single:
+        cell = (parsed.tone5, len(parsed.candidate.hanzi))
+        gained += 1 if cell not in layers.l4 else 0
+    elif parsed.tone5 not in layers.l5:
+        gained += 1
+    return gained
+
+
+def _apply(parsed: Parsed, layers: Layers) -> None:
+    layers.l1.update(final for final in parsed.finals if final in FINAL_SYMBOLS)
+    layers.l2.update(initial for initial in parsed.initials if initial in INITIAL_SYMBOLS)
+    layers.l3.update(parsed.tone8)
+    if parsed.candidate.is_single:
+        layers.l5.add(parsed.tone5)
+    else:
+        layers.l4.add((parsed.tone5, len(parsed.candidate.hanzi)))
+
+
+def _select(
+    entries: Sequence[Parsed], layers: Layers, minimum: int, *, singles: bool
+) -> list[Parsed]:
+    """Greedy pick: highest gain first, stable by pool order."""
+    remaining = [item for item in entries if item.candidate.is_single == singles]
+    chosen: list[Parsed] = []
+    while remaining:
+        best_index = max(
+            range(len(remaining)), key=lambda index: (_cover(remaining[index], layers), -index)
+        )
+        best = remaining[best_index]
+        if _cover(best, layers) <= 0 and len(chosen) >= minimum:
+            break
+        remaining.pop(best_index)
+        chosen.append(best)
+        _apply(best, layers)
+    return chosen
+
+
+def build(singles: Sequence[Candidate], compounds: Sequence[Candidate]) -> dict[str, Any]:
+    """Select entries and build the wordlist document."""
+    parsed = [item for item in map(_parse, [*singles, *compounds]) if item is not None]
+
+    layers = Layers()
+    single_entries = _select(parsed, layers, MIN_SINGLES, singles=True)
+    compound_entries = _select(parsed, layers, MIN_COMPOUNDS, singles=False)
+
+    chosen = [*single_entries, *compound_entries]
+    entries = [_entry(index, item) for index, item in enumerate(chosen, start=1)]
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_by": "scripts/cover.py",
+        "inventory_version": INVENTORY_VERSION,
+        "templates_version": TEMPLATES_VERSION,
+        "entries": entries,
+        "summary": summarize(entries),
+    }
+
+
+def _entry(index: int, parsed: Parsed) -> dict[str, Any]:
+    candidate = parsed.candidate
+    entry: dict[str, Any] = {
+        "id": f"w{index:04d}",
+        "hanzi": candidate.hanzi,
+        "hanzi_trad": candidate.hanzi,
+        "roman": {"scheme": "wugniu", "text": candidate.spelling},
+        "ipa": [],
+        "tone_class8": list(parsed.tone8),
+        "tone5": parsed.tone5,
+        "reading_type": "colloquial",
+        "structure": "syllable" if candidate.is_single else "compound",
+        "span": {
+            "range": [0, len(candidate.hanzi)],
+            "template_id": f"{parsed.tone5}-{len(candidate.hanzi)}",
+        },
+        "variants": [],
+        "skills": _skills(parsed),
+        "audio": {"demo": None, "hvpt": []},
+        "duration": None,
+        "weight": candidate.weight,
+        "weight_unit": _weight_unit(candidate.weight),
+        "covers": _covers(parsed),
+        "notes": None,
+    }
+    if candidate.is_single:
+        entry["initial"] = parsed.initials[0]
+        entry["final"] = parsed.finals[0]
+    else:
+        entry["syllables"] = [
+            {
+                "hanzi": hanzi,
+                "roman": token,
+                "initial": initial,
+                "final": final,
+                "tone_class8": tone8,
+            }
+            for hanzi, token, initial, final, tone8 in zip(
+                candidate.hanzi,
+                candidate.spelling.split(),
+                parsed.initials,
+                parsed.finals,
+                parsed.tone8,
+                strict=True,
+            )
+        ]
+    return entry
+
+
+def _weight_unit(weight: str | None) -> str | None:
+    if weight is None:
+        return None
+    return "percent" if weight.endswith("%") else "count"
+
+
+def _skills(parsed: Parsed) -> list[str]:
+    if parsed.candidate.is_single:
+        return [f"tone:{parsed.tone5}:single", "structure:syllable"]
+    skills = [f"tone:{parsed.tone5}:first", "structure:compound"]
+    skills.extend(f"tone:{TONE8_TO_TONE5[tone]}:second" for tone in parsed.tone8[1:])
+    return sorted(set(skills))
+
+
+def _covers(parsed: Parsed) -> list[str]:
+    covers = [f"L1:{final}" for final in sorted(set(parsed.finals)) if final in FINAL_SYMBOLS]
+    # `zh` is an optional initial outside the 27-phoneme inventory; it is
+    # still a real spelling, but it must not inflate L2.
+    covers.extend(
+        f"L2:{initial}"
+        for initial in sorted(set(parsed.initials))
+        if initial in INITIAL_SYMBOLS
+    )
+    covers.extend(f"L3:{tone}" for tone in sorted(set(parsed.tone8)))
+    if parsed.candidate.is_single:
+        covers.append(f"L5:{parsed.tone5}")
+    else:
+        covers.append(f"L4:{parsed.tone5}-{len(parsed.candidate.hanzi)}")
+    return covers
+
+
+def summarize(entries: Sequence[dict[str, Any]]) -> dict[str, Any]:
+    """Recompute the layer summary from ``entries[].covers``."""
+    l1: set[str] = set()
+    l2: set[str] = set()
+    l3: set[str] = set()
+    l4: set[tuple[str, int]] = set()
+    l5: set[str] = set()
+    for entry in entries:
+        for cover in entry["covers"]:
+            layer, _, value = cover.partition(":")
+            if layer == "L1":
+                l1.add(value)
+            elif layer == "L2":
+                l2.add(value)
+            elif layer == "L3":
+                l3.add(value)
+            elif layer == "L4":
+                tone, _, length = value.rpartition("-")
+                l4.add((tone, int(length)))
+            elif layer == "L5":
+                l5.add(value)
+    state = Layers(l1=l1, l2=l2, l3=l3, l4=l4, l5=l5)
+    missing = state.missing()
+    hits = {"L1": len(l1), "L2": len(l2), "L3": len(l3), "L4": len(l4), "L5": len(l5)}
+    targets = {
+        "L1": len(FINAL_SYMBOLS),
+        "L2": len(INITIAL_SYMBOLS),
+        "L3": len(TONE8_SYMBOLS),
+        "L4": len(TONE5) * len(LENGTHS),
+        "L5": len(TONE5),
+    }
+    return {
+        "total": len(entries),
+        "singles": sum(1 for entry in entries if entry["structure"] == "syllable"),
+        "compounds": sum(1 for entry in entries if entry["structure"] == "compound"),
+        "by_layer": {
+            layer: {"target": targets[layer], "hit": hits[layer], "missing": missing[layer]}
+            for layer in targets
+        }
+        | {
+            "L6": {
+                "target": len(FAMILIES),
+                "hit": len(FAMILIES),
+                "missing": [],
+                "note": "from contrasts.yaml",
+            }
+        },
+        "waivers": [],
+    }
+
+
+def validate(document: dict[str, Any]) -> list[str]:
+    """Return wordlist contract violations (empty means valid)."""
+    errors: list[str] = []
+    entries = document.get("entries", [])
+    summary = document.get("summary", {})
+    if summary.get("singles", 0) < MIN_SINGLES:
+        errors.append(f"singles {summary.get('singles')} < {MIN_SINGLES}")
+    if summary.get("compounds", 0) < MIN_COMPOUNDS:
+        errors.append(f"compounds {summary.get('compounds')} < {MIN_COMPOUNDS}")
+
+    ids = [entry["id"] for entry in entries]
+    if len(ids) != len(set(ids)):
+        errors.append("duplicate ids")
+
+    for entry in entries:
+        errors.extend(_validate_entry(entry))
+
+    recount = summarize(entries)
+    for layer in ("L1", "L2", "L3", "L4", "L5"):
+        expected = summary["by_layer"][layer]
+        actual = recount["by_layer"][layer]
+        if expected.get("hit") != actual["hit"] or expected.get("missing") != actual["missing"]:
+            errors.append(f"{layer}: summary does not match recomputation")
+    return errors
+
+
+def _validate_entry(entry: dict[str, Any]) -> list[str]:
+    errors: list[str] = []
+    entry_id = entry["id"]
+    if entry["structure"] == "syllable" and len(entry["hanzi"]) != 1:
+        errors.append(f"{entry_id}: syllable with multi-character hanzi")
+    if entry["structure"] == "compound":
+        if len(entry.get("syllables", [])) != len(entry["hanzi"]):
+            errors.append(f"{entry_id}: syllables length mismatch")
+        if entry["span"]["range"][1] != len(entry["hanzi"]):
+            errors.append(f"{entry_id}: span range does not match hanzi")
+        if not any(cover.startswith("L4:") for cover in entry["covers"]):
+            errors.append(f"{entry_id}: compound missing L4 cover")
+    if entry["tone5"] not in {row[0] for row in TONES5}:
+        errors.append(f"{entry_id}: bad tone5")
+    if not entry["skills"]:
+        errors.append(f"{entry_id}: no skills")
+    if not entry["covers"]:
+        errors.append(f"{entry_id}: no covers")
+    return errors
+
+
+def write(document: dict[str, Any], path: Path) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        yaml.safe_dump(document, allow_unicode=True, sort_keys=True),
+        encoding="utf-8",
+    )
+
+
+def report(document: dict[str, Any], path: Path) -> None:
+    """Write the Markdown coverage report (evidence, private workspace)."""
+    summary = document["summary"]
+    lines = [
+        "# 上海话内容覆盖报告",
+        "",
+        f"> 由 `{document['generated_by']}` 生成。",
+        "> 层目标来自 `packs/shanghainese/requirements.md` PS5。",
+        "",
+        "## 汇总",
+        "",
+        f"- 条目总数：{summary['total']}",
+        f"- 单字：{summary['singles']}（下限 {MIN_SINGLES}）",
+        f"- 多字词：{summary['compounds']}（下限 {MIN_COMPOUNDS}）",
+        "",
+        "## 六层",
+        "",
+        "| 层 | target | hit | missing |",
+        "|---|---|---|---|",
+    ]
+    for layer, report_row in summary["by_layer"].items():
+        missing = report_row["missing"]
+        text = ", ".join(missing) if missing else "—"
+        lines.append(f"| {layer} | {report_row['target']} | {report_row['hit']} | {text} |")
+    lines.extend(
+        [
+            "",
+            "## 条目与权重",
+            "",
+            "| id | 汉字 | 罗马字 | 结构 | 权重 | 单位 |",
+            "|---|---|---|---|---|---|",
+        ]
+    )
+    for entry in document["entries"]:
+        weight = entry.get("weight") or "—"
+        unit = entry.get("weight_unit") or "—"
+        lines.append(
+            f"| {entry['id']} | {entry['hanzi']} | {entry['roman']['text']} | "
+            f"{entry['structure']} | {weight} | {unit} |"
+        )
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def self_check(document: dict[str, Any]) -> list[str]:
+    """Recompute coverage from entries and compare against the summary."""
+    recount = summarize(document["entries"])
+    errors: list[str] = []
+    for layer in ("L1", "L2", "L3", "L4", "L5"):
+        expected = document["summary"]["by_layer"][layer]
+        actual = recount["by_layer"][layer]
+        if expected != actual:
+            errors.append(f"{layer}: report {expected} != recomputed {actual}")
+    return errors
+
+
+def _load_and_self_check(path: Path) -> int:
+    if not path.exists():
+        print(f"error: {path} does not exist; run without --self-check first", file=sys.stderr)
+        return 1
+    document = yaml.safe_load(path.read_text(encoding="utf-8"))
+    errors = self_check(document)
+    if errors:
+        for message in errors:
+            print(f"error: {message}", file=sys.stderr)
+        return 1
+    print("ok: self-check matches the report")
+    return 0
+
+
+def main(argv: Sequence[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=OUTPUT)
+    parser.add_argument("--report", type=Path, default=DEFAULT_REPORT)
+    parser.add_argument("--check", action="store_true")
+    parser.add_argument("--self-check", action="store_true")
+    parser.add_argument("--strict", action="store_true", help="exit 1 when a layer is incomplete")
+    args = parser.parse_args(argv)
+
+    if args.self_check:
+        return _load_and_self_check(args.output)
+
+    try:
+        singles, compounds = build_pools()
+    except Exception as exc:  # noqa: BLE001 - CLI boundary
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+
+    document = build(singles, compounds)
+    errors = validate(document)
+    if errors:
+        for message in errors:
+            print(f"error: {message}", file=sys.stderr)
+        return 1
+
+    gaps = {
+        layer: report_row["missing"]
+        for layer, report_row in document["summary"]["by_layer"].items()
+        if report_row["missing"]
+    }
+    if args.strict and gaps:
+        for layer, missing in gaps.items():
+            print(f"gap {layer}: {', '.join(missing)}", file=sys.stderr)
+        return 1
+
+    if args.check:
+        print("ok: wordlist is valid")
+        return 0
+
+    write(document, args.output)
+    report(document, args.report)
+    print(f"ok: wrote {args.output} and {args.report}")
+    return 0
+
+if __name__ == "__main__":
+    raise SystemExit(main())

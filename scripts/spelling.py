@@ -54,6 +54,11 @@ FINALS: tuple[str, ...] = (
 
 FINAL_SET: frozenset[str] = frozenset(FINALS)
 
+SYLLABIC_NASAL_BASES: dict[str, str] = {"mh": "m", "nh": "n", "nk": "ng"}
+
+# Tight-throat initials are variants, not phonemes: fold them onto the base.
+INITIAL_BASES: dict[str, str] = {"mh": "m", "nh": "n", "nk": "ng", "lh": "l", "kn": "gn"}
+
 SYLLABIC_NASALS: dict[str, str] = {
     "mh": "m",
     "nh": "n",
@@ -134,11 +139,17 @@ def split(spelling: str) -> Syllable:
         raise UnclassifiedFinal(spelling, spelling)
 
     if spelling in SYLLABIC_NASALS:
-        return Syllable(spelling, spelling, SYLLABIC_NASALS[spelling], syllabic_nasal=True)
+        return Syllable(
+            spelling,
+            SYLLABIC_NASAL_BASES.get(spelling, spelling),
+            SYLLABIC_NASALS[spelling],
+            syllabic_nasal=True,
+        )
 
-    # Bare finals are zero-initial syllables (/ɦ/), e.g. 阿 `a`, 衣 `i`.
+    # Bare finals are zero-initial syllables, e.g. 阿 `a`, 衣 `i`.
+    # /ɦ/ is spelled `gh` (or `y-`/`w-` before high vowels), not bare.
     if spelling in FINAL_SET:
-        return Syllable(spelling, "gh", spelling, zero_initial=True)
+        return Syllable(spelling, "∅", spelling, zero_initial=True)
 
     zero = _zero_initial(spelling)
     if zero is not None:
@@ -149,7 +160,7 @@ def split(spelling: str) -> Syllable:
             continue
         final = spelling[len(initial) :]
         if final in FINAL_SET:
-            return Syllable(spelling, initial, final)
+            return Syllable(spelling, INITIAL_BASES.get(initial, initial), final)
         if initial in DIGRAPH_INITIALS:
             raise UnclassifiedFinal(spelling, final)
         break
