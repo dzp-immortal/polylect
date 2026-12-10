@@ -1,0 +1,83 @@
+assets:
+- consent: true
+  contour:
+  - - 5
+    - 3
+  duration_ms: null
+  file: audio/w0001-tone-YinPing.wav
+  id: aud-w0001-tone-YinPing
+  item_id: w0001
+  kind: tone_sweep
+  license: GPL-3.0-only
+  sha256: null
+  source: synthesised
+  speaker_id: synthetic
+  tone5: YinPing
+- consent: true
+  contour:
+  - - 3
+    - 4
+  duration_ms: null
+  file: audio/w0002-tone-YinQu.wav
+  id: aud-w0002-tone-YinQu
+  item_id: w0002
+  kind: tone_sweep
+  license: GPL-3.0-only
+  sha256: null
+  source: synthesised
+  speaker_id: synthetic
+  tone5: YinQu
+- consent: true
+  contour:
+  - - 2
+    - 3
+  duration_ms: null
+  file: audio/w0003-tone-YangQu.wav
+  id: aud-w0003-tone-YangQu
+  item_id: w0003
+  kind: tone_sweep
+  license: GPL-3.0-only
+  sha256: null
+  source: synthesised
+  speaker_id: synthetic
+  tone5: YangQu
+- consent: true
+  contour:
+  - - 5
+    - 5
+  duration_ms: null
+  file: audio/w0004-tone-YinRu.wav
+  id: aud-w0004-tone-YinRu
+  item_id: w0004
+  kind: tone_sweep
+  license: GPL-3.0-only
+  sha256: null
+  source: synthesised
+  speaker_id: synthetic
+  tone5: YinRu
+- consent: true
+  contour:
+  - - 1
+    - 2
+  duration_ms: null
+  file: audio/w0005-tone-YangRu.wav
+  id: aud-w0005-tone-YangRu
+  item_id: w0005
+  kind: tone_sweep
+  license: GPL-3.0-only
+  sha256: null
+  source: synthesised
+  speaker_id: synthetic
+  tone5: YangRu
+generated_by: scripts/audio_manifest.py
+schema_version: 1
+summary:
+  demo_items: 0
+  hvpt_items: 0
+  speakers: 1
+  tone_sweeps: 5
+  waivers:
+  - asset: hvpt
+    effect: 音段对立与 HVPT 标记为「音段未测」，不阻塞调型闭环。
+    reason: 0.0.0 没有真人音段素材：主数据集不可下载（WenetSpeech-Wu），YuBao 需登录，自录尚未进行。仅用合成调型哨。
+    remedy: 按 D48 自录或社区录音，每段记录许可与同意书；达到 5 个说话人后由 audio_manifest.py --check 放行。
