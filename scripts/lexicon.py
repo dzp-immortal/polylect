@@ -284,7 +284,7 @@ def _links_document(
                     "word_id": entry["word_id"],
                     "skill_id": skill,
                     "relation": "carrier",
-                    "weight": 0.5,
+                    "weight": 1.0,
                     "source": "scripts/lexicon.py",
                 }
             )

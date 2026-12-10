@@ -3,2436 +3,2436 @@ links:
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0001
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0001
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0002
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0003
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0004
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0004
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0005
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0006
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0006
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0007
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0008
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0008
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0009
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0009
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0010
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0011
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0011
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0012
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0012
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0013
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0013
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0014
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0014
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0015
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0016
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0017
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0017
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0018
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0019
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0019
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0020
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0020
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0021
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0022
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0023
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0024
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0025
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0026
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0027
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0027
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0028
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0029
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0030
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0030
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0031
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0032
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0032
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0033
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0034
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0034
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0035
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0036
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0037
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0038
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0039
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0039
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0040
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0040
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0041
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0041
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0042
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0042
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0043
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0043
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0044
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0044
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0045
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0046
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0047
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0047
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0048
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0048
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0049
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0049
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0050
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0050
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0051
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0052
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0052
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0053
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0053
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0054
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0054
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0055
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0056
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0056
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0057
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0058
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0058
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0059
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0059
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0060
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0060
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0061
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0061
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0062
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0062
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0063
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0064
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0064
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0064
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0065
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0065
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0066
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0067
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0068
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0068
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0069
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0069
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0070
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0070
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0070
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0071
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0072
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0072
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0073
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0073
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0074
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0075
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0076
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0076
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0077
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0078
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0078
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0079
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0079
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0080
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0081
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0082
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0082
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0083
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0083
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0084
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0084
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0085
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0085
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0086
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0086
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0087
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0087
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0088
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0088
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0089
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0089
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0090
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0090
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0091
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0091
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0092
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0092
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0093
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0094
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0094
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0095
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0095
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0096
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0097
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0097
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0098
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0098
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0099
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0099
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0100
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0101
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0101
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0102
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0103
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0103
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0104
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0105
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0105
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0106
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0107
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0107
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0108
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0109
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0110
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0110
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0111
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0111
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0112
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0112
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0113
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0113
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0114
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0114
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0115
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0116
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0116
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0117
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0117
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0118
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0118
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0119
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0119
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0120
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0121
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0122
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0122
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0123
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0124
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0124
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0125
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0126
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0127
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0127
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0128
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0128
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0129
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0130
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0131
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0131
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0132
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0132
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0133
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0134
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0134
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0135
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0136
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0137
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0138
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0139
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0140
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0140
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0141
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0142
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0143
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0144
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0145
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0146
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0146
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0147
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0148
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0148
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0149
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0149
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0150
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0150
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0151
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0151
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0152
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0152
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0153
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0154
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0155
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0155
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0156
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0156
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0157
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0157
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0158
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0158
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0159
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0159
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0160
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0160
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0161
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0161
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0162
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0162
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0163
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0163
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0164
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0164
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0165
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0165
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0166
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0166
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0167
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0168
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0168
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0169
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0170
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0171
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0172
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0172
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0173
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0173
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0174
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0174
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0175
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0176
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0177
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0177
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0178
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0179
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0179
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0180
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0180
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0180
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0181
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0181
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0182
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0182
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0183
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0183
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0184
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0184
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0185
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0185
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0186
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0186
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0187
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0187
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0188
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0189
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0190
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0191
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0191
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0192
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0193
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0193
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0194
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0194
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0195
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0195
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0196
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0196
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0197
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0197
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0198
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0198
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0199
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0199
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0200
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0200
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0201
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0201
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0202
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0203
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0204
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0205
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0206
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0207
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0208
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0209
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0209
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0210
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0210
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0211
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0211
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0212
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0213
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0213
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0214
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0214
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0215
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0215
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0216
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0216
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0217
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0217
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0218
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0219
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0219
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0220
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0220
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0221
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0221
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0222
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0223
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0223
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0224
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0224
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0225
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0226
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0226
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0227
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0227
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0228
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0228
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0229
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0229
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0230
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0230
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0231
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0232
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0233
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0233
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0234
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0234
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0235
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0235
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0236
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0237
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0237
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0238
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0238
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0239
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0239
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0240
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0240
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0241
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0242
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0242
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0243
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0244
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0245
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0246
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0247
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0248
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0248
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0249
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0250
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0250
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0251
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0251
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0252
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0252
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0253
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0253
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0254
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0254
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0255
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0256
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0256
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0257
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0257
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0258
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0258
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0259
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0259
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0260
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0261
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0262
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0262
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0263
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0264
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0265
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0265
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0266
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0266
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0267
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0267
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0268
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0268
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0269
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0269
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0270
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0270
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0271
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0272
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0273
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0273
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0274
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0275
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0276
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0276
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0277
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0278
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0278
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0279
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0279
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0280
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0280
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0281
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0282
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0282
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0283
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0283
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0284
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0285
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0285
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0286
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0287
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0287
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0288
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0289
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0289
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0290
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0290
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0291
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0292
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0292
 - relation: carrier
   skill_id: tone:YangRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0293
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0293
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0294
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0294
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0295
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0295
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0296
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0296
 - relation: carrier
   skill_id: tone:YinPing:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0297
 - relation: carrier
   skill_id: tone:YinRu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0297
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0298
 - relation: carrier
   skill_id: tone:YangQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0299
 - relation: carrier
   skill_id: tone:YinQu:single
   source: scripts/lexicon.py
-  weight: 0.5
+  weight: 1.0
   word_id: lex0299
 schema_version: 1
