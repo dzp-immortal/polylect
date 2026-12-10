@@ -87,10 +87,13 @@ class BuildTest(unittest.TestCase):
                 self.assertFalse([c for c in entry["covers"] if c.startswith("L4:")])
 
     def test_summary_recomputes_from_entries(self) -> None:
-        recomputed = summarize(self.document["entries"])
-        # pool_exclusions is provenance, not coverage; compare the rest.
+        recomputed = summarize(
+            self.document["entries"], self.document["summary"].get("teaching_entries", 0)
+        )
+        # Provenance and counts are not coverage; compare the coverage view.
+        ignored = {"pool_exclusions", "teaching_words"}
         self.assertEqual(
-            {k: v for k, v in self.document["summary"].items() if k != "pool_exclusions"},
+            {k: v for k, v in self.document["summary"].items() if k not in ignored},
             recomputed,
         )
 

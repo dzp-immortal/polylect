@@ -1,0 +1,805 @@
+coverage:
+  L1:
+  - i
+  - u
+  - o
+  - aq
+  - eq
+  - in
+  - y
+  - iu
+  - uen
+  - 'on'
+  - iq
+  - a
+  - ia
+  - ua
+  - au
+  - iau
+  - eu
+  - ieu
+  - e
+  - ie
+  - ue
+  - oe
+  - uoe
+  - ioe
+  - an
+  - ian
+  - aon
+  - uaon
+  - en
+  - ion
+  - iaq
+  - uaq
+  - oq
+  - ioq
+  - ueq
+  - er
+  - m
+  - ng
+  - uan
+  - iun
+  - iuq
+  - iaon
+  L2:
+  - sh
+  - ∅
+  - z
+  - g
+  - v
+  - t
+  - ts
+  - l
+  - kh
+  - n
+  - c
+  - p
+  - tsh
+  - k
+  - ph
+  - b
+  - m
+  - ch
+  - f
+  - gn
+  - h
+  - th
+  - gh
+  - j
+  - ng
+  - s
+  - d
+  L3:
+  - YinPing
+  - YinQu
+  - YangPing
+  - YinRu
+  - YangRu
+  - YinShang
+  - YangQu
+  - YangShang
+  L4:
+  - YangRu-2
+  - YangQu-3
+  - YinPing-2
+  - YangQu-2
+  - YinQu-2
+  - YinRu-2
+  - YinRu-3
+  - YinPing-3
+  - YinQu-3
+  - YangRu-3
+  - YinRu-4
+  - YangQu-4
+  - YinPing-4
+  - YangRu-4
+  - YinQu-4
+  - YinPing-5
+  - YangQu-5
+  L5:
+  - YinPing
+  - YinQu
+  - YangQu
+  - YinRu
+  - YangRu
+  L6:
+  - an_aon
+  - aq_eq
+  - entering
+  - iu_ioe
+  - oe_uoe
+  - voicing
+generated_by: scripts/lexicon.py
+items:
+- covers:
+  - L1:i
+  - L2:sh
+  - L3:YinPing
+  - L5:YinPing
+  hanzi: 妗
+  item_id: w0001
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:u
+  - L2:∅
+  - L3:YinQu
+  - L5:YinQu
+  hanzi: 涴
+  item_id: w0002
+  source: wordlist.yaml
+  tone5: YinQu
+- covers:
+  - L1:o
+  - L2:z
+  - L3:YangPing
+  - L5:YangQu
+  hanzi: 茶
+  item_id: w0003
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:aq
+  - L2:g
+  - L3:YinRu
+  - L5:YinRu
+  hanzi: 軋
+  item_id: w0004
+  source: wordlist.yaml
+  tone5: YinRu
+- covers:
+  - L1:eq
+  - L2:v
+  - L3:YangRu
+  - L5:YangRu
+  hanzi: 勿
+  item_id: w0005
+  source: wordlist.yaml
+  tone5: YangRu
+- covers:
+  - L1:in
+  - L2:t
+  - L3:YinShang
+  - L5:YinQu
+  hanzi: 頂
+  item_id: w0006
+  source: wordlist.yaml
+  tone5: YinQu
+- covers:
+  - L1:y
+  - L2:ts
+  - L3:YangQu
+  - L5:YangQu
+  hanzi: 緻
+  item_id: w0007
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:iu
+  - L2:l
+  - L3:YangShang
+  - L5:YangQu
+  hanzi: 侶
+  item_id: w0008
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:uen
+  - L2:kh
+  - L3:YinQu
+  - L5:YinQu
+  hanzi: 睏
+  item_id: w0009
+  source: wordlist.yaml
+  tone5: YinQu
+- covers:
+  - L1:on
+  - L2:n
+  - L3:YangPing
+  - L5:YangQu
+  hanzi: 儂
+  item_id: w0010
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:iq
+  - L2:c
+  - L3:YinRu
+  - L5:YinRu
+  hanzi: 桔
+  item_id: w0011
+  source: wordlist.yaml
+  tone5: YinRu
+- covers:
+  - L1:a
+  - L2:p
+  - L3:YangShang
+  - L5:YangQu
+  hanzi: 爸
+  item_id: w0012
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:ia
+  - L2:tsh
+  - L3:YinQu
+  - L5:YinQu
+  hanzi: 笡
+  item_id: w0013
+  source: wordlist.yaml
+  tone5: YinQu
+- covers:
+  - L1:ua
+  - L2:k
+  - L3:YinPing
+  - L5:YinPing
+  hanzi: 乖
+  item_id: w0014
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:au
+  - L2:ph
+  - L3:YinPing
+  - L5:YinPing
+  hanzi: 脬
+  item_id: w0015
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:iau
+  - L2:b
+  - L3:YangPing
+  - L5:YangQu
+  hanzi: 瓢
+  item_id: w0016
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:eu
+  - L2:m
+  - L3:YangPing
+  - L5:YangQu
+  hanzi: 謀
+  item_id: w0017
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:ieu
+  - L2:ch
+  - L3:YinPing
+  - L5:YinPing
+  hanzi: 丘
+  item_id: w0018
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:e
+  - L2:f
+  - L3:YinPing
+  - L5:YinPing
+  hanzi: 翻
+  item_id: w0019
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:ie
+  - L2:gn
+  - L3:YinQu
+  - L5:YinQu
+  hanzi: 唸
+  item_id: w0020
+  source: wordlist.yaml
+  tone5: YinQu
+- covers:
+  - L1:ue
+  - L2:h
+  - L3:YinPing
+  - L5:YinPing
+  hanzi: 灰
+  item_id: w0021
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:oe
+  - L2:th
+  - L3:YinPing
+  - L5:YinPing
+  hanzi: 貪
+  item_id: w0022
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:uoe
+  - L2:gh
+  - L3:YangPing
+  - L5:YangQu
+  hanzi: 桓
+  item_id: w0023
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:ioe
+  - L2:j
+  - L3:YangPing
+  - L5:YangQu
+  hanzi: 權
+  item_id: w0024
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:an
+  - L2:ng
+  - L3:YangQu
+  - L5:YangQu
+  hanzi: 硬
+  item_id: w0025
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:ian
+  - L2:s
+  - L3:YinPing
+  - L5:YinPing
+  hanzi: 箱
+  item_id: w0026
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:aon
+  - L2:d
+  - L3:YangPing
+  - L5:YangQu
+  hanzi: 唐
+  item_id: w0027
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:uaon
+  - L2:k
+  - L3:YinPing
+  - L5:YinPing
+  hanzi: 洸
+  item_id: w0028
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:en
+  - L2:p
+  - L3:YinShang
+  - L5:YinQu
+  hanzi: 本
+  item_id: w0029
+  source: wordlist.yaml
+  tone5: YinQu
+- covers:
+  - L1:ion
+  - L2:c
+  - L3:YangShang
+  - L5:YangQu
+  hanzi: 迥
+  item_id: w0030
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:iaq
+  - L2:l
+  - L3:YangRu
+  - L5:YangRu
+  hanzi: 略
+  item_id: w0031
+  source: wordlist.yaml
+  tone5: YangRu
+- covers:
+  - L1:uaq
+  - L2:k
+  - L3:YinRu
+  - L5:YinRu
+  hanzi: 刮
+  item_id: w0032
+  source: wordlist.yaml
+  tone5: YinRu
+- covers:
+  - L1:oq
+  - L2:p
+  - L3:YinRu
+  - L5:YinRu
+  hanzi: 剝
+  item_id: w0033
+  source: wordlist.yaml
+  tone5: YinRu
+- covers:
+  - L1:ioq
+  - L2:j
+  - L3:YangRu
+  - L5:YangRu
+  hanzi: 侷
+  item_id: w0034
+  source: wordlist.yaml
+  tone5: YangRu
+- covers:
+  - L1:ueq
+  - L2:k
+  - L3:YinRu
+  - L5:YinRu
+  hanzi: 骨
+  item_id: w0035
+  source: wordlist.yaml
+  tone5: YinRu
+- covers:
+  - L1:er
+  - L2:∅
+  - L3:YangPing
+  - L5:YangQu
+  hanzi: 而
+  item_id: w0036
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:uan
+  - L2:gh
+  - L3:YangPing
+  - L5:YangQu
+  hanzi: 黌
+  item_id: w0039
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:iun
+  - L1:iuq
+  - L2:c
+  - L2:gh
+  - L3:YangRu
+  - L3:YinPing
+  - L4:YangRu-2
+  hanzi: 月均
+  item_id: w0071
+  source: wordlist.yaml
+  tone5: YangRu
+- covers:
+  - L1:eu
+  - L1:iaon
+  - L1:iq
+  - L2:d
+  - L2:gh
+  - L2:gn
+  - L3:YangPing
+  - L3:YangQu
+  - L3:YangRu
+  - L4:YangQu-3
+  hanzi: 旺日頭
+  item_id: w0072
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:iau
+  - L1:ue
+  - L2:c
+  - L2:k
+  - L3:YinPing
+  - L4:YinPing-2
+  hanzi: 交關
+  item_id: w0073
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:a
+  - L1:in
+  - L2:gn
+  - L2:k
+  - L3:YangPing
+  - L3:YinPing
+  - L4:YangQu-2
+  hanzi: 人家
+  item_id: w0074
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:iau
+  - L1:in
+  - L2:gn
+  - L2:s
+  - L3:YangPing
+  - L3:YinShang
+  - L4:YinQu-2
+  hanzi: 小人
+  item_id: w0075
+  source: wordlist.yaml
+  tone5: YinQu
+- covers:
+  - L1:iq
+  - L1:oe
+  - L2:tsh
+  - L2:∅
+  - L3:YinQu
+  - L3:YinRu
+  - L4:YinRu-2
+  hanzi: 一串
+  item_id: w0076
+  source: wordlist.yaml
+  tone5: YinRu
+- covers:
+  - L1:e
+  - L1:in
+  - L1:iq
+  - L2:d
+  - L2:gn
+  - L2:∅
+  - L3:YangPing
+  - L3:YangQu
+  - L3:YinRu
+  - L4:YinRu-3
+  hanzi: 一代人
+  item_id: w0077
+  source: wordlist.yaml
+  tone5: YinRu
+- covers:
+  - L1:eu
+  - L1:o
+  - L2:d
+  - L2:tsh
+  - L2:∅
+  - L3:YangPing
+  - L3:YinPing
+  - L4:YinPing-3
+  hanzi: 丫叉頭
+  item_id: w0078
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:a
+  - L1:in
+  - L1:y
+  - L2:gn
+  - L2:k
+  - L2:ts
+  - L3:YangPing
+  - L3:YinPing
+  - L3:YinShang
+  - L4:YinQu-3
+  hanzi: 主人家
+  item_id: w0079
+  source: wordlist.yaml
+  tone5: YinQu
+- covers:
+  - L1:a
+  - L1:eq
+  - L2:gh
+  - L2:l
+  - L2:ng
+  - L3:YangPing
+  - L3:YangQu
+  - L3:YangRu
+  - L4:YangRu-3
+  hanzi: 兀賴鞋
+  item_id: w0080
+  source: wordlist.yaml
+  tone5: YangRu
+- covers:
+  - L1:iaq
+  - L1:iq
+  - L1:o
+  - L1:u
+  - L2:c
+  - L2:h
+  - L2:k
+  - L2:∅
+  - L3:YinPing
+  - L3:YinQu
+  - L3:YinRu
+  - L4:YinRu-4
+  hanzi: 一個花甲
+  item_id: w0081
+  source: wordlist.yaml
+  tone5: YinRu
+- covers:
+  - L1:an
+  - L1:au
+  - L1:eu
+  - L1:in
+  - L2:d
+  - L2:gn
+  - L2:l
+  - L2:z
+  - L3:YangPing
+  - L3:YangShang
+  - L4:YangQu-4
+  hanzi: 丈人老頭
+  item_id: w0082
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L1:iau
+  - L1:ue
+  - L2:c
+  - L2:k
+  - L3:YinPing
+  - L4:YinPing-4
+  hanzi: 交交關關
+  item_id: w0083
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:aq
+  - L1:eq
+  - L1:ia
+  - L1:iq
+  - L2:gh
+  - L2:gn
+  - L2:p
+  - L2:z
+  - L3:YangQu
+  - L3:YangRu
+  - L3:YinRu
+  - L4:YangRu-4
+  hanzi: 十日八夜
+  item_id: w0084
+  source: wordlist.yaml
+  tone5: YangRu
+- covers:
+  - L1:iq
+  - L1:oe
+  - L2:gn
+  - L2:p
+  - L3:YangRu
+  - L3:YinQu
+  - L4:YinQu-4
+  hanzi: 半半日日
+  item_id: w0085
+  source: wordlist.yaml
+  tone5: YinQu
+- covers:
+  - L1:a
+  - L1:i
+  - L1:ia
+  - L1:oq
+  - L2:f
+  - L2:gn
+  - L2:k
+  - L2:l
+  - L2:∅
+  - L3:YangPing
+  - L3:YangShang
+  - L3:YinPing
+  - L3:YinQu
+  - L3:YinRu
+  - L4:YinPing-5
+  hanzi: 加里福尼亞
+  item_id: w0086
+  source: wordlist.yaml
+  tone5: YinPing
+- covers:
+  - L1:a
+  - L1:ia
+  - L1:iq
+  - L1:iuq
+  - L2:ch
+  - L2:gh
+  - L2:k
+  - L3:YangQu
+  - L3:YangRu
+  - L3:YinPing
+  - L3:YinRu
+  - L4:YangQu-5
+  hanzi: 夜月喫家月
+  item_id: w0087
+  source: wordlist.yaml
+  tone5: YangQu
+- covers:
+  - L6:an_aon
+  hanzi: 㽘/耩
+  item_id: an_aon-001
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:an_aon
+  hanzi: 䂻/狀
+  item_id: an_aon-002
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:aq_eq
+  hanzi: 呐/肭
+  item_id: aq_eq-001
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:aq_eq
+  hanzi: 呷/黑
+  item_id: aq_eq-002
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:entering
+  hanzi: 丅/惑
+  item_id: entering-001
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:entering
+  hanzi: 丅/或
+  item_id: entering-002
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:entering
+  hanzi: 丅/斛
+  item_id: entering-003
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:entering
+  hanzi: 丅/槲
+  item_id: entering-004
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:entering
+  hanzi: 丅/涸
+  item_id: entering-005
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:iu_ioe
+  hanzi: 冔/咺
+  item_id: iu_ioe-001
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:iu_ioe
+  hanzi: 屨/鄄
+  item_id: iu_ioe-002
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:oe_uoe
+  hanzi: 埯/椀
+  item_id: oe_uoe-001
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:oe_uoe
+  hanzi: 广/皖
+  item_id: oe_uoe-002
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:voicing
+  hanzi: 㼭/氐
+  item_id: voicing-001
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:voicing
+  hanzi: 㼭/鞮
+  item_id: voicing-002
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:voicing
+  hanzi: 㼭/骶
+  item_id: voicing-003
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:voicing
+  hanzi: 㽹/凡
+  item_id: voicing-004
+  source: contrasts.yaml
+  tone5: null
+- covers:
+  - L6:voicing
+  hanzi: 㽹/墦
+  item_id: voicing-005
+  source: contrasts.yaml
+  tone5: null
+missing:
+  L1: []
+  L2: []
+  L3: []
+  L4: []
+  L5: []
+  L6: []
+note: 诊断词表独立于教学核心词表，不占其配额（PS7/D58）。
+schema_version: 1

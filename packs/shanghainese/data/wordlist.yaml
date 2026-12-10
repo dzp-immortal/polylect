@@ -104,6 +104,9 @@ entries:
   variants: []
   weight: '10000'
   weight_unit: count
+  word_ids:
+  - lex0248
+  - lex0249
 - audio:
     demo: null
     hvpt: []
@@ -419,6 +422,8 @@ entries:
   variants: []
   weight: null
   weight_unit: null
+  word_ids:
+  - lex0024
 - audio:
     demo: null
     hvpt: []
@@ -909,6 +914,8 @@ entries:
   variants: []
   weight: null
   weight_unit: null
+  word_ids:
+  - lex0074
 - audio:
     demo: null
     hvpt: []
@@ -1014,6 +1021,9 @@ entries:
   variants: []
   weight: null
   weight_unit: null
+  word_ids:
+  - lex0047
+  - lex0054
 - audio:
     demo: null
     hvpt: []
@@ -1959,6 +1969,8 @@ entries:
   variants: []
   weight: null
   weight_unit: null
+  word_ids:
+  - lex0264
 - audio:
     demo: null
     hvpt: []
@@ -2029,6 +2041,8 @@ entries:
   variants: []
   weight: null
   weight_unit: null
+  word_ids:
+  - lex0283
 - audio:
     demo: null
     hvpt: []
@@ -2309,6 +2323,9 @@ entries:
   variants: []
   weight: null
   weight_unit: null
+  word_ids:
+  - lex0085
+  - lex0138
 - audio:
     demo: null
     hvpt: []
@@ -4092,6 +4109,11818 @@ entries:
   variants: []
   weight: null
   weight_unit: null
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 老
+  hanzi_trad: 老
+  id: w0101
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: lau
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0001
+  word_ids:
+  - lex0001
+  - lex0018
+  - lex0131
+  - lex0132
+  - lex0276
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 師
+  hanzi_trad: 師
+  id: w0102
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sy
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0001
+  word_ids:
+  - lex0001
+  - lex0009
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 朋
+  hanzi_trad: 朋
+  id: w0103
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ban
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0002
+  word_ids:
+  - lex0002
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 友
+  hanzi_trad: 友
+  id: w0104
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: yeu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0002
+  word_ids:
+  - lex0002
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 護
+  hanzi_trad: 護
+  id: w0105
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: wu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0003
+  word_ids:
+  - lex0003
+  - lex0193
+  - lex0282
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 士
+  hanzi_trad: 士
+  id: w0106
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zy
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0003
+  word_ids:
+  - lex0003
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 警
+  hanzi_trad: 警
+  id: w0107
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: cin
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0004
+  word_ids:
+  - lex0004
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 察
+  hanzi_trad: 察
+  id: w0108
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshaq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0004
+  word_ids:
+  - lex0004
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 司
+  hanzi_trad: 司
+  id: w0109
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sy
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0005
+  word_ids:
+  - lex0005
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 機
+  hanzi_trad: 機
+  id: w0110
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ci
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0005
+  word_ids:
+  - lex0005
+  - lex0062
+  - lex0073
+  - lex0188
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 工
+  hanzi_trad: 工
+  id: w0111
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: kon
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0006
+  word_ids:
+  - lex0006
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 人
+  hanzi_trad: 人
+  id: w0112
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gnin
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0006
+  word_ids:
+  - lex0006
+  - lex0008
+  - lex0013
+  - lex0014
+  - lex0015
+  - lex0016
+  - lex0017
+  - lex0018
+  - lex0153
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 農
+  hanzi_trad: 農
+  id: w0113
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: non
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0007
+  word_ids:
+  - lex0007
+  - lex0056
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 民
+  hanzi_trad: 民
+  id: w0114
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: min
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0007
+  word_ids:
+  - lex0007
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 商
+  hanzi_trad: 商
+  id: w0115
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: saon
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0008
+  word_ids:
+  - lex0008
+  - lex0058
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 律
+  hanzi_trad: 律
+  id: w0116
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: liq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0009
+  word_ids:
+  - lex0009
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 記
+  hanzi_trad: 記
+  id: w0117
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ci
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0010
+  word_ids:
+  - lex0010
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 者
+  hanzi_trad: 者
+  id: w0118
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tse
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0010
+  word_ids:
+  - lex0010
+  - lex0293
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 歌
+  hanzi_trad: 歌
+  id: w0119
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ku
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0011
+  word_ids:
+  - lex0011
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 手
+  hanzi_trad: 手
+  id: w0120
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: seu
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0011
+  word_ids:
+  - lex0011
+  - lex0073
+  - lex0167
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鄰
+  hanzi_trad: 鄰
+  id: w0121
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: lin
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0012
+  word_ids:
+  - lex0012
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 居
+  hanzi_trad: 居
+  id: w0122
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ciu
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0012
+  word_ids:
+  - lex0012
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 客
+  hanzi_trad: 客
+  id: w0123
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: khaq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0013
+  word_ids:
+  - lex0013
+  - lex0069
+  - lex0107
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 主
+  hanzi_trad: 主
+  id: w0124
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsy
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0014
+  word_ids:
+  - lex0014
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 男
+  hanzi_trad: 男
+  id: w0125
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: noe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0015
+  word_ids:
+  - lex0015
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 大
+  hanzi_trad: 大
+  id: w0126
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: da
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0016
+  word_ids:
+  - lex0016
+  - lex0089
+  - lex0133
+  - lex0225
+  - lex0296
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 小
+  hanzi_trad: 小
+  id: w0127
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: siau
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0017
+  word_ids:
+  - lex0017
+  - lex0028
+  - lex0095
+  - lex0130
+  - lex0226
+  - lex0228
+  - lex0277
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 孩
+  hanzi_trad: 孩
+  id: w0128
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ghe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0019
+  word_ids:
+  - lex0019
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 子
+  hanzi_trad: 子
+  id: w0129
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsy
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0019
+  word_ids:
+  - lex0019
+  - lex0020
+  - lex0072
+  - lex0076
+  - lex0134
+  - lex0135
+  - lex0150
+  - lex0164
+  - lex0165
+  - lex0166
+  - lex0231
+  - lex0250
+  - lex0251
+  - lex0252
+  - lex0253
+  - lex0254
+  - lex0256
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 兒
+  hanzi_trad: 兒
+  id: w0130
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: er
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0020
+  word_ids:
+  - lex0020
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 哥
+  hanzi_trad: 哥
+  id: w0131
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ku
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0021
+  word_ids:
+  - lex0021
+  - lex0146
+  - lex0148
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 姐
+  hanzi_trad: 姐
+  id: w0132
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsia
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0022
+  word_ids:
+  - lex0022
+  - lex0028
+  - lex0147
+  - lex0149
+  - lex0151
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 妹
+  hanzi_trad: 妹
+  id: w0133
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: me
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0023
+  word_ids:
+  - lex0023
+  - lex0151
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 媽
+  hanzi_trad: 媽
+  id: w0134
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: mha
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0025
+  word_ids:
+  - lex0025
+  - lex0143
+  - lex0145
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 叔
+  hanzi_trad: 叔
+  id: w0135
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: soq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0026
+  word_ids:
+  - lex0026
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 阿
+  hanzi_trad: 阿
+  id: w0136
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: aq
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0027
+  word_ids:
+  - lex0027
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 姨
+  hanzi_trad: 姨
+  id: w0137
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: yi
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0027
+  word_ids:
+  - lex0027
+  - lex0145
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 今
+  hanzi_trad: 今
+  id: w0138
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: cin
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0029
+  word_ids:
+  - lex0029
+  - lex0034
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 天
+  hanzi_trad: 天
+  id: w0139
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: thi
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0029
+  word_ids:
+  - lex0029
+  - lex0030
+  - lex0036
+  - lex0037
+  - lex0038
+  - lex0173
+  - lex0177
+  - lex0178
+  - lex0179
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 前
+  hanzi_trad: 前
+  id: w0140
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zi
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0030
+  word_ids:
+  - lex0030
+  - lex0033
+  - lex0035
+  - lex0124
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 夜
+  hanzi_trad: 夜
+  id: w0141
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ya
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0031
+  word_ids:
+  - lex0031
+  - lex0032
+  - lex0158
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 裏
+  hanzi_trad: 裏
+  id: w0142
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: li
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0031
+  word_ids:
+  - lex0031
+  - lex0125
+  - lex0298
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 半
+  hanzi_trad: 半
+  id: w0143
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: poe
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0032
+  word_ids:
+  - lex0032
+  - lex0116
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 以
+  hanzi_trad: 以
+  id: w0144
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: i
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0033
+  word_ids:
+  - lex0033
+  - lex0292
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 年
+  hanzi_trad: 年
+  id: w0145
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gni
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0034
+  word_ids:
+  - lex0034
+  - lex0035
+  - lex0201
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 春
+  hanzi_trad: 春
+  id: w0146
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshen
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0036
+  word_ids:
+  - lex0036
+  - lex0042
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 秋
+  hanzi_trad: 秋
+  id: w0147
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshieu
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0037
+  word_ids:
+  - lex0037
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 冬
+  hanzi_trad: 冬
+  id: w0148
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ton
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0038
+  word_ids:
+  - lex0038
+  - lex0236
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 星
+  hanzi_trad: 星
+  id: w0149
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sin
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0039
+  word_ids:
+  - lex0039
+  - lex0175
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 期
+  hanzi_trad: 期
+  id: w0150
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ji
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0039
+  word_ids:
+  - lex0039
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 禮
+  hanzi_trad: 禮
+  id: w0151
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: li
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0040
+  word_ids:
+  - lex0040
+  - lex0108
+  - lex0198
+  - lex0199
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 拜
+  hanzi_trad: 拜
+  id: w0152
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pa
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0040
+  word_ids:
+  - lex0040
+  - lex0201
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 節
+  hanzi_trad: 節
+  id: w0153
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsiq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0041
+  word_ids:
+  - lex0041
+  - lex0042
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 日
+  hanzi_trad: 日
+  id: w0154
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zeq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0041
+  word_ids:
+  - lex0041
+  - lex0047
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 美
+  hanzi_trad: 美
+  id: w0155
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: mhe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0043
+  word_ids:
+  - lex0043
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 國
+  hanzi_trad: 國
+  id: w0156
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: koq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0043
+  word_ids:
+  - lex0043
+  - lex0044
+  - lex0045
+  - lex0046
+  - lex0053
+  - lex0195
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 英
+  hanzi_trad: 英
+  id: w0157
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: in
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0044
+  word_ids:
+  - lex0044
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 法
+  hanzi_trad: 法
+  id: w0158
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: faq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0045
+  word_ids:
+  - lex0045
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 德
+  hanzi_trad: 德
+  id: w0159
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: teq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0046
+  word_ids:
+  - lex0046
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 北
+  hanzi_trad: 北
+  id: w0160
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: poq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0048
+  word_ids:
+  - lex0048
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 京
+  hanzi_trad: 京
+  id: w0161
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: cin
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0048
+  word_ids:
+  - lex0048
+  - lex0049
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 南
+  hanzi_trad: 南
+  id: w0162
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: noe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0049
+  word_ids:
+  - lex0049
+  - lex0237
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 杭
+  hanzi_trad: 杭
+  id: w0163
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ghaon
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0050
+  word_ids:
+  - lex0050
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 州
+  hanzi_trad: 州
+  id: w0164
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tseu
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0050
+  word_ids:
+  - lex0050
+  - lex0051
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 蘇
+  hanzi_trad: 蘇
+  id: w0165
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: su
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0051
+  word_ids:
+  - lex0051
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 臺
+  hanzi_trad: 臺
+  id: w0166
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: de
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0052
+  word_ids:
+  - lex0052
+  - lex0191
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 灣
+  hanzi_trad: 灣
+  id: w0167
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ue
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0052
+  word_ids:
+  - lex0052
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 外
+  hanzi_trad: 外
+  id: w0168
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: nga
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0053
+  word_ids:
+  - lex0053
+  - lex0126
+  - lex0140
+  - lex0141
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 地
+  hanzi_trad: 地
+  id: w0169
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: di
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0054
+  word_ids:
+  - lex0054
+  - lex0185
+  - lex0187
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 城
+  hanzi_trad: 城
+  id: w0170
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zen
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0055
+  word_ids:
+  - lex0055
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 市
+  hanzi_trad: 市
+  id: w0171
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zy
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0055
+  word_ids:
+  - lex0055
+  - lex0065
+  - lex0066
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 村
+  hanzi_trad: 村
+  id: w0172
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshen
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0056
+  word_ids:
+  - lex0056
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 家
+  hanzi_trad: 家
+  id: w0173
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: cia
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0057
+  word_ids:
+  - lex0057
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鄉
+  hanzi_trad: 鄉
+  id: w0174
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: shian
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0057
+  word_ids:
+  - lex0057
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 店
+  hanzi_trad: 店
+  id: w0175
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ti
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0058
+  word_ids:
+  - lex0058
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 賓
+  hanzi_trad: 賓
+  id: w0176
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pin
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0059
+  word_ids:
+  - lex0059
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 館
+  hanzi_trad: 館
+  id: w0177
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: kuoe
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0059
+  word_ids:
+  - lex0059
+  - lex0064
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 公
+  hanzi_trad: 公
+  id: w0178
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: kon
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0060
+  word_ids:
+  - lex0060
+  - lex0070
+  - lex0129
+  - lex0140
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 園
+  hanzi_trad: 園
+  id: w0179
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: yoe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0060
+  word_ids:
+  - lex0060
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 車
+  hanzi_trad: 車
+  id: w0180
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsho
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0061
+  word_ids:
+  - lex0061
+  - lex0186
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 站
+  hanzi_trad: 站
+  id: w0181
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ze
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0061
+  word_ids:
+  - lex0061
+  - lex0191
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 場
+  hanzi_trad: 場
+  id: w0182
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zan
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0062
+  word_ids:
+  - lex0062
+  - lex0066
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 碼
+  hanzi_trad: 碼
+  id: w0183
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: mo
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0063
+  word_ids:
+  - lex0063
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 頭
+  hanzi_trad: 頭
+  id: w0184
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: deu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0063
+  word_ids:
+  - lex0063
+  - lex0077
+  - lex0155
+  - lex0257
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 圖
+  hanzi_trad: 圖
+  id: w0185
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: du
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0064
+  word_ids:
+  - lex0064
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 書
+  hanzi_trad: 書
+  id: w0186
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sy
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0064
+  word_ids:
+  - lex0064
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 超
+  hanzi_trad: 超
+  id: w0187
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshau
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0065
+  word_ids:
+  - lex0065
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 廁
+  hanzi_trad: 廁
+  id: w0188
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshy
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0067
+  word_ids:
+  - lex0067
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 所
+  hanzi_trad: 所
+  id: w0189
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: su
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0067
+  word_ids:
+  - lex0067
+  - lex0292
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 臥
+  hanzi_trad: 臥
+  id: w0190
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ngu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0068
+  word_ids:
+  - lex0068
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 室
+  hanzi_trad: 室
+  id: w0191
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: seq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0068
+  word_ids:
+  - lex0068
+  - lex0070
+  - lex0180
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 廳
+  hanzi_trad: 廳
+  id: w0192
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: thin
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0069
+  word_ids:
+  - lex0069
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 辦
+  hanzi_trad: 辦
+  id: w0193
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: be
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0070
+  word_ids:
+  - lex0070
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 大
+  hanzi_trad: 大
+  id: w0194
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: du
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0071
+  word_ids:
+  - lex0071
+  - lex0095
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 門
+  hanzi_trad: 門
+  id: w0195
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: men
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0071
+  word_ids:
+  - lex0071
+  - lex0183
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 桌
+  hanzi_trad: 桌
+  id: w0196
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsoq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0072
+  word_ids:
+  - lex0072
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 冰
+  hanzi_trad: 冰
+  id: w0197
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pin
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0074
+  word_ids:
+  - lex0074
+  - lex0160
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 麪
+  hanzi_trad: 麪
+  id: w0198
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: mi
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0075
+  word_ids:
+  - lex0075
+  - lex0078
+  - lex0229
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 條
+  hanzi_trad: 條
+  id: w0199
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: diau
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0075
+  word_ids:
+  - lex0075
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 包
+  hanzi_trad: 包
+  id: w0200
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pau
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0076
+  word_ids:
+  - lex0076
+  - lex0078
+  - lex0170
+  - lex0200
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 饅
+  hanzi_trad: 饅
+  id: w0201
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: moe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0077
+  word_ids:
+  - lex0077
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 蘋
+  hanzi_trad: 蘋
+  id: w0202
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: bin
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0079
+  word_ids:
+  - lex0079
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 果
+  hanzi_trad: 果
+  id: w0203
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ku
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0079
+  word_ids:
+  - lex0079
+  - lex0161
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 香
+  hanzi_trad: 香
+  id: w0204
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: shian
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0080
+  word_ids:
+  - lex0080
+  - lex0242
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 蕉
+  hanzi_trad: 蕉
+  id: w0205
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsiau
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0080
+  word_ids:
+  - lex0080
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 西
+  hanzi_trad: 西
+  id: w0206
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: si
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0081
+  word_ids:
+  - lex0081
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 瓜
+  hanzi_trad: 瓜
+  id: w0207
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ko
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0081
+  word_ids:
+  - lex0081
+  - lex0235
+  - lex0236
+  - lex0237
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 蔬
+  hanzi_trad: 蔬
+  id: w0208
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: su
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0082
+  word_ids:
+  - lex0082
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 菜
+  hanzi_trad: 菜
+  id: w0209
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshe
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0082
+  word_ids:
+  - lex0082
+  - lex0083
+  - lex0234
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 白
+  hanzi_trad: 白
+  id: w0210
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: baq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0083
+  word_ids:
+  - lex0083
+  - lex0092
+  - lex0162
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 蘿
+  hanzi_trad: 蘿
+  id: w0211
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: lu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0084
+  word_ids:
+  - lex0084
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 蔔
+  hanzi_trad: 蔔
+  id: w0212
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: boq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0084
+  word_ids:
+  - lex0084
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 肉
+  hanzi_trad: 肉
+  id: w0213
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gnioq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0085
+  word_ids:
+  - lex0085
+  - lex0086
+  - lex0087
+  - lex0088
+  - lex0238
+  - lex0239
+  - lex0240
+  - lex0244
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 牛
+  hanzi_trad: 牛
+  id: w0214
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gnieu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0086
+  word_ids:
+  - lex0086
+  - lex0136
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 雞
+  hanzi_trad: 雞
+  id: w0215
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ci
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0087
+  word_ids:
+  - lex0087
+  - lex0129
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 魚
+  hanzi_trad: 魚
+  id: w0216
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ng
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0088
+  word_ids:
+  - lex0088
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 蒜
+  hanzi_trad: 蒜
+  id: w0217
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: soe
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0089
+  word_ids:
+  - lex0089
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 紅
+  hanzi_trad: 紅
+  id: w0218
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ghon
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0090
+  word_ids:
+  - lex0090
+  - lex0163
+  - lex0200
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 色
+  hanzi_trad: 色
+  id: w0219
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: seq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0090
+  word_ids:
+  - lex0090
+  - lex0091
+  - lex0092
+  - lex0093
+  - lex0094
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 藍
+  hanzi_trad: 藍
+  id: w0220
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: le
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0091
+  word_ids:
+  - lex0091
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 黑
+  hanzi_trad: 黑
+  id: w0221
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: heq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0093
+  word_ids:
+  - lex0093
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 綠
+  hanzi_trad: 綠
+  id: w0222
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: loq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0094
+  word_ids:
+  - lex0094
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 高
+  hanzi_trad: 高
+  id: w0223
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: kau
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0096
+  word_ids:
+  - lex0096
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 低
+  hanzi_trad: 低
+  id: w0224
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ti
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0096
+  word_ids:
+  - lex0096
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 快
+  hanzi_trad: 快
+  id: w0225
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: khua
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0097
+  word_ids:
+  - lex0097
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 慢
+  hanzi_trad: 慢
+  id: w0226
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: me
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0097
+  word_ids:
+  - lex0097
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 早
+  hanzi_trad: 早
+  id: w0227
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsau
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0098
+  word_ids:
+  - lex0098
+  - lex0261
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 晚
+  hanzi_trad: 晚
+  id: w0228
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ue
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0098
+  word_ids:
+  - lex0098
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 新
+  hanzi_trad: 新
+  id: w0229
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sin
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0099
+  word_ids:
+  - lex0099
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 舊
+  hanzi_trad: 舊
+  id: w0230
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: jieu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0099
+  word_ids:
+  - lex0099
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 胖
+  hanzi_trad: 胖
+  id: w0231
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: phaon
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0100
+  word_ids:
+  - lex0100
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 瘦
+  hanzi_trad: 瘦
+  id: w0232
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: seu
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0100
+  word_ids:
+  - lex0100
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 寬
+  hanzi_trad: 寬
+  id: w0233
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: khuoe
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0101
+  word_ids:
+  - lex0101
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 窄
+  hanzi_trad: 窄
+  id: w0234
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsaq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0101
+  word_ids:
+  - lex0101
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 謝
+  hanzi_trad: 謝
+  id: w0235
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zia
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0102
+  word_ids:
+  - lex0102
+  - lex0268
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 恭
+  hanzi_trad: 恭
+  id: w0236
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: kon
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0103
+  word_ids:
+  - lex0103
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 喜
+  hanzi_trad: 喜
+  id: w0237
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: shi
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0103
+  word_ids:
+  - lex0103
+  - lex0112
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 麻
+  hanzi_trad: 麻
+  id: w0238
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: mo
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0104
+  word_ids:
+  - lex0104
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 煩
+  hanzi_trad: 煩
+  id: w0239
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ve
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0104
+  word_ids:
+  - lex0104
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 幫
+  hanzi_trad: 幫
+  id: w0240
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: paon
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0105
+  word_ids:
+  - lex0105
+  - lex0280
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 忙
+  hanzi_trad: 忙
+  id: w0241
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: maon
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0105
+  word_ids:
+  - lex0105
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 原
+  hanzi_trad: 原
+  id: w0242
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gnioe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0106
+  word_ids:
+  - lex0106
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 諒
+  hanzi_trad: 諒
+  id: w0243
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: lian
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0106
+  word_ids:
+  - lex0106
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 氣
+  hanzi_trad: 氣
+  id: w0244
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: chi
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0107
+  word_ids:
+  - lex0107
+  - lex0173
+  - lex0277
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 貌
+  hanzi_trad: 貌
+  id: w0245
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: mau
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0108
+  word_ids:
+  - lex0108
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 開
+  hanzi_trad: 開
+  id: w0246
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: khe
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0109
+  word_ids:
+  - lex0109
+  - lex0287
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 心
+  hanzi_trad: 心
+  id: w0247
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sin
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0109
+  word_ids:
+  - lex0109
+  - lex0159
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 幸
+  hanzi_trad: 幸
+  id: w0248
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: yin
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0110
+  word_ids:
+  - lex0110
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 福
+  hanzi_trad: 福
+  id: w0249
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: foq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0110
+  word_ids:
+  - lex0110
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 滿
+  hanzi_trad: 滿
+  id: w0250
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: moe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0111
+  word_ids:
+  - lex0111
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 意
+  hanzi_trad: 意
+  id: w0251
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: i
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0111
+  word_ids:
+  - lex0111
+  - lex0266
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 歡
+  hanzi_trad: 歡
+  id: w0252
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: huoe
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0112
+  word_ids:
+  - lex0112
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 一
+  hanzi_trad: 一
+  id: w0253
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: iq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0113
+  word_ids:
+  - lex0113
+  - lex0114
+  - lex0116
+  - lex0117
+  - lex0118
+  - lex0203
+  - lex0209
+  - lex0222
+  - lex0223
+  - lex0224
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 個
+  hanzi_trad: 個
+  id: w0254
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ku
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0113
+  word_ids:
+  - lex0113
+  - lex0299
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 第
+  hanzi_trad: 第
+  id: w0255
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: di
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0114
+  word_ids:
+  - lex0114
+  - lex0115
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 二
+  hanzi_trad: 二
+  id: w0256
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gni
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0115
+  word_ids:
+  - lex0115
+  - lex0210
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 起
+  hanzi_trad: 起
+  id: w0257
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: chi
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0117
+  word_ids:
+  - lex0117
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 直
+  hanzi_trad: 直
+  id: w0258
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zeq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0118
+  word_ids:
+  - lex0118
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 立
+  hanzi_trad: 立
+  id: w0259
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: liq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0119
+  word_ids:
+  - lex0119
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 刻
+  hanzi_trad: 刻
+  id: w0260
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: kheq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0119
+  word_ids:
+  - lex0119
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 剛
+  hanzi_trad: 剛
+  id: w0261
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: kaon
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0120
+  word_ids:
+  - lex0120
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 常
+  hanzi_trad: 常
+  id: w0262
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zan
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0121
+  word_ids:
+  - lex0121
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 總
+  hanzi_trad: 總
+  id: w0263
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tson
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0122
+  word_ids:
+  - lex0122
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 是
+  hanzi_trad: 是
+  id: w0264
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zy
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0122
+  word_ids:
+  - lex0122
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 有
+  hanzi_trad: 有
+  id: w0265
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: yeu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0123
+  word_ids:
+  - lex0123
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 時
+  hanzi_trad: 時
+  id: w0266
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zy
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0123
+  word_ids:
+  - lex0123
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 候
+  hanzi_trad: 候
+  id: w0267
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gheu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0123
+  word_ids:
+  - lex0123
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 邊
+  hanzi_trad: 邊
+  id: w0268
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pi
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0124
+  word_ids:
+  - lex0124
+  - lex0127
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 面
+  hanzi_trad: 面
+  id: w0269
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: mi
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0125
+  word_ids:
+  - lex0125
+  - lex0126
+  - lex0128
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 旁
+  hanzi_trad: 旁
+  id: w0270
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: baon
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0127
+  word_ids:
+  - lex0127
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 對
+  hanzi_trad: 對
+  id: w0271
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: te
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0128
+  word_ids:
+  - lex0128
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 狗
+  hanzi_trad: 狗
+  id: w0272
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: keu
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0130
+  word_ids:
+  - lex0130
+  - lex0139
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鼠
+  hanzi_trad: 鼠
+  id: w0273
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshy
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0131
+  word_ids:
+  - lex0131
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 虎
+  hanzi_trad: 虎
+  id: w0274
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: hu
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0132
+  word_ids:
+  - lex0132
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 象
+  hanzi_trad: 象
+  id: w0275
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zian
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0133
+  word_ids:
+  - lex0133
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 猴
+  hanzi_trad: 猴
+  id: w0276
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gheu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0134
+  word_ids:
+  - lex0134
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 兔
+  hanzi_trad: 兔
+  id: w0277
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: thu
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0135
+  word_ids:
+  - lex0135
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 羊
+  hanzi_trad: 羊
+  id: w0278
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: yan
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0137
+  word_ids:
+  - lex0137
+  - lex0238
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 婆
+  hanzi_trad: 婆
+  id: w0279
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: bu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0141
+  word_ids:
+  - lex0141
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 舅
+  hanzi_trad: 舅
+  id: w0280
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: jieu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0142
+  word_ids:
+  - lex0142
+  - lex0143
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 姑
+  hanzi_trad: 姑
+  id: w0281
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ku
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0144
+  word_ids:
+  - lex0144
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 表
+  hanzi_trad: 表
+  id: w0282
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: piau
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0146
+  word_ids:
+  - lex0146
+  - lex0147
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 堂
+  hanzi_trad: 堂
+  id: w0283
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: daon
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0148
+  word_ids:
+  - lex0148
+  - lex0149
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 侄
+  hanzi_trad: 侄
+  id: w0284
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zeq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0150
+  word_ids:
+  - lex0150
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 同
+  hanzi_trad: 同
+  id: w0285
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: don
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0152
+  word_ids:
+  - lex0152
+  - lex0266
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 學
+  hanzi_trad: 學
+  id: w0286
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ghoq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0152
+  word_ids:
+  - lex0152
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 病
+  hanzi_trad: 病
+  id: w0287
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: bin
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0153
+  word_ids:
+  - lex0153
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 藥
+  hanzi_trad: 藥
+  id: w0288
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: yaq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0154
+  word_ids:
+  - lex0154
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 痛
+  hanzi_trad: 痛
+  id: w0289
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: thon
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0155
+  word_ids:
+  - lex0155
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 身
+  hanzi_trad: 身
+  id: w0290
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sen
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0156
+  word_ids:
+  - lex0156
+  - lex0194
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 體
+  hanzi_trad: 體
+  id: w0291
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: thi
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0156
+  word_ids:
+  - lex0156
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 健
+  hanzi_trad: 健
+  id: w0292
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ji
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0157
+  word_ids:
+  - lex0157
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 康
+  hanzi_trad: 康
+  id: w0293
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: khaon
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0157
+  word_ids:
+  - lex0157
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 宵
+  hanzi_trad: 宵
+  id: w0294
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: siau
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0158
+  word_ids:
+  - lex0158
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 點
+  hanzi_trad: 點
+  id: w0295
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ti
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0159
+  word_ids:
+  - lex0159
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 淇
+  hanzi_trad: 淇
+  id: w0296
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ji
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0160
+  word_ids:
+  - lex0160
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 淋
+  hanzi_trad: 淋
+  id: w0297
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: lin
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0160
+  word_ids:
+  - lex0160
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 汁
+  hanzi_trad: 汁
+  id: w0298
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tseq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0161
+  word_ids:
+  - lex0161
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 酒
+  hanzi_trad: 酒
+  id: w0299
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsieu
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0162
+  word_ids:
+  - lex0162
+  - lex0163
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鞋
+  hanzi_trad: 鞋
+  id: w0300
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gha
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0164
+  word_ids:
+  - lex0164
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 襪
+  hanzi_trad: 襪
+  id: w0301
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: maq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0165
+  word_ids:
+  - lex0165
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 帽
+  hanzi_trad: 帽
+  id: w0302
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: mau
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0166
+  word_ids:
+  - lex0166
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 套
+  hanzi_trad: 套
+  id: w0303
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: thau
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0167
+  word_ids:
+  - lex0167
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 眼
+  hanzi_trad: 眼
+  id: w0304
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: nge
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0168
+  word_ids:
+  - lex0168
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鏡
+  hanzi_trad: 鏡
+  id: w0305
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: cin
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0168
+  word_ids:
+  - lex0168
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 項
+  hanzi_trad: 項
+  id: w0306
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ghaon
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0169
+  word_ids:
+  - lex0169
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鍊
+  hanzi_trad: 鍊
+  id: w0307
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: li
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0169
+  word_ids:
+  - lex0169
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 傘
+  hanzi_trad: 傘
+  id: w0308
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: se
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0171
+  word_ids:
+  - lex0171
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鑰
+  hanzi_trad: 鑰
+  id: w0309
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: yaq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0172
+  word_ids:
+  - lex0172
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 匙
+  hanzi_trad: 匙
+  id: w0310
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zy
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0172
+  word_ids:
+  - lex0172
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 月
+  hanzi_trad: 月
+  id: w0311
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gniuq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0174
+  word_ids:
+  - lex0174
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 亮
+  hanzi_trad: 亮
+  id: w0312
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: lian
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0174
+  word_ids:
+  - lex0174
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 雷
+  hanzi_trad: 雷
+  id: w0313
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: le
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0176
+  word_ids:
+  - lex0176
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 晴
+  hanzi_trad: 晴
+  id: w0314
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zin
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0177
+  word_ids:
+  - lex0177
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 陰
+  hanzi_trad: 陰
+  id: w0315
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: in
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0178
+  word_ids:
+  - lex0178
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 熱
+  hanzi_trad: 熱
+  id: w0316
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gniq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0179
+  word_ids:
+  - lex0179
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 實
+  hanzi_trad: 實
+  id: w0317
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zeq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0180
+  word_ids:
+  - lex0180
+  - lex0276
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 驗
+  hanzi_trad: 驗
+  id: w0318
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gni
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0180
+  word_ids:
+  - lex0180
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 電
+  hanzi_trad: 電
+  id: w0319
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: di
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0181
+  word_ids:
+  - lex0181
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 梯
+  hanzi_trad: 梯
+  id: w0320
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: thi
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0181
+  word_ids:
+  - lex0181
+  - lex0182
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 樓
+  hanzi_trad: 樓
+  id: w0321
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: leu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0182
+  word_ids:
+  - lex0182
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 口
+  hanzi_trad: 口
+  id: w0322
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: kheu
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0183
+  word_ids:
+  - lex0183
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 牆
+  hanzi_trad: 牆
+  id: w0323
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zian
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0184
+  word_ids:
+  - lex0184
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 壁
+  hanzi_trad: 壁
+  id: w0324
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: piq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0184
+  word_ids:
+  - lex0184
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 板
+  hanzi_trad: 板
+  id: w0325
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pe
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0185
+  word_ids:
+  - lex0185
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 火
+  hanzi_trad: 火
+  id: w0326
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: hu
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0186
+  word_ids:
+  - lex0186
+  - lex0243
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鐵
+  hanzi_trad: 鐵
+  id: w0327
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: thiq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0187
+  word_ids:
+  - lex0187
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 飛
+  hanzi_trad: 飛
+  id: w0328
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: fi
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0188
+  word_ids:
+  - lex0188
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 輪
+  hanzi_trad: 輪
+  id: w0329
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: len
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0189
+  word_ids:
+  - lex0189
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 船
+  hanzi_trad: 船
+  id: w0330
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zoe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0189
+  word_ids:
+  - lex0189
+  - lex0190
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 座
+  hanzi_trad: 座
+  id: w0331
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0192
+  word_ids:
+  - lex0192
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 位
+  hanzi_trad: 位
+  id: w0332
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: we
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0192
+  word_ids:
+  - lex0192
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 照
+  hanzi_trad: 照
+  id: w0333
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsau
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0193
+  word_ids:
+  - lex0193
+  - lex0281
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 份
+  hanzi_trad: 份
+  id: w0334
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ven
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0194
+  word_ids:
+  - lex0194
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 證
+  hanzi_trad: 證
+  id: w0335
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsen
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0194
+  word_ids:
+  - lex0194
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 慶
+  hanzi_trad: 慶
+  id: w0336
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: chin
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0195
+  word_ids:
+  - lex0195
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 聖
+  hanzi_trad: 聖
+  id: w0337
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sen
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0196
+  word_ids:
+  - lex0196
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 誕
+  hanzi_trad: 誕
+  id: w0338
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: te
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0196
+  word_ids:
+  - lex0196
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 結
+  hanzi_trad: 結
+  id: w0339
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ciq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0197
+  word_ids:
+  - lex0197
+  - lex0288
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 婚
+  hanzi_trad: 婚
+  id: w0340
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: huen
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0197
+  word_ids:
+  - lex0197
+  - lex0198
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 物
+  hanzi_trad: 物
+  id: w0341
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: veq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0199
+  word_ids:
+  - lex0199
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 團
+  hanzi_trad: 團
+  id: w0342
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: doe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0202
+  word_ids:
+  - lex0202
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 圓
+  hanzi_trad: 圓
+  id: w0343
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: yoe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0202
+  word_ids:
+  - lex0202
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 四
+  hanzi_trad: 四
+  id: w0344
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sy
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0204
+  word_ids:
+  - lex0204
+  - lex0211
+  - lex0217
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 六
+  hanzi_trad: 六
+  id: w0345
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: loq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0205
+  word_ids:
+  - lex0205
+  - lex0212
+  - lex0218
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 七
+  hanzi_trad: 七
+  id: w0346
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshiq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0206
+  word_ids:
+  - lex0206
+  - lex0213
+  - lex0219
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 八
+  hanzi_trad: 八
+  id: w0347
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: paq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0207
+  word_ids:
+  - lex0207
+  - lex0214
+  - lex0220
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 九
+  hanzi_trad: 九
+  id: w0348
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: cieu
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0208
+  word_ids:
+  - lex0208
+  - lex0215
+  - lex0221
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 十
+  hanzi_trad: 十
+  id: w0349
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zeq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0209
+  word_ids:
+  - lex0209
+  - lex0210
+  - lex0211
+  - lex0212
+  - lex0213
+  - lex0214
+  - lex0215
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 二
+  hanzi_trad: 二
+  id: w0350
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: er
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0216
+  word_ids:
+  - lex0216
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 十
+  hanzi_trad: 十
+  id: w0351
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: seq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0216
+  word_ids:
+  - lex0216
+  - lex0217
+  - lex0218
+  - lex0219
+  - lex0220
+  - lex0221
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 百
+  hanzi_trad: 百
+  id: w0352
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: paq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0222
+  word_ids:
+  - lex0222
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 千
+  hanzi_trad: 千
+  id: w0353
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshi
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0223
+  word_ids:
+  - lex0223
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 萬
+  hanzi_trad: 萬
+  id: w0354
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ve
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0224
+  word_ids:
+  - lex0224
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 米
+  hanzi_trad: 米
+  id: w0355
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: mi
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0225
+  word_ids:
+  - lex0225
+  - lex0226
+  - lex0227
+  - lex0230
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 玉
+  hanzi_trad: 玉
+  id: w0356
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gnioq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0227
+  word_ids:
+  - lex0227
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 麥
+  hanzi_trad: 麥
+  id: w0357
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: maq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0228
+  word_ids:
+  - lex0228
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 粉
+  hanzi_trad: 粉
+  id: w0358
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: fen
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0229
+  word_ids:
+  - lex0229
+  - lex0230
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 糉
+  hanzi_trad: 糉
+  id: w0359
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tson
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0231
+  word_ids:
+  - lex0231
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 餛
+  hanzi_trad: 餛
+  id: w0360
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: wen
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0232
+  word_ids:
+  - lex0232
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 飩
+  hanzi_trad: 飩
+  id: w0361
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: den
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0232
+  word_ids:
+  - lex0232
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 豆
+  hanzi_trad: 豆
+  id: w0362
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: deu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0233
+  word_ids:
+  - lex0233
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 漿
+  hanzi_trad: 漿
+  id: w0363
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsian
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0233
+  word_ids:
+  - lex0233
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 青
+  hanzi_trad: 青
+  id: w0364
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshin
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0234
+  word_ids:
+  - lex0234
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 黃
+  hanzi_trad: 黃
+  id: w0365
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: waon
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0235
+  word_ids:
+  - lex0235
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鴨
+  hanzi_trad: 鴨
+  id: w0366
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: aq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0239
+  word_ids:
+  - lex0239
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鵝
+  hanzi_trad: 鵝
+  id: w0367
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ngu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0240
+  word_ids:
+  - lex0240
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 蟹
+  hanzi_trad: 蟹
+  id: w0368
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ha
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0241
+  word_ids:
+  - lex0241
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 腸
+  hanzi_trad: 腸
+  id: w0369
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zan
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0242
+  word_ids:
+  - lex0242
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 腿
+  hanzi_trad: 腿
+  id: w0370
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: the
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0243
+  word_ids:
+  - lex0243
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 臘
+  hanzi_trad: 臘
+  id: w0371
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: laq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0244
+  word_ids:
+  - lex0244
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 醋
+  hanzi_trad: 醋
+  id: w0372
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tshu
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0245
+  word_ids:
+  - lex0245
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 糖
+  hanzi_trad: 糖
+  id: w0373
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: daon
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0246
+  word_ids:
+  - lex0246
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 醬
+  hanzi_trad: 醬
+  id: w0374
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsian
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0247
+  word_ids:
+  - lex0247
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 杯
+  hanzi_trad: 杯
+  id: w0375
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pe
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0248
+  word_ids:
+  - lex0248
+  - lex0253
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 壺
+  hanzi_trad: 壺
+  id: w0376
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: wu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0249
+  word_ids:
+  - lex0249
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 盤
+  hanzi_trad: 盤
+  id: w0377
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: boe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0250
+  word_ids:
+  - lex0250
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 刀
+  hanzi_trad: 刀
+  id: w0378
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tau
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0251
+  word_ids:
+  - lex0251
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 叉
+  hanzi_trad: 叉
+  id: w0379
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsha
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0252
+  word_ids:
+  - lex0252
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 瓶
+  hanzi_trad: 瓶
+  id: w0380
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: bin
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0254
+  word_ids:
+  - lex0254
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鍋
+  hanzi_trad: 鍋
+  id: w0381
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ku
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0255
+  word_ids:
+  - lex0255
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 爐
+  hanzi_trad: 爐
+  id: w0382
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: lu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0256
+  word_ids:
+  - lex0256
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 梳
+  hanzi_trad: 梳
+  id: w0383
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sy
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0257
+  word_ids:
+  - lex0257
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 化
+  hanzi_trad: 化
+  id: w0384
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ho
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0258
+  word_ids:
+  - lex0258
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 妝
+  hanzi_trad: 妝
+  id: w0385
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsaon
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0258
+  word_ids:
+  - lex0258
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 打
+  hanzi_trad: 打
+  id: w0386
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tan
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0259
+  word_ids:
+  - lex0259
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 呼
+  hanzi_trad: 呼
+  id: w0387
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: hu
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0259
+  word_ids:
+  - lex0259
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 加
+  hanzi_trad: 加
+  id: w0388
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ka
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0260
+  word_ids:
+  - lex0260
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 班
+  hanzi_trad: 班
+  id: w0389
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pe
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0260
+  word_ids:
+  - lex0260
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 退
+  hanzi_trad: 退
+  id: w0390
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: the
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0261
+  word_ids:
+  - lex0261
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 回
+  hanzi_trad: 回
+  id: w0391
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: we
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0262
+  word_ids:
+  - lex0262
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 答
+  hanzi_trad: 答
+  id: w0392
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: taq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0262
+  word_ids:
+  - lex0262
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 提
+  hanzi_trad: 提
+  id: w0393
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: di
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0263
+  word_ids:
+  - lex0263
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 問
+  hanzi_trad: 問
+  id: w0394
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ven
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0263
+  word_ids:
+  - lex0263
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 通
+  hanzi_trad: 通
+  id: w0395
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: thon
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0264
+  word_ids:
+  - lex0264
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 拒
+  hanzi_trad: 拒
+  id: w0396
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: jiu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0265
+  word_ids:
+  - lex0265
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 絕
+  hanzi_trad: 絕
+  id: w0397
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ziq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0265
+  word_ids:
+  - lex0265
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 建
+  hanzi_trad: 建
+  id: w0398
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ci
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0267
+  word_ids:
+  - lex0267
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 議
+  hanzi_trad: 議
+  id: w0399
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gni
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0267
+  word_ids:
+  - lex0267
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 感
+  hanzi_trad: 感
+  id: w0400
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: koe
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0268
+  word_ids:
+  - lex0268
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 安
+  hanzi_trad: 安
+  id: w0401
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: oe
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0269
+  word_ids:
+  - lex0269
+  - lex0279
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 慰
+  hanzi_trad: 慰
+  id: w0402
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ue
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0269
+  word_ids:
+  - lex0269
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 鼓
+  hanzi_trad: 鼓
+  id: w0403
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ku
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0270
+  word_ids:
+  - lex0270
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 勵
+  hanzi_trad: 勵
+  id: w0404
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: li
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0270
+  word_ids:
+  - lex0270
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 愛
+  hanzi_trad: 愛
+  id: w0405
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: e
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0271
+  word_ids:
+  - lex0271
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 恨
+  hanzi_trad: 恨
+  id: w0406
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ghen
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0272
+  word_ids:
+  - lex0272
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 害
+  hanzi_trad: 害
+  id: w0407
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ghe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0273
+  word_ids:
+  - lex0273
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 羞
+  hanzi_trad: 羞
+  id: w0408
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sieu
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0273
+  word_ids:
+  - lex0273
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 亂
+  hanzi_trad: 亂
+  id: w0409
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: loe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0274
+  word_ids:
+  - lex0274
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 善
+  hanzi_trad: 善
+  id: w0410
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zoe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0275
+  word_ids:
+  - lex0275
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 良
+  hanzi_trad: 良
+  id: w0411
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: lian
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0275
+  word_ids:
+  - lex0275
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 勇
+  hanzi_trad: 勇
+  id: w0412
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ion
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0278
+  word_ids:
+  - lex0278
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 敢
+  hanzi_trad: 敢
+  id: w0413
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: koe
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0278
+  word_ids:
+  - lex0278
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 靜
+  hanzi_trad: 靜
+  id: w0414
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zin
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0279
+  word_ids:
+  - lex0279
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 助
+  hanzi_trad: 助
+  id: w0415
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zu
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0280
+  word_ids:
+  - lex0280
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 顧
+  hanzi_trad: 顧
+  id: w0416
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ku
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0281
+  word_ids:
+  - lex0281
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 保
+  hanzi_trad: 保
+  id: w0417
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pau
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0282
+  word_ids:
+  - lex0282
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 持
+  hanzi_trad: 持
+  id: w0418
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zy
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0283
+  word_ids:
+  - lex0283
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 領
+  hanzi_trad: 領
+  id: w0419
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: lin
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0284
+  word_ids:
+  - lex0284
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 導
+  hanzi_trad: 導
+  id: w0420
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: dau
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0284
+  word_ids:
+  - lex0284
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 管
+  hanzi_trad: 管
+  id: w0421
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: kuoe
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0285
+  word_ids:
+  - lex0285
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 理
+  hanzi_trad: 理
+  id: w0422
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: li
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0285
+  word_ids:
+  - lex0285
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 完
+  hanzi_trad: 完
+  id: w0423
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: woe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0286
+  word_ids:
+  - lex0286
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 成
+  hanzi_trad: 成
+  id: w0424
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zen
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0286
+  word_ids:
+  - lex0286
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 始
+  hanzi_trad: 始
+  id: w0425
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: sy
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0287
+  word_ids:
+  - lex0287
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 束
+  hanzi_trad: 束
+  id: w0426
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: soq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0288
+  word_ids:
+  - lex0288
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 繼
+  hanzi_trad: 繼
+  id: w0427
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ci
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0289
+  word_ids:
+  - lex0289
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 續
+  hanzi_trad: 續
+  id: w0428
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zoq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0289
+  word_ids:
+  - lex0289
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 停
+  hanzi_trad: 停
+  id: w0429
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: din
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0290
+  word_ids:
+  - lex0290
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 止
+  hanzi_trad: 止
+  id: w0430
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsy
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0290
+  word_ids:
+  - lex0290
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 改
+  hanzi_trad: 改
+  id: w0431
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ke
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0291
+  word_ids:
+  - lex0291
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 變
+  hanzi_trad: 變
+  id: w0432
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pi
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0291
+  word_ids:
+  - lex0291
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 或
+  hanzi_trad: 或
+  id: w0433
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ghoq
+  skills:
+  - perception:tone:YangRu
+  - structure:syllable
+  - tone:YangRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0293
+  word_ids:
+  - lex0293
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 雖
+  hanzi_trad: 雖
+  id: w0434
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: soe
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0294
+  word_ids:
+  - lex0294
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 然
+  hanzi_trad: 然
+  id: w0435
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zoe
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0294
+  word_ids:
+  - lex0294
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 也
+  hanzi_trad: 也
+  id: w0436
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gha
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0295
+  word_ids:
+  - lex0295
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 許
+  hanzi_trad: 許
+  id: w0437
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: shiu
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0295
+  word_ids:
+  - lex0295
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 概
+  hanzi_trad: 概
+  id: w0438
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ke
+  skills:
+  - perception:tone:YinQu
+  - structure:syllable
+  - tone:YinQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0296
+  word_ids:
+  - lex0296
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 必
+  hanzi_trad: 必
+  id: w0439
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: piq
+  skills:
+  - perception:tone:YinRu
+  - structure:syllable
+  - tone:YinRu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0297
+  word_ids:
+  - lex0297
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 須
+  hanzi_trad: 須
+  id: w0440
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: siu
+  skills:
+  - perception:tone:YinPing
+  - structure:syllable
+  - tone:YinPing:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0297
+  word_ids:
+  - lex0297
+- audio:
+    demo: null
+    hvpt: []
+  covers: []
+  duration: null
+  hanzi: 這
+  hanzi_trad: 這
+  id: w0441
+  ipa: []
+  notes: null
+  origin: teaching
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tseq
+  skills:
+  - perception:tone:YangQu
+  - structure:syllable
+  - tone:YangQu:single
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: null
+  weight_unit: null
+  word_id: lex0298
+  word_ids:
+  - lex0298
+  - lex0299
 generated_by: scripts/cover.py
 inventory_version: 1
 schema_version: 1
@@ -4133,7 +15962,9 @@ summary:
     no_guangyun: 1213
     polyphonic: 1150
   singles: 70
-  total: 100
+  teaching_entries: 341
+  teaching_words: 299
+  total: 441
   waivers:
   - layer: L1
     missing: *id001

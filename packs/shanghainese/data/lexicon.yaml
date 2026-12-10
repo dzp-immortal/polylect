@@ -1,0 +1,7740 @@
+diagnostic_set:
+  coverage:
+    L1:
+    - i
+    - u
+    - o
+    - aq
+    - eq
+    - in
+    - y
+    - iu
+    - uen
+    - 'on'
+    - iq
+    - a
+    - ia
+    - ua
+    - au
+    - iau
+    - eu
+    - ieu
+    - e
+    - ie
+    - ue
+    - oe
+    - uoe
+    - ioe
+    - an
+    - ian
+    - aon
+    - uaon
+    - en
+    - ion
+    - iaq
+    - uaq
+    - oq
+    - ioq
+    - ueq
+    - er
+    - m
+    - ng
+    - uan
+    - iun
+    - iuq
+    - iaon
+    L2:
+    - sh
+    - ∅
+    - z
+    - g
+    - v
+    - t
+    - ts
+    - l
+    - kh
+    - n
+    - c
+    - p
+    - tsh
+    - k
+    - ph
+    - b
+    - m
+    - ch
+    - f
+    - gn
+    - h
+    - th
+    - gh
+    - j
+    - ng
+    - s
+    - d
+    L3:
+    - YinPing
+    - YinQu
+    - YangPing
+    - YinRu
+    - YangRu
+    - YinShang
+    - YangQu
+    - YangShang
+    L4:
+    - YangRu-2
+    - YangQu-3
+    - YinPing-2
+    - YangQu-2
+    - YinQu-2
+    - YinRu-2
+    - YinRu-3
+    - YinPing-3
+    - YinQu-3
+    - YangRu-3
+    - YinRu-4
+    - YangQu-4
+    - YinPing-4
+    - YangRu-4
+    - YinQu-4
+    - YinPing-5
+    - YangQu-5
+    L5:
+    - YinPing
+    - YinQu
+    - YangQu
+    - YinRu
+    - YangRu
+    L6:
+    - an_aon
+    - aq_eq
+    - entering
+    - iu_ioe
+    - oe_uoe
+    - voicing
+  generated_by: scripts/lexicon.py
+  items:
+  - covers:
+    - L1:i
+    - L2:sh
+    - L3:YinPing
+    - L5:YinPing
+    hanzi: 妗
+    item_id: w0001
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:u
+    - L2:∅
+    - L3:YinQu
+    - L5:YinQu
+    hanzi: 涴
+    item_id: w0002
+    source: wordlist.yaml
+    tone5: YinQu
+  - covers:
+    - L1:o
+    - L2:z
+    - L3:YangPing
+    - L5:YangQu
+    hanzi: 茶
+    item_id: w0003
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:aq
+    - L2:g
+    - L3:YinRu
+    - L5:YinRu
+    hanzi: 軋
+    item_id: w0004
+    source: wordlist.yaml
+    tone5: YinRu
+  - covers:
+    - L1:eq
+    - L2:v
+    - L3:YangRu
+    - L5:YangRu
+    hanzi: 勿
+    item_id: w0005
+    source: wordlist.yaml
+    tone5: YangRu
+  - covers:
+    - L1:in
+    - L2:t
+    - L3:YinShang
+    - L5:YinQu
+    hanzi: 頂
+    item_id: w0006
+    source: wordlist.yaml
+    tone5: YinQu
+  - covers:
+    - L1:y
+    - L2:ts
+    - L3:YangQu
+    - L5:YangQu
+    hanzi: 緻
+    item_id: w0007
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:iu
+    - L2:l
+    - L3:YangShang
+    - L5:YangQu
+    hanzi: 侶
+    item_id: w0008
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:uen
+    - L2:kh
+    - L3:YinQu
+    - L5:YinQu
+    hanzi: 睏
+    item_id: w0009
+    source: wordlist.yaml
+    tone5: YinQu
+  - covers:
+    - L1:on
+    - L2:n
+    - L3:YangPing
+    - L5:YangQu
+    hanzi: 儂
+    item_id: w0010
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:iq
+    - L2:c
+    - L3:YinRu
+    - L5:YinRu
+    hanzi: 桔
+    item_id: w0011
+    source: wordlist.yaml
+    tone5: YinRu
+  - covers:
+    - L1:a
+    - L2:p
+    - L3:YangShang
+    - L5:YangQu
+    hanzi: 爸
+    item_id: w0012
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:ia
+    - L2:tsh
+    - L3:YinQu
+    - L5:YinQu
+    hanzi: 笡
+    item_id: w0013
+    source: wordlist.yaml
+    tone5: YinQu
+  - covers:
+    - L1:ua
+    - L2:k
+    - L3:YinPing
+    - L5:YinPing
+    hanzi: 乖
+    item_id: w0014
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:au
+    - L2:ph
+    - L3:YinPing
+    - L5:YinPing
+    hanzi: 脬
+    item_id: w0015
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:iau
+    - L2:b
+    - L3:YangPing
+    - L5:YangQu
+    hanzi: 瓢
+    item_id: w0016
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:eu
+    - L2:m
+    - L3:YangPing
+    - L5:YangQu
+    hanzi: 謀
+    item_id: w0017
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:ieu
+    - L2:ch
+    - L3:YinPing
+    - L5:YinPing
+    hanzi: 丘
+    item_id: w0018
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:e
+    - L2:f
+    - L3:YinPing
+    - L5:YinPing
+    hanzi: 翻
+    item_id: w0019
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:ie
+    - L2:gn
+    - L3:YinQu
+    - L5:YinQu
+    hanzi: 唸
+    item_id: w0020
+    source: wordlist.yaml
+    tone5: YinQu
+  - covers:
+    - L1:ue
+    - L2:h
+    - L3:YinPing
+    - L5:YinPing
+    hanzi: 灰
+    item_id: w0021
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:oe
+    - L2:th
+    - L3:YinPing
+    - L5:YinPing
+    hanzi: 貪
+    item_id: w0022
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:uoe
+    - L2:gh
+    - L3:YangPing
+    - L5:YangQu
+    hanzi: 桓
+    item_id: w0023
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:ioe
+    - L2:j
+    - L3:YangPing
+    - L5:YangQu
+    hanzi: 權
+    item_id: w0024
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:an
+    - L2:ng
+    - L3:YangQu
+    - L5:YangQu
+    hanzi: 硬
+    item_id: w0025
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:ian
+    - L2:s
+    - L3:YinPing
+    - L5:YinPing
+    hanzi: 箱
+    item_id: w0026
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:aon
+    - L2:d
+    - L3:YangPing
+    - L5:YangQu
+    hanzi: 唐
+    item_id: w0027
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:uaon
+    - L2:k
+    - L3:YinPing
+    - L5:YinPing
+    hanzi: 洸
+    item_id: w0028
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:en
+    - L2:p
+    - L3:YinShang
+    - L5:YinQu
+    hanzi: 本
+    item_id: w0029
+    source: wordlist.yaml
+    tone5: YinQu
+  - covers:
+    - L1:ion
+    - L2:c
+    - L3:YangShang
+    - L5:YangQu
+    hanzi: 迥
+    item_id: w0030
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:iaq
+    - L2:l
+    - L3:YangRu
+    - L5:YangRu
+    hanzi: 略
+    item_id: w0031
+    source: wordlist.yaml
+    tone5: YangRu
+  - covers:
+    - L1:uaq
+    - L2:k
+    - L3:YinRu
+    - L5:YinRu
+    hanzi: 刮
+    item_id: w0032
+    source: wordlist.yaml
+    tone5: YinRu
+  - covers:
+    - L1:oq
+    - L2:p
+    - L3:YinRu
+    - L5:YinRu
+    hanzi: 剝
+    item_id: w0033
+    source: wordlist.yaml
+    tone5: YinRu
+  - covers:
+    - L1:ioq
+    - L2:j
+    - L3:YangRu
+    - L5:YangRu
+    hanzi: 侷
+    item_id: w0034
+    source: wordlist.yaml
+    tone5: YangRu
+  - covers:
+    - L1:ueq
+    - L2:k
+    - L3:YinRu
+    - L5:YinRu
+    hanzi: 骨
+    item_id: w0035
+    source: wordlist.yaml
+    tone5: YinRu
+  - covers:
+    - L1:er
+    - L2:∅
+    - L3:YangPing
+    - L5:YangQu
+    hanzi: 而
+    item_id: w0036
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:uan
+    - L2:gh
+    - L3:YangPing
+    - L5:YangQu
+    hanzi: 黌
+    item_id: w0039
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:iun
+    - L1:iuq
+    - L2:c
+    - L2:gh
+    - L3:YangRu
+    - L3:YinPing
+    - L4:YangRu-2
+    hanzi: 月均
+    item_id: w0071
+    source: wordlist.yaml
+    tone5: YangRu
+  - covers:
+    - L1:eu
+    - L1:iaon
+    - L1:iq
+    - L2:d
+    - L2:gh
+    - L2:gn
+    - L3:YangPing
+    - L3:YangQu
+    - L3:YangRu
+    - L4:YangQu-3
+    hanzi: 旺日頭
+    item_id: w0072
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:iau
+    - L1:ue
+    - L2:c
+    - L2:k
+    - L3:YinPing
+    - L4:YinPing-2
+    hanzi: 交關
+    item_id: w0073
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:a
+    - L1:in
+    - L2:gn
+    - L2:k
+    - L3:YangPing
+    - L3:YinPing
+    - L4:YangQu-2
+    hanzi: 人家
+    item_id: w0074
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:iau
+    - L1:in
+    - L2:gn
+    - L2:s
+    - L3:YangPing
+    - L3:YinShang
+    - L4:YinQu-2
+    hanzi: 小人
+    item_id: w0075
+    source: wordlist.yaml
+    tone5: YinQu
+  - covers:
+    - L1:iq
+    - L1:oe
+    - L2:tsh
+    - L2:∅
+    - L3:YinQu
+    - L3:YinRu
+    - L4:YinRu-2
+    hanzi: 一串
+    item_id: w0076
+    source: wordlist.yaml
+    tone5: YinRu
+  - covers:
+    - L1:e
+    - L1:in
+    - L1:iq
+    - L2:d
+    - L2:gn
+    - L2:∅
+    - L3:YangPing
+    - L3:YangQu
+    - L3:YinRu
+    - L4:YinRu-3
+    hanzi: 一代人
+    item_id: w0077
+    source: wordlist.yaml
+    tone5: YinRu
+  - covers:
+    - L1:eu
+    - L1:o
+    - L2:d
+    - L2:tsh
+    - L2:∅
+    - L3:YangPing
+    - L3:YinPing
+    - L4:YinPing-3
+    hanzi: 丫叉頭
+    item_id: w0078
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:a
+    - L1:in
+    - L1:y
+    - L2:gn
+    - L2:k
+    - L2:ts
+    - L3:YangPing
+    - L3:YinPing
+    - L3:YinShang
+    - L4:YinQu-3
+    hanzi: 主人家
+    item_id: w0079
+    source: wordlist.yaml
+    tone5: YinQu
+  - covers:
+    - L1:a
+    - L1:eq
+    - L2:gh
+    - L2:l
+    - L2:ng
+    - L3:YangPing
+    - L3:YangQu
+    - L3:YangRu
+    - L4:YangRu-3
+    hanzi: 兀賴鞋
+    item_id: w0080
+    source: wordlist.yaml
+    tone5: YangRu
+  - covers:
+    - L1:iaq
+    - L1:iq
+    - L1:o
+    - L1:u
+    - L2:c
+    - L2:h
+    - L2:k
+    - L2:∅
+    - L3:YinPing
+    - L3:YinQu
+    - L3:YinRu
+    - L4:YinRu-4
+    hanzi: 一個花甲
+    item_id: w0081
+    source: wordlist.yaml
+    tone5: YinRu
+  - covers:
+    - L1:an
+    - L1:au
+    - L1:eu
+    - L1:in
+    - L2:d
+    - L2:gn
+    - L2:l
+    - L2:z
+    - L3:YangPing
+    - L3:YangShang
+    - L4:YangQu-4
+    hanzi: 丈人老頭
+    item_id: w0082
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L1:iau
+    - L1:ue
+    - L2:c
+    - L2:k
+    - L3:YinPing
+    - L4:YinPing-4
+    hanzi: 交交關關
+    item_id: w0083
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:aq
+    - L1:eq
+    - L1:ia
+    - L1:iq
+    - L2:gh
+    - L2:gn
+    - L2:p
+    - L2:z
+    - L3:YangQu
+    - L3:YangRu
+    - L3:YinRu
+    - L4:YangRu-4
+    hanzi: 十日八夜
+    item_id: w0084
+    source: wordlist.yaml
+    tone5: YangRu
+  - covers:
+    - L1:iq
+    - L1:oe
+    - L2:gn
+    - L2:p
+    - L3:YangRu
+    - L3:YinQu
+    - L4:YinQu-4
+    hanzi: 半半日日
+    item_id: w0085
+    source: wordlist.yaml
+    tone5: YinQu
+  - covers:
+    - L1:a
+    - L1:i
+    - L1:ia
+    - L1:oq
+    - L2:f
+    - L2:gn
+    - L2:k
+    - L2:l
+    - L2:∅
+    - L3:YangPing
+    - L3:YangShang
+    - L3:YinPing
+    - L3:YinQu
+    - L3:YinRu
+    - L4:YinPing-5
+    hanzi: 加里福尼亞
+    item_id: w0086
+    source: wordlist.yaml
+    tone5: YinPing
+  - covers:
+    - L1:a
+    - L1:ia
+    - L1:iq
+    - L1:iuq
+    - L2:ch
+    - L2:gh
+    - L2:k
+    - L3:YangQu
+    - L3:YangRu
+    - L3:YinPing
+    - L3:YinRu
+    - L4:YangQu-5
+    hanzi: 夜月喫家月
+    item_id: w0087
+    source: wordlist.yaml
+    tone5: YangQu
+  - covers:
+    - L6:an_aon
+    hanzi: 㽘/耩
+    item_id: an_aon-001
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:an_aon
+    hanzi: 䂻/狀
+    item_id: an_aon-002
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:aq_eq
+    hanzi: 呐/肭
+    item_id: aq_eq-001
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:aq_eq
+    hanzi: 呷/黑
+    item_id: aq_eq-002
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:entering
+    hanzi: 丅/惑
+    item_id: entering-001
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:entering
+    hanzi: 丅/或
+    item_id: entering-002
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:entering
+    hanzi: 丅/斛
+    item_id: entering-003
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:entering
+    hanzi: 丅/槲
+    item_id: entering-004
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:entering
+    hanzi: 丅/涸
+    item_id: entering-005
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:iu_ioe
+    hanzi: 冔/咺
+    item_id: iu_ioe-001
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:iu_ioe
+    hanzi: 屨/鄄
+    item_id: iu_ioe-002
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:oe_uoe
+    hanzi: 埯/椀
+    item_id: oe_uoe-001
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:oe_uoe
+    hanzi: 广/皖
+    item_id: oe_uoe-002
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:voicing
+    hanzi: 㼭/氐
+    item_id: voicing-001
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:voicing
+    hanzi: 㼭/鞮
+    item_id: voicing-002
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:voicing
+    hanzi: 㼭/骶
+    item_id: voicing-003
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:voicing
+    hanzi: 㽹/凡
+    item_id: voicing-004
+    source: contrasts.yaml
+    tone5: null
+  - covers:
+    - L6:voicing
+    hanzi: 㽹/墦
+    item_id: voicing-005
+    source: contrasts.yaml
+    tone5: null
+  missing:
+    L1: []
+    L2: []
+    L3: []
+    L4: []
+    L5: []
+    L6: []
+  note: 诊断词表独立于教学核心词表，不占其配额（PS7/D58）。
+  schema_version: 1
+entries:
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 教书的人
+  hanzi: 老师
+  items:
+  - w0101
+  - w0102
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0001
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 有交情的人
+  hanzi: 朋友
+  items:
+  - w0103
+  - w0104
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0002
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 照顾病人的人
+  hanzi: 护士
+  items:
+  - w0105
+  - w0106
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0003
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 维持治安的人
+  hanzi: 警察
+  items:
+  - w0107
+  - w0108
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0004
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 开车的人
+  hanzi: 司机
+  items:
+  - w0109
+  - w0110
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0005
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 做工的人
+  hanzi: 工人
+  items:
+  - w0111
+  - w0112
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0006
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 种田的人
+  hanzi: 农民
+  items:
+  - w0113
+  - w0114
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0007
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 做买卖的人
+  hanzi: 商人
+  items:
+  - w0115
+  - w0112
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0008
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 替人打官司的人
+  hanzi: 律师
+  items:
+  - w0116
+  - w0102
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0009
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 采访写新闻的人
+  hanzi: 记者
+  items:
+  - w0117
+  - w0118
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0010
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 唱歌的人
+  hanzi: 歌手
+  items:
+  - w0119
+  - w0120
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0011
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 住在隔壁的人
+  hanzi: 邻居
+  items:
+  - w0121
+  - w0122
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0012
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 来拜访的人
+  hanzi: 客人
+  items:
+  - w0123
+  - w0112
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0013
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 招待客人的人
+  hanzi: 主人
+  items:
+  - w0124
+  - w0112
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0014
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 成年男性
+  hanzi: 男人
+  items:
+  - w0125
+  - w0112
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0015
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 成年人
+  hanzi: 大人
+  items:
+  - w0126
+  - w0112
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0016
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 小孩子
+  hanzi: 小人
+  items:
+  - w0127
+  - w0112
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0017
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 年纪大的人
+  hanzi: 老人
+  items:
+  - w0101
+  - w0112
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0018
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 未成年的人
+  hanzi: 孩子
+  items:
+  - w0128
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0019
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 男性子女
+  hanzi: 儿子
+  items:
+  - w0130
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0020
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 年长的男性同辈
+  hanzi: 哥哥
+  items:
+  - w0131
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0021
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 年长的女性同辈
+  hanzi: 姐姐
+  items:
+  - w0132
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0022
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 年幼的女性同辈
+  hanzi: 妹妹
+  items:
+  - w0133
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0023
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 父亲
+  hanzi: 爸爸
+  items:
+  - w0012
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  - phonological
+  scenarios:
+  - sc0002
+  word_id: lex0024
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 母亲
+  hanzi: 妈妈
+  items:
+  - w0134
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0025
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 父亲的弟弟
+  hanzi: 叔叔
+  items:
+  - w0135
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0026
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 母亲的姐妹或泛称
+  hanzi: 阿姨
+  items:
+  - w0136
+  - w0137
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0027
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 对年轻女性的称呼
+  hanzi: 小姐
+  items:
+  - w0127
+  - w0132
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0028
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 说话的这一天
+  hanzi: 今天
+  items:
+  - w0138
+  - w0139
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0029
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 昨天之前的一天
+  hanzi: 前天
+  items:
+  - w0140
+  - w0139
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0030
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 天黑以后
+  hanzi: 夜里
+  items:
+  - w0141
+  - w0142
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0031
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 夜里十二点前后
+  hanzi: 半夜
+  items:
+  - w0143
+  - w0141
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0032
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 过去的时候
+  hanzi: 以前
+  items:
+  - w0144
+  - w0140
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0033
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 现在的这一年
+  hanzi: 今年
+  items:
+  - w0138
+  - w0145
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0034
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 去年之前的一年
+  hanzi: 前年
+  items:
+  - w0140
+  - w0145
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0035
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 一年第一季
+  hanzi: 春天
+  items:
+  - w0146
+  - w0139
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0036
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 一年第三季
+  hanzi: 秋天
+  items:
+  - w0147
+  - w0139
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0037
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 一年最冷的一季
+  hanzi: 冬天
+  items:
+  - w0148
+  - w0139
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0038
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 七天一轮的计时
+  hanzi: 星期
+  items:
+  - w0149
+  - w0150
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0039
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 星期
+  hanzi: 礼拜
+  items:
+  - w0151
+  - w0152
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0040
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 有庆祝的日子
+  hanzi: 节日
+  items:
+  - w0153
+  - w0154
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0041
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 农历新年
+  hanzi: 春节
+  items:
+  - w0146
+  - w0153
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0042
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 北美洲的国家
+  hanzi: 美国
+  items:
+  - w0155
+  - w0156
+  notes: null
+  pos: proper_noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0043
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 欧洲的国家
+  hanzi: 英国
+  items:
+  - w0157
+  - w0156
+  notes: null
+  pos: proper_noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0044
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 欧洲的国家
+  hanzi: 法国
+  items:
+  - w0158
+  - w0156
+  notes: null
+  pos: proper_noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0045
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 欧洲的国家
+  hanzi: 德国
+  items:
+  - w0159
+  - w0156
+  notes: null
+  pos: proper_noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0046
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 东亚的国家
+  hanzi: 日本
+  items:
+  - w0154
+  - w0029
+  notes: null
+  pos: proper_noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0047
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 中国的首都
+  hanzi: 北京
+  items:
+  - w0160
+  - w0161
+  notes: null
+  pos: proper_noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0048
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 江苏省会
+  hanzi: 南京
+  items:
+  - w0162
+  - w0161
+  notes: null
+  pos: proper_noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0049
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 浙江的省会
+  hanzi: 杭州
+  items:
+  - w0163
+  - w0164
+  notes: null
+  pos: proper_noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0050
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 江苏的城市
+  hanzi: 苏州
+  items:
+  - w0165
+  - w0164
+  notes: null
+  pos: proper_noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0051
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 中国的岛屿省份
+  hanzi: 台湾
+  items:
+  - w0166
+  - w0167
+  notes: null
+  pos: proper_noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0052
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 本国以外的地方
+  hanzi: 外国
+  items:
+  - w0168
+  - w0156
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0053
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 说话人所在的地方
+  hanzi: 本地
+  items:
+  - w0029
+  - w0169
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0054
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 人口密集的地方
+  hanzi: 城市
+  items:
+  - w0170
+  - w0171
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0055
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 种田人聚居的地方
+  hanzi: 农村
+  items:
+  - w0113
+  - w0172
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0056
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 出生长大的地方
+  hanzi: 家乡
+  items:
+  - w0173
+  - w0174
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0057
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 卖东西的地方
+  hanzi: 商店
+  items:
+  - w0115
+  - w0175
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0058
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 住旅客的地方
+  hanzi: 宾馆
+  items:
+  - w0176
+  - w0177
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0059
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 供人游玩的地方
+  hanzi: 公园
+  items:
+  - w0178
+  - w0179
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0060
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 上下车的地方
+  hanzi: 车站
+  items:
+  - w0180
+  - w0181
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0061
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 飞机起降的地方
+  hanzi: 机场
+  items:
+  - w0110
+  - w0182
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0062
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 上下船的地方
+  hanzi: 码头
+  items:
+  - w0183
+  - w0184
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0063
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 借书看书的地方
+  hanzi: 图书馆
+  items:
+  - w0185
+  - w0186
+  - w0177
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0064
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 自选商品的商店
+  hanzi: 超市
+  items:
+  - w0187
+  - w0171
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0065
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 买卖东西的场所
+  hanzi: 市场
+  items:
+  - w0171
+  - w0182
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0066
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 解手的地方
+  hanzi: 厕所
+  items:
+  - w0188
+  - w0189
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0067
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 睡觉的房间
+  hanzi: 卧室
+  items:
+  - w0190
+  - w0191
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0068
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 接待客人的房间
+  hanzi: 客厅
+  items:
+  - w0123
+  - w0192
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0069
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 办公的地方
+  hanzi: 办公室
+  items:
+  - w0193
+  - w0178
+  - w0191
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0070
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 房子主要的门
+  hanzi: 大门
+  items:
+  - w0194
+  - w0195
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0071
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 放东西的家具
+  hanzi: 桌子
+  items:
+  - w0196
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0072
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 随身带的电话
+  hanzi: 手机
+  items:
+  - w0120
+  - w0110
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0073
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 冷藏食物的柜子
+  hanzi: 冰箱
+  items:
+  - w0197
+  - w0026
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0074
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 用面粉做的条状食物
+  hanzi: 面条
+  items:
+  - w0198
+  - w0199
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0075
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 有馅的蒸制面食
+  hanzi: 包子
+  items:
+  - w0200
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0076
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 无馅的蒸制面食
+  hanzi: 馒头
+  items:
+  - w0201
+  - w0184
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0077
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 烤制的面食
+  hanzi: 面包
+  items:
+  - w0198
+  - w0200
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0078
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 常见的圆形水果
+  hanzi: 苹果
+  items:
+  - w0202
+  - w0203
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0079
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 长条形的黄色水果
+  hanzi: 香蕉
+  items:
+  - w0204
+  - w0205
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0080
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 夏天吃的大个瓜
+  hanzi: 西瓜
+  items:
+  - w0206
+  - w0207
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0081
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 做菜用的植物
+  hanzi: 蔬菜
+  items:
+  - w0208
+  - w0209
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0082
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 常见的叶菜
+  hanzi: 白菜
+  items:
+  - w0210
+  - w0209
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0083
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 长在地里的根菜
+  hanzi: 萝卜
+  items:
+  - w0211
+  - w0212
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0084
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 猪的肉
+  hanzi: 猪肉
+  items:
+  - w0066
+  - w0213
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0085
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 牛的肉
+  hanzi: 牛肉
+  items:
+  - w0214
+  - w0213
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0086
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 鸡的肉
+  hanzi: 鸡肉
+  items:
+  - w0215
+  - w0213
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0087
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 鱼的肉
+  hanzi: 鱼肉
+  items:
+  - w0216
+  - w0213
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0088
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 有辛辣味的调料
+  hanzi: 大蒜
+  items:
+  - w0126
+  - w0217
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0089
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 像血的颜色
+  hanzi: 红色
+  items:
+  - w0218
+  - w0219
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0090
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 像晴空的颜色
+  hanzi: 蓝色
+  items:
+  - w0220
+  - w0219
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0091
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 像雪的颜色
+  hanzi: 白色
+  items:
+  - w0210
+  - w0219
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0092
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 像墨的颜色
+  hanzi: 黑色
+  items:
+  - w0221
+  - w0219
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0093
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 像草的颜色
+  hanzi: 绿色
+  items:
+  - w0222
+  - w0219
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0094
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 尺寸
+  hanzi: 大小
+  items:
+  - w0194
+  - w0127
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0095
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 高度
+  hanzi: 高低
+  items:
+  - w0223
+  - w0224
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0096
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 速度
+  hanzi: 快慢
+  items:
+  - w0225
+  - w0226
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0097
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 时间的先后
+  hanzi: 早晚
+  items:
+  - w0227
+  - w0228
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0098
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 东西的新陈
+  hanzi: 新旧
+  items:
+  - w0229
+  - w0230
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0099
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 体形的肥瘦
+  hanzi: 胖瘦
+  items:
+  - w0231
+  - w0232
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0100
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 宽度的多少
+  hanzi: 宽窄
+  items:
+  - w0233
+  - w0234
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0101
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 表示感谢
+  hanzi: 谢谢
+  items:
+  - w0235
+  notes: null
+  pos: interjection
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0102
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 祝贺别人
+  hanzi: 恭喜
+  items:
+  - w0236
+  - w0237
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0103
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 请人帮忙时的客套
+  hanzi: 麻烦
+  items:
+  - w0238
+  - w0239
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0104
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 替人出力
+  hanzi: 帮忙
+  items:
+  - w0240
+  - w0241
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0105
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 不再责怪
+  hanzi: 原谅
+  items:
+  - w0242
+  - w0243
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0106
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 待人礼貌谦让
+  hanzi: 客气
+  items:
+  - w0123
+  - w0244
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0107
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 言行得体
+  hanzi: 礼貌
+  items:
+  - w0151
+  - w0245
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0108
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 心里高兴
+  hanzi: 开心
+  items:
+  - w0246
+  - w0247
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0109
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 生活美满
+  hanzi: 幸福
+  items:
+  - w0248
+  - w0249
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0110
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 合乎心意
+  hanzi: 满意
+  items:
+  - w0250
+  - w0251
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0111
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 对人有好感
+  hanzi: 喜欢
+  items:
+  - w0237
+  - w0252
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0112
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 数量一
+  hanzi: 一个
+  items:
+  - w0253
+  - w0254
+  notes: null
+  pos: phrase
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0113
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 次序最前
+  hanzi: 第一
+  items:
+  - w0255
+  - w0253
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0114
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 次序第二
+  hanzi: 第二
+  items:
+  - w0255
+  - w0256
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0115
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 二分之一
+  hanzi: 一半
+  items:
+  - w0253
+  - w0143
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0116
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 一同
+  hanzi: 一起
+  items:
+  - w0253
+  - w0257
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0117
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 持续不停
+  hanzi: 一直
+  items:
+  - w0253
+  - w0258
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0118
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 马上
+  hanzi: 立刻
+  items:
+  - w0259
+  - w0260
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0119
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 不久前
+  hanzi: 刚刚
+  items:
+  - w0261
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0120
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 经常
+  hanzi: 常常
+  items:
+  - w0262
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0121
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 一向如此
+  hanzi: 总是
+  items:
+  - w0263
+  - w0264
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0122
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 某些时候
+  hanzi: 有时候
+  items:
+  - w0265
+  - w0266
+  - w0267
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0123
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 前面的方位
+  hanzi: 前边
+  items:
+  - w0140
+  - w0268
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0124
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 内部的方位
+  hanzi: 里面
+  items:
+  - w0142
+  - w0269
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0125
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 外部的方位
+  hanzi: 外面
+  items:
+  - w0168
+  - w0269
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0126
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 侧边的方位
+  hanzi: 旁边
+  items:
+  - w0270
+  - w0268
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0127
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 正前方的另一边
+  hanzi: 对面
+  items:
+  - w0271
+  - w0269
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0128
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 雄性的鸡
+  hanzi: 公鸡
+  items:
+  - w0178
+  - w0215
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0129
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 幼小的狗
+  hanzi: 小狗
+  items:
+  - w0127
+  - w0272
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0130
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 常见的啮齿动物
+  hanzi: 老鼠
+  items:
+  - w0101
+  - w0273
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0131
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 大型猫科猛兽
+  hanzi: 老虎
+  items:
+  - w0101
+  - w0274
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0132
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 鼻子很长的巨兽
+  hanzi: 大象
+  items:
+  - w0126
+  - w0275
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0133
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 善攀爬的灵长动物
+  hanzi: 猴子
+  items:
+  - w0276
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0134
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 长耳短尾的动物
+  hanzi: 兔子
+  items:
+  - w0277
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0135
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 耕田产奶的家畜
+  hanzi: 牛
+  items:
+  - w0214
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0136
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 产毛产奶的家畜
+  hanzi: 羊
+  items:
+  - w0278
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0137
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 常见的肉用家畜
+  hanzi: 猪
+  items:
+  - w0066
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  - phonological
+  scenarios:
+  - sc0001
+  word_id: lex0138
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 看家护院的动物
+  hanzi: 狗
+  items:
+  - w0272
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0139
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 母亲的父亲
+  hanzi: 外公
+  items:
+  - w0168
+  - w0178
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0140
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 母亲的母亲
+  hanzi: 外婆
+  items:
+  - w0168
+  - w0279
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0141
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 母亲的兄弟
+  hanzi: 舅舅
+  items:
+  - w0280
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0142
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 舅舅的妻子
+  hanzi: 舅妈
+  items:
+  - w0280
+  - w0134
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0143
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 父亲的姐妹
+  hanzi: 姑姑
+  items:
+  - w0281
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0144
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 母亲的姐妹
+  hanzi: 姨妈
+  items:
+  - w0137
+  - w0134
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0145
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 年长的男性表亲
+  hanzi: 表哥
+  items:
+  - w0282
+  - w0131
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0146
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 年长的女性表亲
+  hanzi: 表姐
+  items:
+  - w0282
+  - w0132
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0147
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 年长的男性堂亲
+  hanzi: 堂哥
+  items:
+  - w0283
+  - w0131
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0148
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 年长的女性堂亲
+  hanzi: 堂姐
+  items:
+  - w0283
+  - w0132
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0149
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 兄弟的儿子
+  hanzi: 侄子
+  items:
+  - w0284
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0150
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 姐姐和妹妹
+  hanzi: 姐妹
+  items:
+  - w0132
+  - w0133
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0151
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 一起读书的人
+  hanzi: 同学
+  items:
+  - w0285
+  - w0286
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0152
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 生病的人
+  hanzi: 病人
+  items:
+  - w0287
+  - w0112
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0153
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 治病的东西
+  hanzi: 药
+  items:
+  - w0288
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0154
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 头部疼痛
+  hanzi: 头痛
+  items:
+  - w0184
+  - w0289
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0155
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 人的躯体
+  hanzi: 身体
+  items:
+  - w0290
+  - w0291
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0156
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 身体好
+  hanzi: 健康
+  items:
+  - w0292
+  - w0293
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0157
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 夜里吃的饭
+  hanzi: 夜宵
+  items:
+  - w0141
+  - w0294
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0158
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 正餐以外的吃食
+  hanzi: 点心
+  items:
+  - w0295
+  - w0247
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0159
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 冷冻的甜食
+  hanzi: 冰淇淋
+  items:
+  - w0197
+  - w0296
+  - w0297
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0160
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 水果榨的饮料
+  hanzi: 果汁
+  items:
+  - w0203
+  - w0298
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0161
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 蒸馏的烈酒
+  hanzi: 白酒
+  items:
+  - w0210
+  - w0299
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0162
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 葡萄酿的酒
+  hanzi: 红酒
+  items:
+  - w0218
+  - w0299
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0163
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 脚上穿的
+  hanzi: 鞋子
+  items:
+  - w0300
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0164
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 脚上套的
+  hanzi: 袜子
+  items:
+  - w0301
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0165
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 头上戴的
+  hanzi: 帽子
+  items:
+  - w0302
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0166
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 手上戴的
+  hanzi: 手套
+  items:
+  - w0120
+  - w0303
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0167
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 戴在眼前的
+  hanzi: 眼镜
+  items:
+  - w0304
+  - w0305
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0168
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 戴在颈上的饰物
+  hanzi: 项链
+  items:
+  - w0306
+  - w0307
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0169
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 装东西的袋
+  hanzi: 包
+  items:
+  - w0200
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0170
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 挡雨的东西
+  hanzi: 伞
+  items:
+  - w0308
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0171
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 开锁的东西
+  hanzi: 钥匙
+  items:
+  - w0309
+  - w0310
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0172
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 阴晴冷暖的状况
+  hanzi: 天气
+  items:
+  - w0139
+  - w0244
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0173
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 夜里的卫星
+  hanzi: 月亮
+  items:
+  - w0311
+  - w0312
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0174
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 夜空的光点
+  hanzi: 星星
+  items:
+  - w0149
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0175
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 下雨时的巨响
+  hanzi: 雷
+  items:
+  - w0313
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0176
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 没有云雨的天气
+  hanzi: 晴天
+  items:
+  - w0314
+  - w0139
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0177
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 云多的天气
+  hanzi: 阴天
+  items:
+  - w0315
+  - w0139
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0178
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 炎热的季节
+  hanzi: 热天
+  items:
+  - w0316
+  - w0139
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0179
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 做实验的地方
+  hanzi: 实验室
+  items:
+  - w0317
+  - w0318
+  - w0191
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0180
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 升降的机器
+  hanzi: 电梯
+  items:
+  - w0319
+  - w0320
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0181
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 上下楼的台阶
+  hanzi: 楼梯
+  items:
+  - w0321
+  - w0320
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0182
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 门的前面
+  hanzi: 门口
+  items:
+  - w0195
+  - w0322
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0183
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 房间的立面
+  hanzi: 墙壁
+  items:
+  - w0323
+  - w0324
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0184
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 房间的地面
+  hanzi: 地板
+  items:
+  - w0169
+  - w0325
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0185
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 铁路上跑的列车
+  hanzi: 火车
+  items:
+  - w0326
+  - w0180
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0186
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 地下跑的列车
+  hanzi: 地铁
+  items:
+  - w0169
+  - w0327
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0187
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 天上飞的交通工具
+  hanzi: 飞机
+  items:
+  - w0328
+  - w0110
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0188
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 水上跑的大船
+  hanzi: 轮船
+  items:
+  - w0329
+  - w0330
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0189
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 水上的交通工具
+  hanzi: 船
+  items:
+  - w0330
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0190
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 上下车的地方
+  hanzi: 站台
+  items:
+  - w0181
+  - w0166
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0191
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 坐的位置
+  hanzi: 座位
+  items:
+  - w0331
+  - w0332
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0192
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 出国用的证件
+  hanzi: 护照
+  items:
+  - w0105
+  - w0333
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0193
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 证明身份的证件
+  hanzi: 身份证
+  items:
+  - w0290
+  - w0334
+  - w0335
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0194
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 建国的纪念日
+  hanzi: 国庆
+  items:
+  - w0156
+  - w0336
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0195
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 十二月二十五日
+  hanzi: 圣诞
+  items:
+  - w0337
+  - w0338
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0196
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 成为夫妻
+  hanzi: 结婚
+  items:
+  - w0339
+  - w0340
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0197
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 结婚的仪式
+  hanzi: 婚礼
+  items:
+  - w0340
+  - w0151
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0198
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 送人的东西
+  hanzi: 礼物
+  items:
+  - w0151
+  - w0341
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0199
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 装钱的红色封套
+  hanzi: 红包
+  items:
+  - w0218
+  - w0200
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0200
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 春节向人祝贺
+  hanzi: 拜年
+  items:
+  - w0152
+  - w0145
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0201
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 一家人聚在一起
+  hanzi: 团圆
+  items:
+  - w0342
+  - w0343
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0202
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 最小的正整数
+  hanzi: 一
+  items:
+  - w0253
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0203
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 三加一
+  hanzi: 四
+  items:
+  - w0344
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0204
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 五加一
+  hanzi: 六
+  items:
+  - w0345
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0205
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 六加一
+  hanzi: 七
+  items:
+  - w0346
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0206
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 七加一
+  hanzi: 八
+  items:
+  - w0347
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0207
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 八加一
+  hanzi: 九
+  items:
+  - w0348
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0208
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 十加一
+  hanzi: 十一
+  items:
+  - w0349
+  - w0253
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0209
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 十加二
+  hanzi: 十二
+  items:
+  - w0349
+  - w0256
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0210
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 十加四
+  hanzi: 十四
+  items:
+  - w0349
+  - w0344
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0211
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 十加六
+  hanzi: 十六
+  items:
+  - w0349
+  - w0345
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0212
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 十加七
+  hanzi: 十七
+  items:
+  - w0349
+  - w0346
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0213
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 十加八
+  hanzi: 十八
+  items:
+  - w0349
+  - w0347
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0214
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 十加九
+  hanzi: 十九
+  items:
+  - w0349
+  - w0348
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0215
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 两个十
+  hanzi: 二十
+  items:
+  - w0350
+  - w0351
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0216
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 四个十
+  hanzi: 四十
+  items:
+  - w0344
+  - w0351
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0217
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 六个十
+  hanzi: 六十
+  items:
+  - w0345
+  - w0351
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0218
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 七个十
+  hanzi: 七十
+  items:
+  - w0346
+  - w0351
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0219
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 八个十
+  hanzi: 八十
+  items:
+  - w0347
+  - w0351
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0220
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 九个十
+  hanzi: 九十
+  items:
+  - w0348
+  - w0351
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0221
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 十个十
+  hanzi: 一百
+  items:
+  - w0253
+  - w0352
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0222
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 十个百
+  hanzi: 一千
+  items:
+  - w0253
+  - w0353
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0223
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 十个千
+  hanzi: 一万
+  items:
+  - w0253
+  - w0354
+  notes: null
+  pos: numeral
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0224
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 未煮的稻米
+  hanzi: 大米
+  items:
+  - w0126
+  - w0355
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0225
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 小粒的谷物
+  hanzi: 小米
+  items:
+  - w0127
+  - w0355
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0226
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 长在棒上的谷物
+  hanzi: 玉米
+  items:
+  - w0356
+  - w0355
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0227
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 做面粉的谷物
+  hanzi: 小麦
+  items:
+  - w0127
+  - w0357
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0228
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 磨碎的麦子
+  hanzi: 面粉
+  items:
+  - w0198
+  - w0358
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0229
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 米做的粉条
+  hanzi: 米粉
+  items:
+  - w0355
+  - w0358
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0230
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 竹叶包的糯米食品
+  hanzi: 粽子
+  items:
+  - w0359
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0231
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 薄皮包馅的汤食
+  hanzi: 馄饨
+  items:
+  - w0360
+  - w0361
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0232
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 黄豆磨的饮料
+  hanzi: 豆浆
+  items:
+  - w0362
+  - w0363
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0233
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 绿色的叶菜
+  hanzi: 青菜
+  items:
+  - w0364
+  - w0209
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0234
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 长条形的瓜
+  hanzi: 黄瓜
+  items:
+  - w0365
+  - w0207
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0235
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 大而清淡的瓜
+  hanzi: 冬瓜
+  items:
+  - w0148
+  - w0207
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0236
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 橙黄色的瓜
+  hanzi: 南瓜
+  items:
+  - w0162
+  - w0207
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0237
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 羊的肉
+  hanzi: 羊肉
+  items:
+  - w0278
+  - w0213
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0238
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 鸭的肉
+  hanzi: 鸭肉
+  items:
+  - w0366
+  - w0213
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0239
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 鹅的肉
+  hanzi: 鹅肉
+  items:
+  - w0367
+  - w0213
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0240
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 有钳的甲壳动物
+  hanzi: 蟹
+  items:
+  - w0368
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0241
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 灌好的肉肠
+  hanzi: 香肠
+  items:
+  - w0204
+  - w0369
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0242
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 腌制的腿肉
+  hanzi: 火腿
+  items:
+  - w0326
+  - w0370
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0243
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 腌腊的猪肉
+  hanzi: 腊肉
+  items:
+  - w0371
+  - w0213
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0244
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 酸味的调料
+  hanzi: 醋
+  items:
+  - w0372
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0245
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 甜味的调料
+  hanzi: 糖
+  items:
+  - w0373
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0246
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 浓稠的调味品
+  hanzi: 酱
+  items:
+  - w0374
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0247
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 喝茶的杯子
+  hanzi: 茶杯
+  items:
+  - w0003
+  - w0375
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0248
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 泡茶的壶
+  hanzi: 茶壶
+  items:
+  - w0003
+  - w0376
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0249
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 盛菜的浅器皿
+  hanzi: 盘子
+  items:
+  - w0377
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0250
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 切东西的工具
+  hanzi: 刀子
+  items:
+  - w0378
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0251
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 叉食物的餐具
+  hanzi: 叉子
+  items:
+  - w0379
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0252
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 喝水的器皿
+  hanzi: 杯子
+  items:
+  - w0375
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0253
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 装液体的容器
+  hanzi: 瓶子
+  items:
+  - w0380
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0254
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 烧菜的器具
+  hanzi: 锅
+  items:
+  - w0381
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0255
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 生火做饭的器具
+  hanzi: 炉子
+  items:
+  - w0382
+  - w0129
+  notes: null
+  pos: noun
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0256
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 整理头发
+  hanzi: 梳头
+  items:
+  - w0383
+  - w0184
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0257
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 修饰面容
+  hanzi: 化妆
+  items:
+  - w0384
+  - w0385
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0258
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 睡觉时发出鼾声
+  hanzi: 打呼
+  items:
+  - w0386
+  - w0387
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0001
+  word_id: lex0259
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 延后下班
+  hanzi: 加班
+  items:
+  - w0388
+  - w0389
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0260
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 提前下班
+  hanzi: 早退
+  items:
+  - w0227
+  - w0390
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0261
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 应答别人的话
+  hanzi: 回答
+  items:
+  - w0391
+  - w0392
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0262
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 向人发问
+  hanzi: 提问
+  items:
+  - w0393
+  - w0394
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0263
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 把事告诉人
+  hanzi: 通知
+  items:
+  - w0395
+  - w0056
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0264
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 不答应
+  hanzi: 拒绝
+  items:
+  - w0396
+  - w0397
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0265
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 答应
+  hanzi: 同意
+  items:
+  - w0285
+  - w0251
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0266
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 提出主张
+  hanzi: 建议
+  items:
+  - w0398
+  - w0399
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0267
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 表示谢意
+  hanzi: 感谢
+  items:
+  - w0400
+  - w0235
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0268
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 宽解别人
+  hanzi: 安慰
+  items:
+  - w0401
+  - w0402
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0269
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 给人打气
+  hanzi: 鼓励
+  items:
+  - w0403
+  - w0404
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0270
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 深深喜欢
+  hanzi: 爱
+  items:
+  - w0405
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0271
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 深深厌恶
+  hanzi: 恨
+  items:
+  - w0406
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0272
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 怕生难为情
+  hanzi: 害羞
+  items:
+  - w0407
+  - w0408
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0273
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 没有秩序
+  hanzi: 乱
+  items:
+  - w0409
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0274
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 心地好
+  hanzi: 善良
+  items:
+  - w0410
+  - w0411
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0275
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 诚实本分
+  hanzi: 老实
+  items:
+  - w0101
+  - w0317
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0276
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 舍不得花钱
+  hanzi: 小气
+  items:
+  - w0127
+  - w0244
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0277
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 不怕危险
+  hanzi: 勇敢
+  items:
+  - w0412
+  - w0413
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0278
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 没有声响
+  hanzi: 安静
+  items:
+  - w0401
+  - w0414
+  notes: null
+  pos: adj
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0279
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 给人方便
+  hanzi: 帮助
+  items:
+  - w0240
+  - w0415
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0280
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 照看料理
+  hanzi: 照顾
+  items:
+  - w0333
+  - w0416
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0281
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 使不受损害
+  hanzi: 保护
+  items:
+  - w0417
+  - w0105
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0282
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 赞成并帮助
+  hanzi: 支持
+  items:
+  - w0058
+  - w0418
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0283
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 带领大家
+  hanzi: 领导
+  items:
+  - w0419
+  - w0420
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0284
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 负责打理
+  hanzi: 管理
+  items:
+  - w0421
+  - w0422
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0285
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 做完
+  hanzi: 完成
+  items:
+  - w0423
+  - w0424
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0002
+  word_id: lex0286
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 起头
+  hanzi: 开始
+  items:
+  - w0246
+  - w0425
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0287
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 收尾
+  hanzi: 结束
+  items:
+  - w0339
+  - w0426
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0288
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 接着做
+  hanzi: 继续
+  items:
+  - w0427
+  - w0428
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0289
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 不再进行
+  hanzi: 停止
+  items:
+  - w0429
+  - w0430
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0006
+  word_id: lex0290
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 变得不同
+  hanzi: 改变
+  items:
+  - w0431
+  - w0432
+  notes: null
+  pos: verb
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0291
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 表示结果
+  hanzi: 所以
+  items:
+  - w0189
+  - w0144
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0292
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 表示选择
+  hanzi: 或者
+  items:
+  - w0433
+  - w0118
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0293
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 表示让步
+  hanzi: 虽然
+  items:
+  - w0434
+  - w0435
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0294
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 表示不确定
+  hanzi: 也许
+  items:
+  - w0436
+  - w0437
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0295
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 表示约略
+  hanzi: 大概
+  items:
+  - w0126
+  - w0438
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0296
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 表示一定要
+  hanzi: 必须
+  items:
+  - w0439
+  - w0440
+  notes: null
+  pos: adv
+  quota:
+  - scenario
+  scenarios:
+  - sc0005
+  word_id: lex0297
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 近指的处所
+  hanzi: 这里
+  items:
+  - w0441
+  - w0142
+  notes: null
+  pos: pronoun
+  quota:
+  - scenario
+  scenarios:
+  - sc0003
+  word_id: lex0298
+- audio: null
+  frequency_rank: null
+  frequency_source: null
+  gloss: 近指的事物
+  hanzi: 这个
+  items:
+  - w0441
+  - w0254
+  notes: null
+  pos: pronoun
+  quota:
+  - scenario
+  scenarios:
+  - sc0004
+  word_id: lex0299
+generated_by: scripts/lexicon.py
+links:
+  generated_by: scripts/lexicon.py
+  links:
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0001
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0001
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0002
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0003
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0004
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0004
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0005
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0006
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0006
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0007
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0008
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0008
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0009
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0009
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0010
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0011
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0011
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0012
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0012
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0013
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0013
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0014
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0014
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0015
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0016
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0017
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0017
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0018
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0019
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0019
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0020
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0020
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0021
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0022
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0023
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0024
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0025
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0026
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0027
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0027
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0028
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0029
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0030
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0030
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0031
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0032
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0032
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0033
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0034
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0034
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0035
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0036
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0037
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0038
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0039
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0039
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0040
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0040
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0041
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0041
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0042
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0042
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0043
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0043
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0044
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0044
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0045
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0046
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0047
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0047
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0048
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0048
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0049
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0049
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0050
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0050
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0051
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0052
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0052
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0053
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0053
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0054
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0054
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0055
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0056
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0056
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0057
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0058
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0058
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0059
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0059
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0060
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0060
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0061
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0061
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0062
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0062
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0063
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0064
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0064
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0064
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0065
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0065
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0066
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0067
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0068
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0068
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0069
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0069
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0070
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0070
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0070
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0071
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0072
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0072
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0073
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0073
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0074
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0075
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0076
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0076
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0077
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0078
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0078
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0079
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0079
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0080
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0081
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0082
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0082
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0083
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0083
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0084
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0084
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0085
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0085
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0086
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0086
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0087
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0087
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0088
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0088
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0089
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0089
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0090
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0090
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0091
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0091
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0092
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0092
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0093
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0094
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0094
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0095
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0095
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0096
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0097
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0097
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0098
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0098
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0099
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0099
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0100
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0101
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0101
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0102
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0103
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0103
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0104
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0105
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0105
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0106
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0107
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0107
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0108
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0109
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0110
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0110
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0111
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0111
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0112
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0112
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0113
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0113
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0114
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0114
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0115
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0116
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0116
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0117
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0117
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0118
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0118
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0119
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0119
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0120
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0121
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0122
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0122
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0123
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0124
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0124
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0125
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0126
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0127
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0127
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0128
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0128
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0129
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0130
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0131
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0131
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0132
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0132
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0133
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0134
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0134
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0135
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0136
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0137
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0138
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0139
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0140
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0140
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0141
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0142
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0143
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0144
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0145
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0146
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0146
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0147
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0148
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0148
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0149
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0149
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0150
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0150
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0151
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0151
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0152
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0152
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0153
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0154
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0155
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0155
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0156
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0156
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0157
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0157
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0158
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0158
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0159
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0159
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0160
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0160
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0161
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0161
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0162
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0162
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0163
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0163
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0164
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0164
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0165
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0165
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0166
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0166
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0167
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0168
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0168
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0169
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0170
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0171
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0172
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0172
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0173
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0173
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0174
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0174
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0175
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0176
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0177
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0177
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0178
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0179
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0179
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0180
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0180
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0180
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0181
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0181
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0182
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0182
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0183
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0183
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0184
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0184
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0185
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0185
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0186
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0186
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0187
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0187
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0188
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0189
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0190
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0191
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0191
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0192
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0193
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0193
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0194
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0194
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0195
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0195
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0196
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0196
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0197
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0197
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0198
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0198
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0199
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0199
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0200
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0200
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0201
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0201
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0202
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0203
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0204
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0205
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0206
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0207
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0208
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0209
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0209
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0210
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0210
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0211
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0211
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0212
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0213
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0213
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0214
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0214
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0215
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0215
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0216
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0216
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0217
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0217
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0218
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0219
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0219
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0220
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0220
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0221
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0221
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0222
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0223
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0223
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0224
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0224
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0225
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0226
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0226
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0227
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0227
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0228
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0228
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0229
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0229
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0230
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0230
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0231
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0232
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0233
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0233
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0234
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0234
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0235
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0235
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0236
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0237
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0237
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0238
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0238
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0239
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0239
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0240
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0240
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0241
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0242
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0242
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0243
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0244
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0245
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0246
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0247
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0248
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0248
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0249
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0250
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0250
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0251
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0251
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0252
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0252
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0253
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0253
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0254
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0254
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0255
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0256
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0256
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0257
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0257
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0258
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0258
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0259
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0259
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0260
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0261
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0262
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0262
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0263
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0264
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0265
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0265
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0266
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0266
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0267
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0267
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0268
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0268
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0269
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0269
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0270
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0270
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0271
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0272
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0273
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0273
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0274
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0275
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0276
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0276
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0277
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0278
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0278
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0279
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0279
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0280
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0280
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0281
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0282
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0282
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0283
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0283
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0284
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0285
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0285
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0286
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0287
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0287
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0288
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0289
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0289
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0290
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0290
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0291
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0292
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0292
+  - relation: carrier
+    skill_id: tone:YangRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0293
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0293
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0294
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0294
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0295
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0295
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0296
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0296
+  - relation: carrier
+    skill_id: tone:YinPing:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0297
+  - relation: carrier
+    skill_id: tone:YinRu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0297
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0298
+  - relation: carrier
+    skill_id: tone:YangQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0299
+  - relation: carrier
+    skill_id: tone:YinQu:single
+    source: scripts/lexicon.py
+    weight: 0.5
+    word_id: lex0299
+  schema_version: 1
+schema_version: 1
+source:
+  frequency: 未定（P17）：frequency_rank 一律 null，不伪造
+  selection: 场景词 + 音系覆盖词；高频配额等词频源确定后启用
+summary:
+  gaps:
+  - actual: 0.0
+    quota: high_frequency
+    reason: 词频源未定（P17/PS13）；frequency_rank 一律 null，不伪造高频。
+    remedy: 词频源落实后按 rank 重选，并回填 frequency_source。
+    target: 50
+  - actual: 0.67
+    quota: phonological
+    reason: 音系覆盖由独立诊断词表承担（D58）；教学词按场景/可学性选，其读音条目多数是新增教学读音，不落在 100 条覆盖条目内。
+    remedy: 词频源落实后优先保留与覆盖条目重合的词；必要时从场景词中替换，不降低场景配额。
+    target: 20
+  items_missing: []
+  items_resolved: 348
+  mono_syllable: 23
+  quota:
+    counts:
+      high_frequency: 0
+      phonological: 2
+      scenario: 299
+    note: 词频源未定（P17），高频配额暂不作为硬门槛；一个词可同时计入场景词与音系覆盖词，不重复计入总数。
+    percent:
+      high_frequency: 0.0
+      phonological: 0.67
+      scenario: 100.0
+    targets:
+      high_frequency: 50
+      phonological: 20
+      scenario: 30
+  skipped: []
+  total: 299

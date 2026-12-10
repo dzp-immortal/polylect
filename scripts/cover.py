@@ -18,7 +18,7 @@ from __future__ import annotations
 import argparse
 import os
 import sys
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -34,6 +34,7 @@ try:
     from scripts.qieyun import parse_file as parse_guangyun
     from scripts.sandhi import LENGTHS, TONE5
     from scripts.spelling import split
+    from scripts.vocabulary import TeachingWord, load_qieyun5, resolve_words
 except ModuleNotFoundError:  # direct execution
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     from scripts.contrasts import FAMILIES
@@ -44,6 +45,7 @@ except ModuleNotFoundError:  # direct execution
     from scripts.qieyun import parse_file as parse_guangyun
     from scripts.sandhi import LENGTHS, TONE5
     from scripts.spelling import split
+    from scripts.vocabulary import TeachingWord, load_qieyun5, resolve_words
 
 SCHEMA_VERSION = 1
 POOL_EXCLUSIONS = {
@@ -157,7 +159,7 @@ def _parse_tokens(candidate: Candidate) -> tuple[list[str], list[str], list[str]
     finals: list[str] = []
     tone8s: list[str] = []
     for token, tone_name in zip(tokens, candidate.tones8, strict=True):
-        tone8 = NAME_TO_TONE8.get(tone_name)
+        tone8 = tone_name if tone_name in TONE8_TO_TONE5 else NAME_TO_TONE8.get(tone_name)
         if tone8 is None:
             return None
         try:
@@ -235,8 +237,15 @@ def build(
     singles: Sequence[Candidate],
     compounds: Sequence[Candidate],
     exclusions: dict[str, int] | None = None,
+    teaching: Sequence[TeachingWord] | None = None,
 ) -> dict[str, Any]:
-    """Select entries and build the wordlist document."""
+    """Select entries and build the wordlist document.
+
+    Coverage entries come first (greedy over L1-L5). Teaching words then
+    contribute one *reading entry* per distinct (hanzi, spelling) pair;
+    these entries exist so teaching words can reference pronunciation
+    items, and they never count toward coverage.
+    """
     parsed = [item for item in map(_parse, [*singles, *compounds]) if item is not None]
 
     layers = Layers()
@@ -245,14 +254,107 @@ def build(
 
     chosen = [*single_entries, *compound_entries]
     entries = [_entry(index, item) for index, item in enumerate(chosen, start=1)]
+    existing = {
+        (str(entry.get("hanzi_trad")), str((entry.get("roman") or {}).get("text"))): str(
+            entry.get("id")
+        )
+        for entry in entries
+        if entry.get("structure") == "syllable"
+    }
+    teaching_entries, reused = _teaching_entries(len(entries), teaching or [], existing)
+    _reuse_word_ids(entries, reused)
+    entries.extend(teaching_entries)
     return {
         "schema_version": SCHEMA_VERSION,
         "generated_by": "scripts/cover.py",
         "inventory_version": INVENTORY_VERSION,
         "templates_version": TEMPLATES_VERSION,
         "entries": entries,
-        "summary": summarize(entries) | {"pool_exclusions": exclusions or POOL_EXCLUSIONS},
+        "summary": summarize(entries, len(teaching_entries))
+        | {
+            "pool_exclusions": exclusions or POOL_EXCLUSIONS,
+            "teaching_words": len(teaching or []),
+        },
     }
+
+
+def _teaching_skills(tone8: str) -> list[str]:
+    """Skill tags for a teaching reading entry."""
+    tone5 = TONE8_TO_TONE5[tone8]
+    return sorted({f"tone:{tone5}:single", "structure:syllable", f"perception:tone:{tone5}"})
+
+
+def _teaching_entries(
+    start: int,
+    words: Sequence[TeachingWord],
+    existing: Mapping[tuple[str, str], str] | None = None,
+) -> tuple[list[dict[str, Any]], dict[str, list[str]]]:
+    """One reading entry per distinct (hanzi_trad, spelling, tone8).
+
+    A reading that a coverage entry already publishes is reused: the
+    teaching word is recorded on that entry instead of duplicating it.
+    """
+    entries: list[dict[str, Any]] = []
+    seen: dict[tuple[str, str, str], int] = {}
+    existing = existing or {}
+    reuse: dict[str, list[str]] = {}
+    for word_index, word in enumerate(words, start=1):
+        word_id = f"lex{word_index:04d}"
+        for reading in word.readings:
+            key = (reading.hanzi_trad, reading.spelling, reading.tone8)
+            if (reading.hanzi_trad, reading.spelling) in existing:
+                reuse.setdefault(existing[(reading.hanzi_trad, reading.spelling)], []).append(
+                    word_id
+                )
+                continue
+            if key in seen:
+                # A repeated reading is already published; only record the
+                # additional word on the first entry so links stay resolvable.
+                first = entries[seen[key] - start - 1]
+                first["word_ids"] = sorted({*first.get("word_ids", []), word_id})
+                continue
+            entry_id = f"w{start + len(entries) + 1:04d}"
+            seen[key] = int(entry_id[1:])
+            tone5 = TONE8_TO_TONE5[reading.tone8]
+            entries.append(
+                {
+                    "id": entry_id,
+                    "hanzi": reading.hanzi_trad,
+                    "hanzi_trad": reading.hanzi_trad,
+                    "roman": {"scheme": "wugniu", "text": reading.spelling},
+                    "ipa": [],
+                    "tone_class8": [reading.tone8],
+                    "tone5": tone5,
+                    "reading_type": "colloquial",
+                    "structure": "syllable",
+                    "span": {
+                        "range": [0, 1],
+                        "template_id": f"{tone5}-1",
+                    },
+                    "variants": [],
+                    "skills": _teaching_skills(reading.tone8),
+                    "audio": {"demo": None, "hvpt": []},
+                    "duration": None,
+                    "weight": None,
+                    "weight_unit": None,
+                    "covers": [],
+                    "notes": None,
+                    "origin": "teaching",
+                    "word_id": word_id,
+                    "word_ids": [word_id],
+                }
+            )
+    return entries, reuse
+
+
+def _reuse_word_ids(entries: Sequence[dict[str, Any]], extra: Mapping[str, Sequence[str]]) -> None:
+    """Attach teaching words to the coverage entries they reuse."""
+    by_id = {str(entry["id"]): entry for entry in entries}
+    for entry_id, word_ids in extra.items():
+        entry = by_id.get(entry_id)
+        if entry is None:
+            continue
+        entry["word_ids"] = sorted({*entry.get("word_ids", []), *word_ids})
 
 
 def _entry(index: int, parsed: Parsed) -> dict[str, Any]:
@@ -335,8 +437,12 @@ def _covers(parsed: Parsed) -> list[str]:
     return covers
 
 
-def summarize(entries: Sequence[dict[str, Any]]) -> dict[str, Any]:
-    """Recompute the layer summary from ``entries[].covers``."""
+def summarize(entries: Sequence[dict[str, Any]], teaching_count: int = 0) -> dict[str, Any]:
+    """Recompute the layer summary from ``entries[].covers``.
+
+    Teaching reading entries carry no ``covers`` and are counted
+    separately so they cannot inflate coverage.
+    """
     l1: set[str] = set()
     l2: set[str] = set()
     l3: set[str] = set()
@@ -367,10 +473,12 @@ def summarize(entries: Sequence[dict[str, Any]]) -> dict[str, Any]:
         "L4": len(TONE5) * len(LENGTHS),
         "L5": len(TONE5),
     }
+    coverage_entries = [entry for entry in entries if entry.get("origin") != "teaching"]
     return {
         "total": len(entries),
-        "singles": sum(1 for entry in entries if entry["structure"] == "syllable"),
-        "compounds": sum(1 for entry in entries if entry["structure"] == "compound"),
+        "singles": sum(1 for entry in coverage_entries if entry["structure"] == "syllable"),
+        "compounds": sum(1 for entry in coverage_entries if entry["structure"] == "compound"),
+        "teaching_entries": teaching_count,
         "by_layer": {
             layer: {"target": targets[layer], "hit": hits[layer], "missing": missing[layer]}
             for layer in targets
@@ -405,16 +513,78 @@ def validate(document: dict[str, Any]) -> list[str]:
     ids = [entry["id"] for entry in entries]
     if len(ids) != len(set(ids)):
         errors.append("duplicate ids")
+    expected_ids = [f"w{index:04d}" for index in range(1, len(entries) + 1)]
+    if ids != expected_ids:
+        errors.append("ids are not contiguous")
 
     for entry in entries:
-        errors.extend(_validate_entry(entry))
+        if entry.get("origin") == "teaching":
+            errors.extend(_validate_teaching_entry(entry))
+        else:
+            errors.extend(_validate_entry(entry))
 
-    recount = summarize(entries)
+    word_count = int(summary.get("teaching_words", 0))
+    word_ids = _numbered_ids(
+        [
+            word_id
+            for entry in entries
+            for word_id in [entry.get("word_id"), *entry.get("word_ids", [])]
+            if word_id
+        ]
+    )
+    if word_ids != list(range(1, word_count + 1)):
+        errors.append("teaching words are not numbered 1..teaching_words")
+
+    recount = summarize(entries, summary.get("teaching_entries", 0))
     for layer in ("L1", "L2", "L3", "L4", "L5"):
         expected = summary["by_layer"][layer]
         actual = recount["by_layer"][layer]
         if expected.get("hit") != actual["hit"] or expected.get("missing") != actual["missing"]:
             errors.append(f"{layer}: summary does not match recomputation")
+    return errors
+
+
+def _is_word_id(value: object) -> bool:
+    return isinstance(value, str) and value.startswith("lex") and value[3:].isdigit()
+
+
+def _numbered_ids(values: Sequence[object]) -> list[int]:
+    numbers: set[int] = set()
+    for value in values:
+        if _is_word_id(value):
+            numbers.add(int(str(value)[3:]))
+    return sorted(numbers)
+
+
+def _validate_teaching_entry(entry: dict[str, Any]) -> list[str]:
+    """A teaching reading entry is a one-character pronunciation item."""
+    errors: list[str] = []
+    entry_id = entry["id"]
+    if entry.get("structure") != "syllable":
+        errors.append(f"{entry_id}: teaching entry must be a syllable")
+    if len(str(entry.get("hanzi", ""))) != 1:
+        errors.append(f"{entry_id}: teaching entry must be one character")
+    if entry.get("tone5") not in TONE5:
+        errors.append(f"{entry_id}: bad tone5")
+    tone8 = entry.get("tone_class8") or []
+    if len(tone8) != 1 or tone8[0] not in TONE8_TO_TONE5:
+        errors.append(f"{entry_id}: teaching entry needs exactly one valid tone8")
+    elif TONE8_TO_TONE5[tone8[0]] != entry.get("tone5"):
+        errors.append(f"{entry_id}: tone5 does not merge from tone8")
+    template_id = (entry.get("span") or {}).get("template_id")
+    if template_id != f"{entry.get('tone5')}-1":
+        errors.append(f"{entry_id}: teaching entry template must be {entry.get('tone5')}-1")
+    if not entry.get("skills"):
+        errors.append(f"{entry_id}: teaching entry has no skills")
+    if not entry.get("word_id") or not entry.get("word_ids"):
+        errors.append(f"{entry_id}: teaching entry has no word reference")
+    for word_id in [entry.get("word_id"), *entry.get("word_ids", [])]:
+        if not _is_word_id(word_id):
+            errors.append(f"{entry_id}: bad word id {word_id!r}")
+    if entry.get("covers"):
+        errors.append(f"{entry_id}: teaching entry must not claim coverage")
+    if entry.get("weight") is not None or entry.get("weight_unit") is not None:
+        errors.append(f"{entry_id}: teaching entry must not carry a weight")
     return errors
 
 
@@ -554,15 +724,35 @@ def self_check(document: dict[str, Any]) -> list[str]:
     return errors
 
 
-def _build_inputs() -> tuple[list[Candidate], list[Candidate], dict[str, int]]:
-    """Build both pools plus the exclusion counts from the same snapshot."""
+def _build_inputs() -> tuple[list[Candidate], list[Candidate], dict[str, int], list[TeachingWord]]:
+    """Build both pools, the exclusion counts and the teaching words."""
     singles, compounds = build_pools()
     ngli_path, _ = locate(SOURCES_BY_ID["ngli"])
     guangyun_path, _ = locate(SOURCES_BY_ID["guangyun"])
+    qieyun_path, _ = locate(SOURCES_BY_ID["qieyun_zaonhe"])
     dictionary = parse_ngli(ngli_path)
     readings, _ = parse_guangyun(guangyun_path)
-    counts = exclusion_counts(dictionary, tone_lookup(readings))
-    return singles, compounds, counts
+    tones = tone_lookup(readings)
+    counts = exclusion_counts(dictionary, tones)
+    single_spellings: dict[str, list[str]] = {}
+    compound_spellings: dict[str, list[str]] = {}
+    for entry in dictionary.singles:
+        single_spellings.setdefault(entry.hanzi, []).append(entry.spelling)
+    for entry in dictionary.compounds:
+        compound_spellings.setdefault(entry.hanzi, []).append(entry.spelling)
+    teaching, dropped = resolve_words(
+        compounds=compound_spellings,
+        single_spellings=single_spellings,
+        tone8=tones,
+        qieyun5=load_qieyun5(qieyun_path),
+    )
+    if dropped:
+        print(
+            f"note: {len(dropped)} teaching words dropped "
+            f"(first: {dropped[0][0]!r}: {dropped[0][1]})",
+            file=sys.stderr,
+        )
+    return singles, compounds, counts, teaching
 
 
 def _load_and_self_check(path: Path) -> int:
@@ -595,12 +785,12 @@ def main(argv: Sequence[str] | None = None) -> int:
         return _load_and_self_check(args.output)
 
     try:
-        singles, compounds, exclusions = _build_inputs()
+        singles, compounds, exclusions, teaching = _build_inputs()
     except Exception as exc:  # noqa: BLE001 - CLI boundary
         print(f"error: {exc}", file=sys.stderr)
         return 1
 
-    document = build(singles, compounds, exclusions)
+    document = build(singles, compounds, exclusions, teaching)
     errors = validate(document)
     if errors:
         for message in errors:

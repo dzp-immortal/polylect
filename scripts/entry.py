@@ -216,6 +216,14 @@ def _check_variants_and_skills(entry: dict[str, Any], context: Context, fail: An
 
 
 def _check_coverage(entry: dict[str, Any], fail: Any) -> None:
+    if entry.get("origin") == "teaching":
+        # Teaching reading entries exist to back lexicon references; they
+        # are admitted by scenario/learnability, not by a coverage slot
+        # (HC-5 step 3, PS4 check 12).
+        word_ids = entry.get("word_ids") or []
+        if not entry.get("word_id") or not word_ids:
+            fail("teaching", "teaching entry must name the words it backs")
+        return
     covers = entry.get("covers") or []
     if not covers:
         fail("step 3", "entry fills no coverage slot")

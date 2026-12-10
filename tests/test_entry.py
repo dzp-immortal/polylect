@@ -262,6 +262,19 @@ class RealWordlistTest(unittest.TestCase):
         errors = validate_document(self.document, self.context)
         self.assertEqual([str(error) for error in errors], [])
 
+    def test_teaching_entries_need_no_coverage_slot(self) -> None:
+        teaching = [e for e in self.document["entries"] if e.get("origin") == "teaching"]
+        self.assertTrue(teaching)
+        errors = validate_document({"schema_version": 1, "entries": teaching}, self.context)
+        self.assertEqual([str(error) for error in errors], [])
+
+    def test_teaching_entry_without_word_id_fails(self) -> None:
+        teaching = [e for e in self.document["entries"] if e.get("origin") == "teaching"][0]
+        broken = dict(teaching)
+        broken.pop("word_id")
+        errors = validate_document({"schema_version": 1, "entries": [broken]}, self.context)
+        self.assertTrue(any(error.step == "teaching" for error in errors))
+
     def test_every_entry_names_a_real_skill_when_registry_exists(self) -> None:
         if self.context.skills is None:
             self.skipTest("skills.yaml not generated yet")
