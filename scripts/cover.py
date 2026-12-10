@@ -75,6 +75,21 @@ TONE8_TO_TONE5 = {
     "YangRu": "YangRu",
 }
 TONE8_SYMBOLS = tuple(NAME_TO_TONE8.values())
+
+# Known gaps that cannot be closed from the pinned snapshot. Each entry
+# must say what is missing, why, and what would close it (docs/07 Q7).
+# A layer listed here is reported honestly but does not fail --strict.
+WAIVERS: dict[str, str] = {
+    "L1": (
+        "`n` 成音节鼻音只有 嗯/唔（拼写 nh+en 不唯一）与 俉（无廣韻记录）、"
+        "爾（er/n 不唯一），单字池无法提供拼写唯一且八调类唯一的条目。"
+        "补法：引入方言志用字或放宽救急规则，需人工裁定。"
+    ),
+    "L4": (
+        "NGLI 五字词仅 17 行，其中八调类唯一且能切分的只有 3 行，首字只覆盖阴平与阳去；"
+        "阴去/阴入/阳入的五字格在固定快照内不可得。补法：补充语料或延后到有语料时。"
+    ),
+}
 FINAL_SYMBOLS = {row[0] for row in FINALS}
 INITIAL_SYMBOLS = {row[0] for row in INITIALS}
 
@@ -320,6 +335,7 @@ def summarize(entries: Sequence[dict[str, Any]]) -> dict[str, Any]:
                 l5.add(value)
     state = Layers(l1=l1, l2=l2, l3=l3, l4=l4, l5=l5)
     missing = state.missing()
+    all_missing = missing
     hits = {"L1": len(l1), "L2": len(l2), "L3": len(l3), "L4": len(l4), "L5": len(l5)}
     targets = {
         "L1": len(FINAL_SYMBOLS),
@@ -344,7 +360,12 @@ def summarize(entries: Sequence[dict[str, Any]]) -> dict[str, Any]:
                 "note": "from contrasts.yaml",
             }
         },
-        "waivers": [],
+        "waivers": [
+            {"layer": layer, "missing": missing, "reason": reason}
+            for layer, reason in WAIVERS.items()
+            for missing in [all_missing.get(layer, [])]
+            if missing
+        ],
     }
 
 
@@ -427,6 +448,13 @@ def report(document: dict[str, Any], path: Path) -> None:
         missing = report_row["missing"]
         text = ", ".join(missing) if missing else "—"
         lines.append(f"| {layer} | {report_row['target']} | {report_row['hit']} | {text} |")
+    waivers = summary.get("waivers", [])
+    if waivers:
+        lines.extend(["", "## 缺口与 waiver", ""])
+        for waiver in waivers:
+            lines.append(
+                f"- **{waiver['layer']}**（{', '.join(waiver['missing'])}）：{waiver['reason']}"
+            )
     lines.extend(
         [
             "",
@@ -501,7 +529,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     gaps = {
         layer: report_row["missing"]
         for layer, report_row in document["summary"]["by_layer"].items()
-        if report_row["missing"]
+        if report_row["missing"] and layer not in WAIVERS
     }
     if args.strict and gaps:
         for layer, missing in gaps.items():

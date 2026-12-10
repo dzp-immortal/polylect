@@ -4102,7 +4102,7 @@ summary:
   by_layer:
     L1:
       hit: 42
-      missing:
+      missing: &id001
       - n
       target: 43
     L2:
@@ -4115,7 +4115,7 @@ summary:
       target: 8
     L4:
       hit: 17
-      missing:
+      missing: &id002
       - YinQu-5
       - YinRu-5
       - YangRu-5
@@ -4132,5 +4132,11 @@ summary:
   compounds: 30
   singles: 70
   total: 100
-  waivers: []
+  waivers:
+  - layer: L1
+    missing: *id001
+    reason: '`n` 成音节鼻音只有 嗯/唔（拼写 nh+en 不唯一）与 俉（无廣韻记录）、爾（er/n 不唯一），单字池无法提供拼写唯一且八调类唯一的条目。补法：引入方言志用字或放宽救急规则，需人工裁定。'
+  - layer: L4
+    missing: *id002
+    reason: NGLI 五字词仅 17 行，其中八调类唯一且能切分的只有 3 行，首字只覆盖阴平与阳去；阴去/阴入/阳入的五字格在固定快照内不可得。补法：补充语料或延后到有语料时。
 templates_version: 1
