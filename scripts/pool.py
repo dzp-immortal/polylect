@@ -55,8 +55,8 @@ class Candidate:
 
 
 def _weight_key(weight: str | None) -> tuple[str, ...]:
-    """Missing weights sort after present ones without comparing numbers."""
-    return ("0", "") if weight is None else ("1", weight)
+    """Present weights sort before missing ones, without comparing units."""
+    return ("1", "") if weight is None else ("0", weight)
 
 
 def tone_lookup(readings: Iterable[Reading]) -> Callable[[str], frozenset[str]]:

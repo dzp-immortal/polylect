@@ -200,8 +200,15 @@ def _select(
     remaining = [item for item in entries if item.candidate.is_single == singles]
     chosen: list[Parsed] = []
     while remaining:
+        # Coverage gain dominates; among equal gains, a present weight wins
+        # (it is a weak commonness signal, never a primary key), then pool order.
         best_index = max(
-            range(len(remaining)), key=lambda index: (_cover(remaining[index], layers), -index)
+            range(len(remaining)),
+            key=lambda index: (
+                _cover(remaining[index], layers),
+                1 if remaining[index].candidate.weight else 0,
+                -index,
+            ),
         )
         best = remaining[best_index]
         if _cover(best, layers) <= 0 and len(chosen) >= minimum:

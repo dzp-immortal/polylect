@@ -3,22 +3,22 @@ entries:
     demo: null
     hvpt: []
   covers:
-  - L1:y
-  - L2:ts
+  - L1:i
+  - L2:sh
   - L3:YinPing
   - L5:YinPing
   duration: null
-  final: y
-  hanzi: 齜
-  hanzi_trad: 齜
+  final: i
+  hanzi: 妗
+  hanzi_trad: 妗
   id: w0001
-  initial: ts
+  initial: sh
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: tsy
+    text: shi
   skills:
   - tone:YinPing:single
   - structure:syllable
@@ -32,168 +32,28 @@ entries:
   tone_class8:
   - YinPing
   variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:i
-  - L2:p
-  - L3:YinShang
-  - L5:YinQu
-  duration: null
-  final: i
-  hanzi: 鄙
-  hanzi_trad: 鄙
-  id: w0002
-  initial: p
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: pi
-  skills:
-  - tone:YinQu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YinQu-1
-  structure: syllable
-  tone5: YinQu
-  tone_class8:
-  - YinShang
-  variants: []
-  weight: null
-  weight_unit: null
+  weight: 0%
+  weight_unit: percent
 - audio:
     demo: null
     hvpt: []
   covers:
   - L1:u
-  - L2:b
-  - L3:YangPing
-  - L5:YangQu
+  - L2:∅
+  - L3:YinQu
+  - L5:YinQu
   duration: null
   final: u
-  hanzi: 婆
-  hanzi_trad: 婆
-  id: w0003
-  initial: b
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: bu
-  skills:
-  - tone:YangQu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YangQu-1
-  structure: syllable
-  tone5: YangQu
-  tone_class8:
-  - YangPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:a
-  - L2:l
-  - L3:YangRu
-  - L5:YangRu
-  duration: null
-  final: a
-  hanzi: 攋
-  hanzi_trad: 攋
-  id: w0004
-  initial: l
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: la
-  skills:
-  - tone:YangRu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YangRu-1
-  structure: syllable
-  tone5: YangRu
-  tone_class8:
-  - YangRu
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:au
-  - L2:∅
-  - L3:YinRu
-  - L5:YinRu
-  duration: null
-  final: au
-  hanzi: 凹
-  hanzi_trad: 凹
-  id: w0005
+  hanzi: 涴
+  hanzi_trad: 涴
+  id: w0002
   initial: ∅
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: au
-  skills:
-  - tone:YinRu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YinRu-1
-  structure: syllable
-  tone5: YinRu
-  tone_class8:
-  - YinRu
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:iu
-  - L2:c
-  - L3:YinQu
-  - L5:YinQu
-  duration: null
-  final: iu
-  hanzi: 據
-  hanzi_trad: 據
-  id: w0006
-  initial: c
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: ciu
+    text: u
   skills:
   - tone:YinQu:single
   - structure:syllable
@@ -207,28 +67,168 @@ entries:
   tone_class8:
   - YinQu
   variants: []
-  weight: null
-  weight_unit: null
+  weight: '2000'
+  weight_unit: count
 - audio:
     demo: null
     hvpt: []
   covers:
-  - L1:ia
-  - L2:sh
-  - L3:YangQu
+  - L1:o
+  - L2:z
+  - L3:YangPing
   - L5:YangQu
   duration: null
-  final: ia
-  hanzi: 暇
-  hanzi_trad: 暇
-  id: w0007
-  initial: sh
+  final: o
+  hanzi: 茶
+  hanzi_trad: 茶
+  id: w0003
+  initial: z
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: shia
+    text: zo
+  skills:
+  - tone:YangQu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: '10000'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:aq
+  - L2:g
+  - L3:YinRu
+  - L5:YinRu
+  duration: null
+  final: aq
+  hanzi: 軋
+  hanzi_trad: 軋
+  id: w0004
+  initial: g
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gaq
+  skills:
+  - tone:YinRu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: '5000'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:eq
+  - L2:v
+  - L3:YangRu
+  - L5:YangRu
+  duration: null
+  final: eq
+  hanzi: 勿
+  hanzi_trad: 勿
+  id: w0005
+  initial: v
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: veq
+  skills:
+  - tone:YangRu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangRu-1
+  structure: syllable
+  tone5: YangRu
+  tone_class8:
+  - YangRu
+  variants: []
+  weight: '100000'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:in
+  - L2:t
+  - L3:YinShang
+  - L5:YinQu
+  duration: null
+  final: in
+  hanzi: 頂
+  hanzi_trad: 頂
+  id: w0006
+  initial: t
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tin
+  skills:
+  - tone:YinQu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  variants: []
+  weight: '60000'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:y
+  - L2:ts
+  - L3:YangQu
+  - L5:YangQu
+  duration: null
+  final: y
+  hanzi: 緻
+  hanzi_trad: 緻
+  id: w0007
+  initial: ts
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsy
   skills:
   - tone:YangQu:single
   - structure:syllable
@@ -248,22 +248,22 @@ entries:
     demo: null
     hvpt: []
   covers:
-  - L1:ua
-  - L2:k
+  - L1:iu
+  - L2:l
   - L3:YangShang
   - L5:YangQu
   duration: null
-  final: ua
-  hanzi: 拐
-  hanzi_trad: 拐
+  final: iu
+  hanzi: 侶
+  hanzi_trad: 侶
   id: w0008
-  initial: k
+  initial: l
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: kua
+    text: liu
   skills:
   - tone:YangQu:single
   - structure:syllable
@@ -283,22 +283,57 @@ entries:
     demo: null
     hvpt: []
   covers:
-  - L1:o
-  - L2:m
-  - L3:YangPing
-  - L5:YangQu
+  - L1:uen
+  - L2:kh
+  - L3:YinQu
+  - L5:YinQu
   duration: null
-  final: o
-  hanzi: 麻
-  hanzi_trad: 麻
+  final: uen
+  hanzi: 睏
+  hanzi_trad: 睏
   id: w0009
-  initial: m
+  initial: kh
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: mo
+    text: khuen
+  skills:
+  - tone:YinQu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: '20000'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:on
+  - L2:n
+  - L3:YangPing
+  - L5:YangQu
+  duration: null
+  final: 'on'
+  hanzi: 儂
+  hanzi_trad: 儂
+  id: w0010
+  initial: n
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: non
   skills:
   - tone:YangQu:single
   - structure:syllable
@@ -312,28 +347,133 @@ entries:
   tone_class8:
   - YangPing
   variants: []
+  weight: '775056'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:iq
+  - L2:c
+  - L3:YinRu
+  - L5:YinRu
+  duration: null
+  final: iq
+  hanzi: 桔
+  hanzi_trad: 桔
+  id: w0011
+  initial: c
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ciq
+  skills:
+  - tone:YinRu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: 0%
+  weight_unit: percent
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:a
+  - L2:p
+  - L3:YangShang
+  - L5:YangQu
+  duration: null
+  final: a
+  hanzi: 爸
+  hanzi_trad: 爸
+  id: w0012
+  initial: p
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pa
+  skills:
+  - tone:YangQu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangShang
+  variants: []
   weight: null
   weight_unit: null
 - audio:
     demo: null
     hvpt: []
   covers:
-  - L1:iau
-  - L2:t
-  - L3:YinPing
-  - L5:YinPing
+  - L1:ia
+  - L2:tsh
+  - L3:YinQu
+  - L5:YinQu
   duration: null
-  final: iau
-  hanzi: 刁
-  hanzi_trad: 刁
-  id: w0010
-  initial: t
+  final: ia
+  hanzi: 笡
+  hanzi_trad: 笡
+  id: w0013
+  initial: tsh
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: tiau
+    text: tshia
+  skills:
+  - tone:YinQu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: null
+  weight_unit: null
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:ua
+  - L2:k
+  - L3:YinPing
+  - L5:YinPing
+  duration: null
+  final: ua
+  hanzi: 乖
+  hanzi_trad: 乖
+  id: w0014
+  initial: k
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: kua
   skills:
   - tone:YinPing:single
   - structure:syllable
@@ -353,34 +493,104 @@ entries:
     demo: null
     hvpt: []
   covers:
-  - L1:eu
-  - L2:f
-  - L3:YinShang
-  - L5:YinQu
+  - L1:au
+  - L2:ph
+  - L3:YinPing
+  - L5:YinPing
   duration: null
-  final: eu
-  hanzi: 缶
-  hanzi_trad: 缶
-  id: w0011
-  initial: f
+  final: au
+  hanzi: 脬
+  hanzi_trad: 脬
+  id: w0015
+  initial: ph
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: feu
+    text: phau
   skills:
-  - tone:YinQu:single
+  - tone:YinPing:single
   - structure:syllable
   span:
     range:
     - 0
     - 1
-    template_id: YinQu-1
+    template_id: YinPing-1
   structure: syllable
-  tone5: YinQu
+  tone5: YinPing
   tone_class8:
-  - YinShang
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:iau
+  - L2:b
+  - L3:YangPing
+  - L5:YangQu
+  duration: null
+  final: iau
+  hanzi: 瓢
+  hanzi_trad: 瓢
+  id: w0016
+  initial: b
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: biau
+  skills:
+  - tone:YangQu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: null
+  weight_unit: null
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:eu
+  - L2:m
+  - L3:YangPing
+  - L5:YangQu
+  duration: null
+  final: eu
+  hanzi: 謀
+  hanzi_trad: 謀
+  id: w0017
+  initial: m
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: meu
+  skills:
+  - tone:YangQu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
   variants: []
   weight: null
   weight_unit: null
@@ -389,21 +599,21 @@ entries:
     hvpt: []
   covers:
   - L1:ieu
-  - L2:tsh
+  - L2:ch
   - L3:YinPing
   - L5:YinPing
   duration: null
   final: ieu
-  hanzi: 秋
-  hanzi_trad: 秋
-  id: w0012
-  initial: tsh
+  hanzi: 丘
+  hanzi_trad: 丘
+  id: w0018
+  initial: ch
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: tshieu
+    text: chieu
   skills:
   - tone:YinPing:single
   - structure:syllable
@@ -424,21 +634,21 @@ entries:
     hvpt: []
   covers:
   - L1:e
-  - L2:ph
+  - L2:f
   - L3:YinPing
   - L5:YinPing
   duration: null
   final: e
-  hanzi: 坯
-  hanzi_trad: 坯
-  id: w0013
-  initial: ph
+  hanzi: 翻
+  hanzi_trad: 翻
+  id: w0019
+  initial: f
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: phe
+    text: fe
   skills:
   - tone:YinPing:single
   - structure:syllable
@@ -466,7 +676,7 @@ entries:
   final: ie
   hanzi: 唸
   hanzi_trad: 唸
-  id: w0014
+  id: w0020
   initial: gn
   ipa: []
   notes: null
@@ -494,21 +704,21 @@ entries:
     hvpt: []
   covers:
   - L1:ue
-  - L2:kh
+  - L2:h
   - L3:YinPing
   - L5:YinPing
   duration: null
   final: ue
-  hanzi: 盔
-  hanzi_trad: 盔
-  id: w0015
-  initial: kh
+  hanzi: 灰
+  hanzi_trad: 灰
+  id: w0021
+  initial: h
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: khue
+    text: hue
   skills:
   - tone:YinPing:single
   - structure:syllable
@@ -536,7 +746,7 @@ entries:
   final: oe
   hanzi: 貪
   hanzi_trad: 貪
-  id: w0016
+  id: w0022
   initial: th
   ipa: []
   notes: null
@@ -564,33 +774,33 @@ entries:
     hvpt: []
   covers:
   - L1:uoe
-  - L2:h
-  - L3:YinPing
-  - L5:YinPing
+  - L2:gh
+  - L3:YangPing
+  - L5:YangQu
   duration: null
   final: uoe
-  hanzi: 歡
-  hanzi_trad: 歡
-  id: w0017
-  initial: h
+  hanzi: 桓
+  hanzi_trad: 桓
+  id: w0023
+  initial: gh
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: huoe
+    text: woe
   skills:
-  - tone:YinPing:single
+  - tone:YangQu:single
   - structure:syllable
   span:
     range:
     - 0
     - 1
-    template_id: YinPing-1
+    template_id: YangQu-1
   structure: syllable
-  tone5: YinPing
+  tone5: YangQu
   tone_class8:
-  - YinPing
+  - YangPing
   variants: []
   weight: null
   weight_unit: null
@@ -599,33 +809,33 @@ entries:
     hvpt: []
   covers:
   - L1:ioe
-  - L2:ch
-  - L3:YinShang
-  - L5:YinQu
+  - L2:j
+  - L3:YangPing
+  - L5:YangQu
   duration: null
   final: ioe
-  hanzi: 犬
-  hanzi_trad: 犬
-  id: w0018
-  initial: ch
+  hanzi: 權
+  hanzi_trad: 權
+  id: w0024
+  initial: j
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: chioe
+    text: jioe
   skills:
-  - tone:YinQu:single
+  - tone:YangQu:single
   - structure:syllable
   span:
     range:
     - 0
     - 1
-    template_id: YinQu-1
+    template_id: YangQu-1
   structure: syllable
-  tone5: YinQu
+  tone5: YangQu
   tone_class8:
-  - YinShang
+  - YangPing
   variants: []
   weight: null
   weight_unit: null
@@ -634,21 +844,21 @@ entries:
     hvpt: []
   covers:
   - L1:an
-  - L2:z
+  - L2:ng
   - L3:YangQu
   - L5:YangQu
   duration: null
   final: an
-  hanzi: 鋥
-  hanzi_trad: 鋥
-  id: w0019
-  initial: z
+  hanzi: 硬
+  hanzi_trad: 硬
+  id: w0025
+  initial: ng
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: zan
+    text: ngan
   skills:
   - tone:YangQu:single
   - structure:syllable
@@ -676,7 +886,7 @@ entries:
   final: ian
   hanzi: 箱
   hanzi_trad: 箱
-  id: w0020
+  id: w0026
   initial: s
   ipa: []
   notes: null
@@ -711,7 +921,7 @@ entries:
   final: aon
   hanzi: 唐
   hanzi_trad: 唐
-  id: w0021
+  id: w0027
   initial: d
   ipa: []
   notes: null
@@ -739,21 +949,56 @@ entries:
     hvpt: []
   covers:
   - L1:uaon
-  - L2:g
-  - L3:YinQu
-  - L5:YinQu
+  - L2:k
+  - L3:YinPing
+  - L5:YinPing
   duration: null
   final: uaon
-  hanzi: 誑
-  hanzi_trad: 誑
-  id: w0022
-  initial: g
+  hanzi: 洸
+  hanzi_trad: 洸
+  id: w0028
+  initial: k
   ipa: []
   notes: null
   reading_type: colloquial
   roman:
     scheme: wugniu
-    text: guaon
+    text: kuaon
+  skills:
+  - tone:YinPing:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:en
+  - L2:p
+  - L3:YinShang
+  - L5:YinQu
+  duration: null
+  final: en
+  hanzi: 本
+  hanzi_trad: 本
+  id: w0029
+  initial: p
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: pen
   skills:
   - tone:YinQu:single
   - structure:syllable
@@ -765,182 +1010,7 @@ entries:
   structure: syllable
   tone5: YinQu
   tone_class8:
-  - YinQu
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:en
-  - L2:v
-  - L3:YangPing
-  - L5:YangQu
-  duration: null
-  final: en
-  hanzi: 焚
-  hanzi_trad: 焚
-  id: w0023
-  initial: v
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: ven
-  skills:
-  - tone:YangQu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YangQu-1
-  structure: syllable
-  tone5: YangQu
-  tone_class8:
-  - YangPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:in
-  - L2:j
-  - L3:YangPing
-  - L5:YangQu
-  duration: null
-  final: in
-  hanzi: 琴
-  hanzi_trad: 琴
-  id: w0024
-  initial: j
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: jin
-  skills:
-  - tone:YangQu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YangQu-1
-  structure: syllable
-  tone5: YangQu
-  tone_class8:
-  - YangPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:uen
-  - L2:gh
-  - L3:YangPing
-  - L5:YangQu
-  duration: null
-  final: uen
-  hanzi: 餛
-  hanzi_trad: 餛
-  id: w0025
-  initial: gh
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: wen
-  skills:
-  - tone:YangQu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YangQu-1
-  structure: syllable
-  tone5: YangQu
-  tone_class8:
-  - YangPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:on
-  - L2:n
-  - L3:YangPing
-  - L5:YangQu
-  duration: null
-  final: 'on'
-  hanzi: 農
-  hanzi_trad: 農
-  id: w0026
-  initial: n
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: non
-  skills:
-  - tone:YangQu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YangQu-1
-  structure: syllable
-  tone5: YangQu
-  tone_class8:
-  - YangPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:aq
-  - L2:ng
-  - L3:YangRu
-  - L5:YangRu
-  duration: null
-  final: aq
-  hanzi: 額
-  hanzi_trad: 額
-  id: w0027
-  initial: ng
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: ngaq
-  skills:
-  - tone:YangRu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YangRu-1
-  structure: syllable
-  tone5: YangRu
-  tone_class8:
-  - YangRu
+  - YinShang
   variants: []
   weight: null
   weight_unit: null
@@ -956,7 +1026,7 @@ entries:
   final: ion
   hanzi: 迥
   hanzi_trad: 迥
-  id: w0028
+  id: w0030
   initial: c
   ipa: []
   notes: null
@@ -991,7 +1061,7 @@ entries:
   final: iaq
   hanzi: 略
   hanzi_trad: 略
-  id: w0029
+  id: w0031
   initial: l
   ipa: []
   notes: null
@@ -1026,7 +1096,7 @@ entries:
   final: uaq
   hanzi: 刮
   hanzi_trad: 刮
-  id: w0030
+  id: w0032
   initial: k
   ipa: []
   notes: null
@@ -1061,7 +1131,7 @@ entries:
   final: oq
   hanzi: 剝
   hanzi_trad: 剝
-  id: w0031
+  id: w0033
   initial: p
   ipa: []
   notes: null
@@ -1096,7 +1166,7 @@ entries:
   final: ioq
   hanzi: 侷
   hanzi_trad: 侷
-  id: w0032
+  id: w0034
   initial: j
   ipa: []
   notes: null
@@ -1123,41 +1193,6 @@ entries:
     demo: null
     hvpt: []
   covers:
-  - L1:eq
-  - L2:p
-  - L3:YinRu
-  - L5:YinRu
-  duration: null
-  final: eq
-  hanzi: 缽
-  hanzi_trad: 缽
-  id: w0033
-  initial: p
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: peq
-  skills:
-  - tone:YinRu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YinRu-1
-  structure: syllable
-  tone5: YinRu
-  tone_class8:
-  - YinRu
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
   - L1:ueq
   - L2:k
   - L3:YinRu
@@ -1166,7 +1201,7 @@ entries:
   final: ueq
   hanzi: 骨
   hanzi_trad: 骨
-  id: w0034
+  id: w0035
   initial: k
   ipa: []
   notes: null
@@ -1174,41 +1209,6 @@ entries:
   roman:
     scheme: wugniu
     text: kueq
-  skills:
-  - tone:YinRu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YinRu-1
-  structure: syllable
-  tone5: YinRu
-  tone_class8:
-  - YinRu
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:iq
-  - L2:p
-  - L3:YinRu
-  - L5:YinRu
-  duration: null
-  final: iq
-  hanzi: 逼
-  hanzi_trad: 逼
-  id: w0035
-  initial: p
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: piq
   skills:
   - tone:YinRu:single
   - structure:syllable
@@ -1368,6 +1368,286 @@ entries:
     demo: null
     hvpt: []
   covers:
+  - L1:au
+  - L2:z
+  - L3:YangQu
+  - L5:YangQu
+  duration: null
+  final: au
+  hanzi: 召
+  hanzi_trad: 召
+  id: w0040
+  initial: z
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zau
+  skills:
+  - tone:YangQu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  variants: []
+  weight: 0%
+  weight_unit: percent
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:aon
+  - L2:g
+  - L3:YinQu
+  - L5:YinQu
+  duration: null
+  final: aon
+  hanzi: 戇
+  hanzi_trad: 戇
+  id: w0041
+  initial: g
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gaon
+  skills:
+  - tone:YinQu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinQu-1
+  structure: syllable
+  tone5: YinQu
+  tone_class8:
+  - YinQu
+  variants: []
+  weight: '1000'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:in
+  - L2:z
+  - L3:YangPing
+  - L5:YangQu
+  duration: null
+  final: in
+  hanzi: 尋
+  hanzi_trad: 尋
+  id: w0042
+  initial: z
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zin
+  skills:
+  - tone:YangQu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YangQu-1
+  structure: syllable
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  variants: []
+  weight: '78886'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:eq
+  - L2:p
+  - L3:YinRu
+  - L5:YinRu
+  duration: null
+  final: eq
+  hanzi: 撥
+  hanzi_trad: 撥
+  id: w0043
+  initial: p
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: peq
+  skills:
+  - tone:YinRu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: '331919'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:eq
+  - L2:v
+  - L3:YinRu
+  - L5:YinRu
+  duration: null
+  final: eq
+  hanzi: 弗
+  hanzi_trad: 弗
+  id: w0044
+  initial: v
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: veq
+  skills:
+  - tone:YinRu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: '590801'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:eq
+  - L2:th
+  - L3:YinRu
+  - L5:YinRu
+  duration: null
+  final: eq
+  hanzi: 忒
+  hanzi_trad: 忒
+  id: w0045
+  initial: th
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: theq
+  skills:
+  - tone:YinRu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: '48020'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:eq
+  - L2:h
+  - L3:YinRu
+  - L5:YinRu
+  duration: null
+  final: eq
+  hanzi: 赫
+  hanzi_trad: 赫
+  id: w0046
+  initial: h
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: heq
+  skills:
+  - tone:YinRu:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinRu-1
+  structure: syllable
+  tone5: YinRu
+  tone_class8:
+  - YinRu
+  variants: []
+  weight: 0%
+  weight_unit: percent
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:y
+  - L2:ts
+  - L3:YinPing
+  - L5:YinPing
+  duration: null
+  final: y
+  hanzi: 齜
+  hanzi_trad: 齜
+  id: w0047
+  initial: ts
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsy
+  skills:
+  - tone:YinPing:single
+  - structure:syllable
+  span:
+    range:
+    - 0
+    - 1
+    template_id: YinPing-1
+  structure: syllable
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  variants: []
+  weight: null
+  weight_unit: null
+- audio:
+    demo: null
+    hvpt: []
+  covers:
   - L1:y
   - L2:ts
   - L3:YinPing
@@ -1376,7 +1656,7 @@ entries:
   final: y
   hanzi: 資
   hanzi_trad: 資
-  id: w0040
+  id: w0048
   initial: ts
   ipa: []
   notes: null
@@ -1411,7 +1691,7 @@ entries:
   final: y
   hanzi: 姿
   hanzi_trad: 姿
-  id: w0041
+  id: w0049
   initial: ts
   ipa: []
   notes: null
@@ -1446,7 +1726,7 @@ entries:
   final: y
   hanzi: 諮
   hanzi_trad: 諮
-  id: w0042
+  id: w0050
   initial: ts
   ipa: []
   notes: null
@@ -1481,7 +1761,7 @@ entries:
   final: y
   hanzi: 滋
   hanzi_trad: 滋
-  id: w0043
+  id: w0051
   initial: ts
   ipa: []
   notes: null
@@ -1516,7 +1796,7 @@ entries:
   final: y
   hanzi: 孜
   hanzi_trad: 孜
-  id: w0044
+  id: w0052
   initial: ts
   ipa: []
   notes: null
@@ -1551,7 +1831,7 @@ entries:
   final: y
   hanzi: 淄
   hanzi_trad: 淄
-  id: w0045
+  id: w0053
   initial: ts
   ipa: []
   notes: null
@@ -1586,7 +1866,7 @@ entries:
   final: y
   hanzi: 輜
   hanzi_trad: 輜
-  id: w0046
+  id: w0054
   initial: ts
   ipa: []
   notes: null
@@ -1621,7 +1901,7 @@ entries:
   final: y
   hanzi: 錙
   hanzi_trad: 錙
-  id: w0047
+  id: w0055
   initial: ts
   ipa: []
   notes: null
@@ -1656,7 +1936,7 @@ entries:
   final: y
   hanzi: 知
   hanzi_trad: 知
-  id: w0048
+  id: w0056
   initial: ts
   ipa: []
   notes: null
@@ -1691,7 +1971,7 @@ entries:
   final: y
   hanzi: 蜘
   hanzi_trad: 蜘
-  id: w0049
+  id: w0057
   initial: ts
   ipa: []
   notes: null
@@ -1726,7 +2006,7 @@ entries:
   final: y
   hanzi: 支
   hanzi_trad: 支
-  id: w0050
+  id: w0058
   initial: ts
   ipa: []
   notes: null
@@ -1761,7 +2041,7 @@ entries:
   final: y
   hanzi: 肢
   hanzi_trad: 肢
-  id: w0051
+  id: w0059
   initial: ts
   ipa: []
   notes: null
@@ -1796,7 +2076,7 @@ entries:
   final: y
   hanzi: 枝
   hanzi_trad: 枝
-  id: w0052
+  id: w0060
   initial: ts
   ipa: []
   notes: null
@@ -1831,7 +2111,7 @@ entries:
   final: y
   hanzi: 梔
   hanzi_trad: 梔
-  id: w0053
+  id: w0061
   initial: ts
   ipa: []
   notes: null
@@ -1866,7 +2146,7 @@ entries:
   final: y
   hanzi: 吱
   hanzi_trad: 吱
-  id: w0054
+  id: w0062
   initial: ts
   ipa: []
   notes: null
@@ -1901,7 +2181,7 @@ entries:
   final: y
   hanzi: 脂
   hanzi_trad: 脂
-  id: w0055
+  id: w0063
   initial: ts
   ipa: []
   notes: null
@@ -1936,7 +2216,7 @@ entries:
   final: y
   hanzi: 芝
   hanzi_trad: 芝
-  id: w0056
+  id: w0064
   initial: ts
   ipa: []
   notes: null
@@ -1971,7 +2251,7 @@ entries:
   final: y
   hanzi: 智
   hanzi_trad: 智
-  id: w0057
+  id: w0065
   initial: ts
   ipa: []
   notes: null
@@ -2006,7 +2286,7 @@ entries:
   final: y
   hanzi: 豬
   hanzi_trad: 豬
-  id: w0058
+  id: w0066
   initial: ts
   ipa: []
   notes: null
@@ -2041,7 +2321,7 @@ entries:
   final: y
   hanzi: 諸
   hanzi_trad: 諸
-  id: w0059
+  id: w0067
   initial: ts
   ipa: []
   notes: null
@@ -2076,7 +2356,7 @@ entries:
   final: y
   hanzi: 誅
   hanzi_trad: 誅
-  id: w0060
+  id: w0068
   initial: ts
   ipa: []
   notes: null
@@ -2111,7 +2391,7 @@ entries:
   final: y
   hanzi: 株
   hanzi_trad: 株
-  id: w0061
+  id: w0069
   initial: ts
   ipa: []
   notes: null
@@ -2146,286 +2426,6 @@ entries:
   final: y
   hanzi: 朱
   hanzi_trad: 朱
-  id: w0062
-  initial: ts
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: tsy
-  skills:
-  - tone:YinPing:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YinPing-1
-  structure: syllable
-  tone5: YinPing
-  tone_class8:
-  - YinPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:y
-  - L2:ts
-  - L3:YinPing
-  - L5:YinPing
-  duration: null
-  final: y
-  hanzi: 硃
-  hanzi_trad: 硃
-  id: w0063
-  initial: ts
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: tsy
-  skills:
-  - tone:YinPing:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YinPing-1
-  structure: syllable
-  tone5: YinPing
-  tone_class8:
-  - YinPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:y
-  - L2:ts
-  - L3:YinPing
-  - L5:YinPing
-  duration: null
-  final: y
-  hanzi: 侏
-  hanzi_trad: 侏
-  id: w0064
-  initial: ts
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: tsy
-  skills:
-  - tone:YinPing:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YinPing-1
-  structure: syllable
-  tone5: YinPing
-  tone_class8:
-  - YinPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:y
-  - L2:ts
-  - L3:YinPing
-  - L5:YinPing
-  duration: null
-  final: y
-  hanzi: 珠
-  hanzi_trad: 珠
-  id: w0065
-  initial: ts
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: tsy
-  skills:
-  - tone:YinPing:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YinPing-1
-  structure: syllable
-  tone5: YinPing
-  tone_class8:
-  - YinPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:y
-  - L2:ts
-  - L3:YangPing
-  - L5:YangQu
-  duration: null
-  final: y
-  hanzi: 茱
-  hanzi_trad: 茱
-  id: w0066
-  initial: ts
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: tsy
-  skills:
-  - tone:YangQu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YangQu-1
-  structure: syllable
-  tone5: YangQu
-  tone_class8:
-  - YangPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:y
-  - L2:ts
-  - L3:YinPing
-  - L5:YinPing
-  duration: null
-  final: y
-  hanzi: 㿳
-  hanzi_trad: 㿳
-  id: w0067
-  initial: ts
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: tsy
-  skills:
-  - tone:YinPing:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YinPing-1
-  structure: syllable
-  tone5: YinPing
-  tone_class8:
-  - YinPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:y
-  - L2:ts
-  - L3:YinShang
-  - L5:YinQu
-  duration: null
-  final: y
-  hanzi: 紫
-  hanzi_trad: 紫
-  id: w0068
-  initial: ts
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: tsy
-  skills:
-  - tone:YinQu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YinQu-1
-  structure: syllable
-  tone5: YinQu
-  tone_class8:
-  - YinShang
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:y
-  - L2:ts
-  - L3:YinShang
-  - L5:YinQu
-  duration: null
-  final: y
-  hanzi: 姊
-  hanzi_trad: 姊
-  id: w0069
-  initial: ts
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: tsy
-  skills:
-  - tone:YinQu:single
-  - structure:syllable
-  span:
-    range:
-    - 0
-    - 1
-    template_id: YinQu-1
-  structure: syllable
-  tone5: YinQu
-  tone_class8:
-  - YinShang
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:y
-  - L2:ts
-  - L3:YinShang
-  - L5:YinQu
-  duration: null
-  final: y
-  hanzi: 子
-  hanzi_trad: 子
   id: w0070
   initial: ts
   ipa: []
@@ -2435,17 +2435,17 @@ entries:
     scheme: wugniu
     text: tsy
   skills:
-  - tone:YinQu:single
+  - tone:YinPing:single
   - structure:syllable
   span:
     range:
     - 0
     - 1
-    template_id: YinQu-1
+    template_id: YinPing-1
   structure: syllable
-  tone5: YinQu
+  tone5: YinPing
   tone_class8:
-  - YinShang
+  - YinPing
   variants: []
   weight: null
   weight_unit: null
@@ -2561,6 +2561,152 @@ entries:
     demo: null
     hvpt: []
   covers:
+  - L1:iau
+  - L1:ue
+  - L2:c
+  - L2:k
+  - L3:YinPing
+  - L4:YinPing-2
+  duration: null
+  hanzi: 交關
+  hanzi_trad: 交關
+  id: w0073
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: ciau kue
+  skills:
+  - structure:compound
+  - tone:YinPing:first
+  - tone:YinPing:second
+  span:
+    range:
+    - 0
+    - 2
+    template_id: YinPing-2
+  structure: compound
+  syllables:
+  - final: iau
+    hanzi: 交
+    initial: c
+    roman: ciau
+    tone_class8: YinPing
+  - final: ue
+    hanzi: 關
+    initial: k
+    roman: kue
+    tone_class8: YinPing
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  - YinPing
+  variants: []
+  weight: '90000'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:a
+  - L1:in
+  - L2:gn
+  - L2:k
+  - L3:YangPing
+  - L3:YinPing
+  - L4:YangQu-2
+  duration: null
+  hanzi: 人家
+  hanzi_trad: 人家
+  id: w0074
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: gnin ka
+  skills:
+  - structure:compound
+  - tone:YangQu:first
+  - tone:YinPing:second
+  span:
+    range:
+    - 0
+    - 2
+    template_id: YangQu-2
+  structure: compound
+  syllables:
+  - final: in
+    hanzi: 人
+    initial: gn
+    roman: gnin
+    tone_class8: YangPing
+  - final: a
+    hanzi: 家
+    initial: k
+    roman: ka
+    tone_class8: YinPing
+  tone5: YangQu
+  tone_class8:
+  - YangPing
+  - YinPing
+  variants: []
+  weight: '300000'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:iau
+  - L1:in
+  - L2:gn
+  - L2:s
+  - L3:YangPing
+  - L3:YinShang
+  - L4:YinQu-2
+  duration: null
+  hanzi: 小人
+  hanzi_trad: 小人
+  id: w0075
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: siau gnin
+  skills:
+  - structure:compound
+  - tone:YangQu:second
+  - tone:YinQu:first
+  span:
+    range:
+    - 0
+    - 2
+    template_id: YinQu-2
+  structure: compound
+  syllables:
+  - final: iau
+    hanzi: 小
+    initial: s
+    roman: siau
+    tone_class8: YinShang
+  - final: in
+    hanzi: 人
+    initial: gn
+    roman: gnin
+    tone_class8: YangPing
+  tone5: YinQu
+  tone_class8:
+  - YinShang
+  - YangPing
+  variants: []
+  weight: '150000'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
   - L1:iq
   - L1:oe
   - L2:tsh
@@ -2571,7 +2717,7 @@ entries:
   duration: null
   hanzi: 一串
   hanzi_trad: 一串
-  id: w0073
+  id: w0076
   ipa: []
   notes: null
   reading_type: colloquial
@@ -2603,153 +2749,6 @@ entries:
   tone_class8:
   - YinRu
   - YinQu
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:eu
-  - L1:in
-  - L2:t
-  - L2:tsh
-  - L3:YinPing
-  - L3:YinShang
-  - L4:YinPing-2
-  duration: null
-  hanzi: 丁丑
-  hanzi_trad: 丁丑
-  id: w0074
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: tin tsheu
-  skills:
-  - structure:compound
-  - tone:YinPing:first
-  - tone:YinQu:second
-  span:
-    range:
-    - 0
-    - 2
-    template_id: YinPing-2
-  structure: compound
-  syllables:
-  - final: in
-    hanzi: 丁
-    initial: t
-    roman: tin
-    tone_class8: YinPing
-  - final: eu
-    hanzi: 丑
-    initial: tsh
-    roman: tsheu
-    tone_class8: YinShang
-  tone5: YinPing
-  tone_class8:
-  - YinPing
-  - YinShang
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:an
-  - L1:in
-  - L2:gn
-  - L2:z
-  - L3:YangPing
-  - L3:YangShang
-  - L4:YangQu-2
-  duration: null
-  hanzi: 丈人
-  hanzi_trad: 丈人
-  id: w0075
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: zan gnin
-  skills:
-  - structure:compound
-  - tone:YangQu:first
-  - tone:YangQu:second
-  span:
-    range:
-    - 0
-    - 2
-    template_id: YangQu-2
-  structure: compound
-  syllables:
-  - final: an
-    hanzi: 丈
-    initial: z
-    roman: zan
-    tone_class8: YangShang
-  - final: in
-    hanzi: 人
-    initial: gn
-    roman: gnin
-    tone_class8: YangPing
-  tone5: YangQu
-  tone_class8:
-  - YangShang
-  - YangPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:iau
-  - L1:y
-  - L2:c
-  - L2:s
-  - L3:YinPing
-  - L3:YinQu
-  - L4:YinQu-2
-  duration: null
-  hanzi: 世交
-  hanzi_trad: 世交
-  id: w0076
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: sy ciau
-  skills:
-  - structure:compound
-  - tone:YinPing:second
-  - tone:YinQu:first
-  span:
-    range:
-    - 0
-    - 2
-    template_id: YinQu-2
-  structure: compound
-  syllables:
-  - final: y
-    hanzi: 世
-    initial: s
-    roman: sy
-    tone_class8: YinQu
-  - final: iau
-    hanzi: 交
-    initial: c
-    roman: ciau
-    tone_class8: YinPing
-  tone5: YinQu
-  tone_class8:
-  - YinQu
-  - YinPing
   variants: []
   weight: null
   weight_unit: null
@@ -3462,6 +3461,200 @@ entries:
     demo: null
     hvpt: []
   covers:
+  - L1:a
+  - L1:i
+  - L2:gh
+  - L2:l
+  - L3:YangRu
+  - L3:YinPing
+  - L4:YinPing-2
+  duration: null
+  hanzi: 伊拉
+  hanzi_trad: 伊拉
+  id: w0088
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: yi la
+  skills:
+  - structure:compound
+  - tone:YangRu:second
+  - tone:YinPing:first
+  span:
+    range:
+    - 0
+    - 2
+    template_id: YinPing-2
+  structure: compound
+  syllables:
+  - final: i
+    hanzi: 伊
+    initial: gh
+    roman: yi
+    tone_class8: YinPing
+  - final: a
+    hanzi: 拉
+    initial: l
+    roman: la
+    tone_class8: YangRu
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  - YangRu
+  variants: []
+  weight: '300000'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:e
+  - L2:p
+  - L2:th
+  - L3:YinPing
+  - L4:YinPing-2
+  duration: null
+  hanzi: 推扳
+  hanzi_trad: 推扳
+  id: w0089
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: the pe
+  skills:
+  - structure:compound
+  - tone:YinPing:first
+  - tone:YinPing:second
+  span:
+    range:
+    - 0
+    - 2
+    template_id: YinPing-2
+  structure: compound
+  syllables:
+  - final: e
+    hanzi: 推
+    initial: th
+    roman: the
+    tone_class8: YinPing
+  - final: e
+    hanzi: 扳
+    initial: p
+    roman: pe
+    tone_class8: YinPing
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  - YinPing
+  variants: []
+  weight: '8000'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:en
+  - L1:u
+  - L2:k
+  - L2:ts
+  - L3:YinPing
+  - L3:YinQu
+  - L4:YinPing-2
+  duration: null
+  hanzi: 真個
+  hanzi_trad: 真個
+  id: w0090
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: tsen ku
+  skills:
+  - structure:compound
+  - tone:YinPing:first
+  - tone:YinQu:second
+  span:
+    range:
+    - 0
+    - 2
+    template_id: YinPing-2
+  structure: compound
+  syllables:
+  - final: en
+    hanzi: 真
+    initial: ts
+    roman: tsen
+    tone_class8: YinPing
+  - final: u
+    hanzi: 個
+    initial: k
+    roman: ku
+    tone_class8: YinQu
+  tone5: YinPing
+  tone_class8:
+  - YinPing
+  - YinQu
+  variants: []
+  weight: '0'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
+  - L1:ia
+  - L1:y
+  - L2:c
+  - L2:z
+  - L3:YangQu
+  - L3:YinPing
+  - L4:YangQu-2
+  duration: null
+  hanzi: 自家
+  hanzi_trad: 自家
+  id: w0091
+  ipa: []
+  notes: null
+  reading_type: colloquial
+  roman:
+    scheme: wugniu
+    text: zy cia
+  skills:
+  - structure:compound
+  - tone:YangQu:first
+  - tone:YinPing:second
+  span:
+    range:
+    - 0
+    - 2
+    template_id: YangQu-2
+  structure: compound
+  syllables:
+  - final: y
+    hanzi: 自
+    initial: z
+    roman: zy
+    tone_class8: YangQu
+  - final: ia
+    hanzi: 家
+    initial: c
+    roman: cia
+    tone_class8: YinPing
+  tone5: YangQu
+  tone_class8:
+  - YangQu
+  - YinPing
+  variants: []
+  weight: '0'
+  weight_unit: count
+- audio:
+    demo: null
+    hvpt: []
+  covers:
   - L1:i
   - L1:iq
   - L2:gn
@@ -3472,7 +3665,7 @@ entries:
   duration: null
   hanzi: 一二
   hanzi_trad: 一二
-  id: w0088
+  id: w0092
   ipa: []
   notes: null
   reading_type: colloquial
@@ -3521,7 +3714,7 @@ entries:
   duration: null
   hanzi: 一五
   hanzi_trad: 一五
-  id: w0089
+  id: w0093
   ipa: []
   notes: null
   reading_type: colloquial
@@ -3570,7 +3763,7 @@ entries:
   duration: null
   hanzi: 一人
   hanzi_trad: 一人
-  id: w0090
+  id: w0094
   ipa: []
   notes: null
   reading_type: colloquial
@@ -3619,7 +3812,7 @@ entries:
   duration: null
   hanzi: 一介
   hanzi_trad: 一介
-  id: w0091
+  id: w0095
   ipa: []
   notes: null
   reading_type: colloquial
@@ -3668,7 +3861,7 @@ entries:
   duration: null
   hanzi: 一他
   hanzi_trad: 一他
-  id: w0092
+  id: w0096
   ipa: []
   notes: null
   reading_type: colloquial
@@ -3717,7 +3910,7 @@ entries:
   duration: null
   hanzi: 一份
   hanzi_trad: 一份
-  id: w0093
+  id: w0097
   ipa: []
   notes: null
   reading_type: colloquial
@@ -3766,7 +3959,7 @@ entries:
   duration: null
   hanzi: 一伍
   hanzi_trad: 一伍
-  id: w0094
+  id: w0098
   ipa: []
   notes: null
   reading_type: colloquial
@@ -3815,7 +4008,7 @@ entries:
   duration: null
   hanzi: 一信
   hanzi_trad: 一信
-  id: w0095
+  id: w0099
   ipa: []
   notes: null
   reading_type: colloquial
@@ -3864,7 +4057,7 @@ entries:
   duration: null
   hanzi: 一個
   hanzi_trad: 一個
-  id: w0096
+  id: w0100
   ipa: []
   notes: null
   reading_type: colloquial
@@ -3896,202 +4089,6 @@ entries:
   tone_class8:
   - YinRu
   - YinQu
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:ioe
-  - L1:iq
-  - L2:ch
-  - L2:∅
-  - L3:YinQu
-  - L3:YinRu
-  - L4:YinRu-2
-  duration: null
-  hanzi: 一券
-  hanzi_trad: 一券
-  id: w0097
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: iq chioe
-  skills:
-  - structure:compound
-  - tone:YinQu:second
-  - tone:YinRu:first
-  span:
-    range:
-    - 0
-    - 2
-    template_id: YinRu-2
-  structure: compound
-  syllables:
-  - final: iq
-    hanzi: 一
-    initial: ∅
-    roman: iq
-    tone_class8: YinRu
-  - final: ioe
-    hanzi: 券
-    initial: ch
-    roman: chioe
-    tone_class8: YinQu
-  tone5: YinRu
-  tone_class8:
-  - YinRu
-  - YinQu
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:iq
-  - L1:iu
-  - L2:ch
-  - L2:∅
-  - L3:YinPing
-  - L3:YinRu
-  - L4:YinRu-2
-  duration: null
-  hanzi: 一區
-  hanzi_trad: 一區
-  id: w0098
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: iq chiu
-  skills:
-  - structure:compound
-  - tone:YinPing:second
-  - tone:YinRu:first
-  span:
-    range:
-    - 0
-    - 2
-    template_id: YinRu-2
-  structure: compound
-  syllables:
-  - final: iq
-    hanzi: 一
-    initial: ∅
-    roman: iq
-    tone_class8: YinRu
-  - final: iu
-    hanzi: 區
-    initial: ch
-    roman: chiu
-    tone_class8: YinPing
-  tone5: YinRu
-  tone_class8:
-  - YinRu
-  - YinPing
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:i
-  - L1:iq
-  - L2:v
-  - L2:∅
-  - L3:YangQu
-  - L3:YinRu
-  - L4:YinRu-2
-  duration: null
-  hanzi: 一味
-  hanzi_trad: 一味
-  id: w0099
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: iq vi
-  skills:
-  - structure:compound
-  - tone:YangQu:second
-  - tone:YinRu:first
-  span:
-    range:
-    - 0
-    - 2
-    template_id: YinRu-2
-  structure: compound
-  syllables:
-  - final: iq
-    hanzi: 一
-    initial: ∅
-    roman: iq
-    tone_class8: YinRu
-  - final: i
-    hanzi: 味
-    initial: v
-    roman: vi
-    tone_class8: YangQu
-  tone5: YinRu
-  tone_class8:
-  - YinRu
-  - YangQu
-  variants: []
-  weight: null
-  weight_unit: null
-- audio:
-    demo: null
-    hvpt: []
-  covers:
-  - L1:en
-  - L1:iq
-  - L2:v
-  - L2:∅
-  - L3:YangQu
-  - L3:YinRu
-  - L4:YinRu-2
-  duration: null
-  hanzi: 一問
-  hanzi_trad: 一問
-  id: w0100
-  ipa: []
-  notes: null
-  reading_type: colloquial
-  roman:
-    scheme: wugniu
-    text: iq ven
-  skills:
-  - structure:compound
-  - tone:YangQu:second
-  - tone:YinRu:first
-  span:
-    range:
-    - 0
-    - 2
-    template_id: YinRu-2
-  structure: compound
-  syllables:
-  - final: iq
-    hanzi: 一
-    initial: ∅
-    roman: iq
-    tone_class8: YinRu
-  - final: en
-    hanzi: 問
-    initial: v
-    roman: ven
-    tone_class8: YangQu
-  tone5: YinRu
-  tone_class8:
-  - YinRu
-  - YangQu
   variants: []
   weight: null
   weight_unit: null
