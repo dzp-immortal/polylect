@@ -1,0 +1,107 @@
+# 条目 schema —— 格式版本 2
+#
+# 用途：定义一个可练习条目的结构。值写 null 并注明来源，不用猜测填充。
+# 真实值必须通过 docs/05-constraints.md HC-5 的全部六步校验才能入库。
+#
+# 本文件不是内容，是结构说明。根节点是 mapping；条目在 items 下。
+#
+# 与旧格式的差异（见 packs/shanghainese/requirements.md PS4 与 docs/10-data-model.md §12）：
+#   - 删除 expected_curve / expected_curve_source：曲线移到 data/templates.yaml
+#   - template（编号字符串）→ template_id（可解析的引用）
+#   - structure 增加 syllable；phrase 走窄用式，不入库
+#   - tone_class → tone_class8（明确是中古八调类）
+#   - 新增 tone5（表面调类，模板分派键）
+#   - 新增 hanzi_trad（NGLI 查表用原字）与 skills
+#   - 根节点改为 mapping + items；id 统一为 w0001 形式
+#   - 多字词新增 syllables[]
+
+schema_version: 2
+
+items:
+  - id: w0001                     # 必填，稳定标识
+    hanzi: 刀                      # 必填，正字（显示用简体）
+    hanzi_trad: 刀                 # 必填，NGLI 原字（查表用繁体）
+    roman:                        # 必填，Wugniu 罗马字
+      scheme: wugniu
+      text: tau
+    ipa: []                       # 可空；P1 允许不填，P2 起由 roman 生成
+    tone_class8:                  # 必填，中古八调类（不是表面调值）
+      - YinPing
+    tone5: YinPing                # 必填，首字表面调类 = 模板分派键
+    reading_type: colloquial      # 必填：literary | colloquial
+                                  # 当前只收 colloquial
+    structure: syllable           # 必填：syllable | compound
+                                  # syllable 走单字调；compound 走广用式
+                                  # 缺失或 phrase → 构建失败
+
+    span:                         # 必填，评分单元
+      range: [0, 1]               # 长度必须等于 hanzi 的字数
+      template_id: "YinPing-1"    # 指向 data/templates.yaml 的条目
+                                  # 单字条目用 "{tone5}-1"
+
+    variants: []                  # 合法变体白名单
+                                  # 每项：{curve, weight, condition, provenance}
+    # 例（四字组阳入开头）：
+    # variants:
+    #   - {curve: [[1,1],[2,2],[2,2],[2,3]], weight: 0.59, condition: null,
+    #      provenance: "literature:高橋2015"}
+    #   - {curve: [[2,2],[5,5],[3,3],[2,1]], weight: 0.23, condition: null,
+    #      provenance: "literature:高橋2015"}
+    # 上限 3 个；按 weight 降序
+
+    skills:                       # 必填，必须能在 data/skills.yaml 解析
+      - "tone:YinPing:single"
+      - "perception:tone:YinPing"
+
+    audio:                        # P16 前允许为 null；来源由 P16 决定
+      demo: null                  # 单说话人示范音；无则 null，不伪造
+      hvpt: []                    # ≥5 说话人感知素材；无则空数组，并记录 waiver
+
+    duration: null                # P2 起由语料/模型填充；P2 前可为 null
+    notes: null                   # 教学提示；正式脚本在 data/teaching-scripts.yaml
+
+  # 多字词示例（结构说明，不是真实词条）
+  - id: w0082
+    hanzi: 上海
+    hanzi_trad: 上海
+    roman:
+      scheme: wugniu
+      text: zaon he
+    ipa: []
+    syllables:                    # 多字词必填；每个音节一个对象
+      - {hanzi: 上, roman: zaon, initial: z, final: aon, tone_class8: YangQu}
+      - {hanzi: 海, roman: he,   initial: h, final: e,   tone_class8: YinQu}
+    tone_class8: [YangQu, YinQu]
+    tone5: YangQu
+    reading_type: colloquial
+    structure: compound
+    span:
+      range: [0, 2]
+      template_id: "YangQu-2"
+    variants: []
+    skills:
+      - "tone:YangQu:first"
+      - "tone:YinQu:second"
+      - "perception:tone:YangQu"
+    audio:
+      demo: null
+      hvpt: []
+    duration: null
+    notes: null
+
+# ── 校验清单（13 项，构建期；任何一项失败即构建失败）──────────
+#
+# [ ] id 唯一
+# [ ] hanzi_trad 在 NGLI 字典中能查到读音（多音字必须显式指定 reading_type，
+#     且当前只允许 colloquial）
+# [ ] structure ∈ {syllable, compound}；缺失或 phrase → 失败
+# [ ] structure == syllable ⟺ len(hanzi) == 1
+# [ ] span.range 覆盖所有音节，无重叠无空隙；长度 == len(hanzi)
+# [ ] tone_class8 的每一项都是八调类枚举中的合法值
+# [ ] tone5 与 tone_class8 的首项归并结果一致
+# [ ] template_id 能在 data/templates.yaml 中解析到条目，且曲线长度 == 字数
+# [ ] variants 长度 <= 3
+# [ ] 每个 variant 都有 provenance
+# [ ] skills 至少一项，标签格式为 namespace:value
+# [ ] 该条目至少填补覆盖报告中的一个空位
+# [ ] structure == compound 时，syllables 长度 == len(hanzi)，每音节字段齐全
