@@ -39,7 +39,7 @@ fn curve(values: &[Option<f64>]) -> NormalisedCurve {
 }
 
 #[test]
-fn normalize_octave_is_twelve_semitones() {
+fn measurement_normalize_octave_is_twelve_semitones() {
     let reference = calibration(150.0);
     assert!((to_semitones(300.0, &reference).unwrap() - 12.0).abs() < 1e-9);
     assert!((to_semitones(75.0, &reference).unwrap() + 12.0).abs() < 1e-9);
@@ -47,7 +47,7 @@ fn normalize_octave_is_twelve_semitones() {
 }
 
 #[test]
-fn normalize_rejects_bad_calibration() {
+fn measurement_normalize_rejects_bad_calibration() {
     let bad = calibration(0.0);
     assert_eq!(
         to_semitones(150.0, &bad),
@@ -56,7 +56,7 @@ fn normalize_rejects_bad_calibration() {
 }
 
 #[test]
-fn normalize_calibrate_reports_median_and_quantiles() {
+fn measurement_normalize_calibrate_reports_median_and_quantiles() {
     let samples = tone(180.0, 0.8);
     let track = estimate(&samples, RATE).unwrap().unwrap();
     let result = calibrate(&track).unwrap();
@@ -66,7 +66,7 @@ fn normalize_calibrate_reports_median_and_quantiles() {
 }
 
 #[test]
-fn normalize_calibrate_rejects_unvoiced_track() {
+fn measurement_normalize_calibrate_rejects_unvoiced_track() {
     let track = PitchTrack {
         median_hz: 0.0,
         voiced_ratio: 0.0,
@@ -80,7 +80,7 @@ fn normalize_calibrate_rejects_unvoiced_track() {
 }
 
 #[test]
-fn normalize_normalise_curve_keeps_voicing_shape() {
+fn measurement_normalize_normalise_curve_keeps_voicing_shape() {
     let track = PitchTrack {
         median_hz: 150.0,
         voiced_ratio: 0.5,
@@ -110,7 +110,7 @@ fn normalize_normalise_curve_keeps_voicing_shape() {
 }
 
 #[test]
-fn normalize_resample_returns_two_points_per_unit() {
+fn measurement_normalize_resample_returns_two_points_per_unit() {
     let values = [Some(0.0), Some(1.0), Some(2.0), Some(3.0), Some(4.0)];
     let result = resample(&curve(&values), 3).unwrap();
     assert_eq!(result.len(), 3 * POINTS_PER_UNIT);
@@ -119,7 +119,7 @@ fn normalize_resample_returns_two_points_per_unit() {
 }
 
 #[test]
-fn normalize_resample_fills_unvoiced_gaps() {
+fn measurement_normalize_resample_fills_unvoiced_gaps() {
     let values = [Some(0.0), None, None, Some(3.0)];
     let result = resample(&curve(&values), 2).unwrap();
     assert_eq!(result.len(), 4);
@@ -128,7 +128,7 @@ fn normalize_resample_fills_unvoiced_gaps() {
 }
 
 #[test]
-fn normalize_resample_rejects_zero_units_and_empty_curve() {
+fn measurement_normalize_resample_rejects_zero_units_and_empty_curve() {
     assert_eq!(
         resample(&curve(&[Some(0.0)]), 0),
         Err(NormaliseError::ZeroUnits)
@@ -140,7 +140,7 @@ fn normalize_resample_rejects_zero_units_and_empty_curve() {
 }
 
 #[test]
-fn normalize_drift_thresholds_are_classified() {
+fn measurement_normalize_drift_thresholds_are_classified() {
     let reference = calibration(150.0);
     let cases = [
         (1.02, DriftVerdict::SameDay),
@@ -157,14 +157,14 @@ fn normalize_drift_thresholds_are_classified() {
 }
 
 #[test]
-fn normalize_drift_constants_match_the_spec() {
+fn measurement_normalize_drift_constants_match_the_spec() {
     assert!((DRIFT_SAME_DAY - 0.05).abs() < f64::EPSILON);
     assert!((DRIFT_CHANGE_DEVICE - 0.10).abs() < f64::EPSILON);
     assert!((DRIFT_RECALIBRATE - 0.15).abs() < f64::EPSILON);
 }
 
 #[test]
-fn normalize_normalized_length_is_two_n() {
+fn measurement_normalize_normalized_length_is_two_n() {
     let samples = tone(200.0, 0.5);
     let track = estimate(&samples, RATE).unwrap().unwrap();
     let result = normalise(&track, &calibration(track.median_hz)).unwrap();

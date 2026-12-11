@@ -66,7 +66,7 @@ fn whistle_peak_db(samples: &[f32]) -> Vec<f64> {
 }
 
 #[test]
-fn whistle_renders_every_template() {
+fn measurement_whistle_renders_every_template() {
     for template in templates() {
         let whistle = render(&template.median, template.units, RATE, REFERENCE_HZ)
             .unwrap_or_else(|error| panic!("{}: {error:?}", template.id));
@@ -87,12 +87,12 @@ fn whistle_renders_every_template() {
 }
 
 #[test]
-fn whistle_has_25_templates() {
+fn measurement_whistle_has_25_templates() {
     assert_eq!(templates().len(), 25);
 }
 
 #[test]
-fn whistle_tracks_the_target_contour() {
+fn measurement_whistle_tracks_the_target_contour() {
     // A falling contour must be measurably lower at the end than the start.
     let falling = [6.0, -6.0];
     let whistle = render(&falling, 1, RATE, REFERENCE_HZ).unwrap();
@@ -105,7 +105,7 @@ fn whistle_tracks_the_target_contour() {
 }
 
 #[test]
-fn whistle_envelope_does_not_move() {
+fn measurement_whistle_envelope_does_not_move() {
     // The spectral envelope is fixed by construction; the peak level per
     // frame must stay within a narrow band after the attack.
     let curve = [6.0, 6.0];
@@ -123,7 +123,7 @@ fn whistle_envelope_does_not_move() {
 }
 
 #[test]
-fn whistle_has_no_audio_segments() {
+fn measurement_whistle_has_no_audio_segments() {
     // One flat envelope and fixed formants: the signal is a harmonic
     // stack, so its zero-crossing rate stays near 2*f0.
     let whistle = render(&[0.0, 0.0], 1, RATE, REFERENCE_HZ).unwrap();
@@ -143,7 +143,7 @@ fn whistle_has_no_audio_segments() {
 }
 
 #[test]
-fn whistle_rejects_bad_input() {
+fn measurement_whistle_rejects_bad_input() {
     assert_eq!(
         render(&[], 1, RATE, REFERENCE_HZ),
         Err(WhistleError::EmptyCurve)
@@ -166,13 +166,13 @@ fn whistle_rejects_bad_input() {
 }
 
 #[test]
-fn whistle_has_an_intro_line() {
+fn measurement_whistle_has_an_intro_line() {
     assert!(INTRO_LINE.contains("不是真人发音"));
     assert!(INTRO_LINE.contains("声调"));
 }
 
 #[test]
-fn whistle_harmonics_are_bounded() {
+fn measurement_whistle_harmonics_are_bounded() {
     let ceiling = std::hint::black_box(MAX_HARMONIC_HZ);
     assert!(ceiling <= 8_000.0);
     assert!((semitones_to_hz(12.0, 100.0) - 200.0).abs() < 1e-9);

@@ -26,12 +26,12 @@ fn refused_reason(stats: SignalStats) -> RefusalReason {
 }
 
 #[test]
-fn refusal_accepts_a_clean_signal() {
+fn measurement_refusal_accepts_a_clean_signal() {
     assert_eq!(gate(ok_stats()), Verdict::Evaluable);
 }
 
 #[test]
-fn refusal_low_snr() {
+fn measurement_refusal_low_snr() {
     let stats = SignalStats {
         snr_db: MIN_SNR_DB - 0.1,
         ..ok_stats()
@@ -40,7 +40,7 @@ fn refusal_low_snr() {
 }
 
 #[test]
-fn refusal_low_voiced_ratio() {
+fn measurement_refusal_low_voiced_ratio() {
     let stats = SignalStats {
         voiced_ratio: MIN_VOICED_RATIO - 0.01,
         ..ok_stats()
@@ -49,7 +49,7 @@ fn refusal_low_voiced_ratio() {
 }
 
 #[test]
-fn refusal_clipping() {
+fn measurement_refusal_clipping() {
     let stats = SignalStats {
         clipping_ratio: MAX_CLIPPING_RATIO + 0.001,
         ..ok_stats()
@@ -58,7 +58,7 @@ fn refusal_clipping() {
 }
 
 #[test]
-fn refusal_duration_too_long() {
+fn measurement_refusal_duration_too_long() {
     let stats = SignalStats {
         duration_s: 1.5,
         expected_s: 0.5,
@@ -68,7 +68,7 @@ fn refusal_duration_too_long() {
 }
 
 #[test]
-fn refusal_duration_too_short() {
+fn measurement_refusal_duration_too_short() {
     let stats = SignalStats {
         duration_s: 0.1,
         expected_s: 0.5,
@@ -78,7 +78,7 @@ fn refusal_duration_too_short() {
 }
 
 #[test]
-fn refusal_thresholds_are_exact() {
+fn measurement_refusal_thresholds_are_exact() {
     assert!((MIN_SNR_DB - 15.0).abs() < f64::EPSILON);
     assert!((MIN_VOICED_RATIO - 0.30).abs() < f64::EPSILON);
     assert!((MAX_CLIPPING_RATIO - 0.01).abs() < f64::EPSILON);
@@ -86,7 +86,7 @@ fn refusal_thresholds_are_exact() {
 }
 
 #[test]
-fn refusal_is_never_a_failure_or_mastery() {
+fn measurement_refusal_is_never_a_failure_or_mastery() {
     let stats = SignalStats {
         snr_db: 5.0,
         ..ok_stats()
@@ -101,7 +101,7 @@ fn refusal_is_never_a_failure_or_mastery() {
 }
 
 #[test]
-fn refusal_reason_and_suggestion_are_shown() {
+fn measurement_refusal_reason_and_suggestion_are_shown() {
     for reason in [
         RefusalReason::LowSnr,
         RefusalReason::LowVoicedRatio,
@@ -117,7 +117,7 @@ fn refusal_reason_and_suggestion_are_shown() {
 }
 
 #[test]
-fn refusal_snr_from_frame_energies() {
+fn measurement_refusal_snr_from_frame_energies() {
     let mut energies = vec![0.0001f64; 9];
     energies.extend(vec![1.0f64; 11]);
     let value = snr_db(&energies).expect("energies");
@@ -126,7 +126,7 @@ fn refusal_snr_from_frame_energies() {
 }
 
 #[test]
-fn refusal_clipping_ratio_counts_samples() {
+fn measurement_refusal_clipping_ratio_counts_samples() {
     let mut samples = vec![0.1f32; 100];
     samples[0] = 1.0;
     assert!((clipping_ratio(&samples) - 0.01).abs() < 1e-9);
@@ -134,7 +134,7 @@ fn refusal_clipping_ratio_counts_samples() {
 }
 
 #[test]
-fn refusal_duration_band_is_symmetric() {
+fn measurement_refusal_duration_band_is_symmetric() {
     assert!(duration_out_of_range(2.6 * 0.5, 0.5));
     assert!(!duration_out_of_range(2.4 * 0.5, 0.5));
     assert!(duration_out_of_range(0.5 / 2.6, 0.5));

@@ -40,7 +40,7 @@ fn median_of(track: &engine::measurement::f0::PitchTrack) -> f64 {
 }
 
 #[test]
-fn f0_synthetic_pitch_is_within_five_percent() {
+fn measurement_f0_synthetic_pitch_is_within_five_percent() {
     for hz in [100.0, 150.0, 200.0, 250.0] {
         let samples = tone(hz, 0.6, RATE);
         let track = estimate(&samples, RATE)
@@ -57,7 +57,7 @@ fn f0_synthetic_pitch_is_within_five_percent() {
 }
 
 #[test]
-fn f0_noisy_pitch_stays_within_five_percent() {
+fn measurement_f0_noisy_pitch_stays_within_five_percent() {
     for hz in [100.0, 150.0, 200.0, 250.0] {
         let samples = noisy_tone(hz, 0.6, 0.02);
         let track = estimate(&samples, RATE)
@@ -69,7 +69,7 @@ fn f0_noisy_pitch_stays_within_five_percent() {
 }
 
 #[test]
-fn f0_output_is_relative_semitones_around_zero() {
+fn measurement_f0_output_is_relative_semitones_around_zero() {
     let samples = tone(180.0, 0.6, RATE);
     let track = estimate(&samples, RATE).unwrap().unwrap();
     let semitones = track.semitones();
@@ -81,7 +81,7 @@ fn f0_output_is_relative_semitones_around_zero() {
 }
 
 #[test]
-fn f0_unvoiced_frames_are_none() {
+fn measurement_f0_unvoiced_frames_are_none() {
     // Silence before and after a short tone: the silent frames must be None.
     let mut samples = vec![0.0f32; (0.2 * f64::from(RATE)) as usize];
     samples.extend(tone(200.0, 0.3, RATE));
@@ -96,13 +96,13 @@ fn f0_unvoiced_frames_are_none() {
 }
 
 #[test]
-fn f0_pure_silence_is_unreliable() {
+fn measurement_f0_pure_silence_is_unreliable() {
     let samples = vec![0.0f32; (0.5 * f64::from(RATE)) as usize];
     assert_eq!(estimate(&samples, RATE), Ok(None));
 }
 
 #[test]
-fn f0_onset_is_skipped() {
+fn measurement_f0_onset_is_skipped() {
     // Silence longer than the skip, then a tone: no frame may start before
     // the skip boundary, and the first frame is offset by TONE_ONSET_SKIP_MS.
     let samples = tone(150.0, 0.5, RATE);
@@ -122,7 +122,7 @@ fn f0_onset_is_skipped() {
 }
 
 #[test]
-fn f0_constants_match_the_contract() {
+fn measurement_f0_constants_match_the_contract() {
     assert!((FRAME_MS - 25.0).abs() < f64::EPSILON);
     assert!((HOP_MS - 10.0).abs() < f64::EPSILON);
     assert!((TONE_ONSET_SKIP_MS - 30.0).abs() < f64::EPSILON);
@@ -131,13 +131,13 @@ fn f0_constants_match_the_contract() {
 }
 
 #[test]
-fn f0_short_input_is_rejected() {
+fn measurement_f0_short_input_is_rejected() {
     let samples = vec![0.0f32; 100];
     assert_eq!(estimate(&samples, RATE), Err(F0Error::TooShort));
 }
 
 #[test]
-fn f0_unsupported_rate_is_rejected() {
+fn measurement_f0_unsupported_rate_is_rejected() {
     let samples = vec![0.0f32; 48_000];
     assert_eq!(
         estimate(&samples, 2_000),

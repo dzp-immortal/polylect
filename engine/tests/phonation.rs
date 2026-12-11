@@ -36,7 +36,7 @@ fn noise(seconds: f64, seed: u32) -> Vec<f32> {
 }
 
 #[test]
-fn phonation_clean_vowel_is_voiced() {
+fn measurement_phonation_clean_vowel_is_voiced() {
     let samples = voiced(120.0, 0.2, 0.6);
     let result = classify(&samples, RATE).unwrap();
     assert_eq!(result.phonation, Phonation::Voiced, "{result:?}");
@@ -44,7 +44,7 @@ fn phonation_clean_vowel_is_voiced() {
 }
 
 #[test]
-fn phonation_breathy_vowel_is_breathy() {
+fn measurement_phonation_breathy_vowel_is_breathy() {
     // A strong first harmonic against a weak second one is the classic
     // breathy signature; the classifier must not call it plain voiced.
     let samples = voiced(120.0, 0.2, 0.05);
@@ -53,7 +53,7 @@ fn phonation_breathy_vowel_is_breathy() {
 }
 
 #[test]
-fn phonation_noise_is_voiceless() {
+fn measurement_phonation_noise_is_voiceless() {
     let samples = noise(0.2, 0xDEAD_BEEF);
     let result = classify(&samples, RATE).unwrap();
     assert_eq!(result.phonation, Phonation::Voiceless, "{result:?}");
@@ -61,7 +61,7 @@ fn phonation_noise_is_voiceless() {
 }
 
 #[test]
-fn phonation_low_confidence_is_undecidable() {
+fn measurement_phonation_low_confidence_is_undecidable() {
     // Slightly periodic but below the voiced threshold, with a low ZCR:
     // neither class is supportable, so the answer must be Undecidable.
     let features = PhonationFeatures {
@@ -75,7 +75,7 @@ fn phonation_low_confidence_is_undecidable() {
 }
 
 #[test]
-fn phonation_boundary_is_undecidable_not_forced() {
+fn measurement_phonation_boundary_is_undecidable_not_forced() {
     let features = PhonationFeatures {
         periodicity: VOICED_PERIODICITY - 0.01,
         low_ratio: 1.0,
@@ -86,7 +86,7 @@ fn phonation_boundary_is_undecidable_not_forced() {
 }
 
 #[test]
-fn phonation_synthetic_accuracy_at_least_seventy_percent() {
+fn measurement_phonation_synthetic_accuracy_at_least_seventy_percent() {
     // PR7 P2 target: >=70% on synthetic samples.
     let mut correct = 0;
     let mut total = 0;
@@ -109,7 +109,7 @@ fn phonation_synthetic_accuracy_at_least_seventy_percent() {
 }
 
 #[test]
-fn phonation_silence_is_undecidable() {
+fn measurement_phonation_silence_is_undecidable() {
     let samples = vec![0.0f32; (0.1 * f64::from(RATE)) as usize];
     let result = classify(&samples, RATE).unwrap();
     assert_eq!(result.phonation, Phonation::Undecidable);
@@ -117,7 +117,7 @@ fn phonation_silence_is_undecidable() {
 }
 
 #[test]
-fn phonation_rejects_unsupported_rate() {
+fn measurement_phonation_rejects_unsupported_rate() {
     assert_eq!(
         classify(&[0.0; 1000], 4_000),
         Err(UnsupportedSampleRate(4_000))
@@ -125,7 +125,7 @@ fn phonation_rejects_unsupported_rate() {
 }
 
 #[test]
-fn phonation_has_exactly_three_labels() {
+fn measurement_phonation_has_exactly_three_labels() {
     // The enum has four variants, but one of them is the "cannot decide"
     // escape hatch, not a phonation class. Assert the three real classes.
     let classes = [
