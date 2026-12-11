@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import os
 import re
 import shutil
 import subprocess
@@ -125,9 +126,19 @@ def check_reproducible(errors: list[str]) -> None:
     if cargo is None:
         errors.append("cargo is not on PATH")
         return
+    environment = dict(os.environ)
+    # `cargo ndk` is a subcommand resolved from PATH. When CARGO_HOME points
+    # at a non-default location its bin directory may not be on PATH yet.
+    cargo_home = environment.get("CARGO_HOME")
+    if cargo_home:
+        bin_dir = str(Path(cargo_home) / "bin")
+        path = environment.get("PATH", "")
+        if bin_dir not in path.split(os.pathsep):
+            environment["PATH"] = bin_dir + os.pathsep + path
     result = subprocess.run(
         [cargo, "ndk", "-t", "arm64-v8a", "build", "--release", "-p", "engine-ffi"],
         cwd=ROOT,
+        env=environment,
         check=False,
         capture_output=True,
         text=True,
@@ -148,11 +159,7 @@ def check_reproducible(errors: list[str]) -> None:
 
 
 def shutil_which(name: str) -> str | None:
-    path = shutil.which(name)
-    if path:
-        return path
-    candidate = Path("/tmp/opencode/cargo/bin") / name
-    return str(candidate) if candidate.is_file() else None
+    return shutil.which(name)
 
 
 def main() -> int:

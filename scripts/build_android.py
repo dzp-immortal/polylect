@@ -28,19 +28,12 @@ CRATE = "engine-ffi"
 LIB = "libengine_ffi.so"
 
 
-def tool(name: str, extra: list[str] | None = None) -> str | None:
-    path = shutil.which(name, path=os.environ.get("PATH"))
-    if path:
-        return path
-    for directory in extra or []:
-        candidate = Path(directory) / name
-        if candidate.is_file():
-            return str(candidate)
-    return None
+def tool(name: str) -> str | None:
+    return shutil.which(name)
 
 
 def find_tools() -> tuple[str, str, str]:
-    cargo = tool("cargo", ["/tmp/opencode/cargo/bin"])
+    cargo = tool("cargo")
     ndk_root = os.environ.get("ANDROID_NDK_HOME") or os.environ.get("ANDROID_NDK_ROOT")
     if cargo is None:
         raise SystemExit("error: cargo not found; set PATH to a Rust toolchain")
@@ -53,7 +46,7 @@ def find_tools() -> tuple[str, str, str]:
                 ndk_root = str(candidates[-1])
     if ndk_root is None or not Path(ndk_root).is_dir():
         raise SystemExit("error: ANDROID_NDK_HOME is not set and no NDK was found")
-    cargo_ndk = tool("cargo-ndk", ["/tmp/opencode/cargo-tools/bin"])
+    cargo_ndk = tool("cargo-ndk")
     if cargo_ndk is None:
         raise SystemExit(
             "error: cargo-ndk not installed; install it with `cargo install cargo-ndk`"
