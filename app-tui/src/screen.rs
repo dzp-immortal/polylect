@@ -12,6 +12,7 @@ use ratatui::widgets::canvas::{Canvas, Line as CanvasLine, Points};
 use ratatui::widgets::{Block, Paragraph};
 use ratatui::Frame;
 
+use crate::cando::PanelView;
 use crate::fixture::{FixtureAttempt, FixtureSession};
 use crate::geometry::{self, Curve};
 
@@ -50,6 +51,11 @@ impl Screen {
 
 /// Render a session header plus the canvas for one attempt.
 pub fn render(frame: &mut Frame<'_>, session: &FixtureSession, screen: &Screen) {
+    render_in(frame, frame.area(), session, screen);
+}
+
+/// Render the attempt screen inside `area`.
+fn render_in(frame: &mut Frame<'_>, area: Rect, session: &FixtureSession, screen: &Screen) {
     let areas = Layout::vertical([
         Constraint::Length(1),
         Constraint::Length(1),
@@ -57,10 +63,55 @@ pub fn render(frame: &mut Frame<'_>, session: &FixtureSession, screen: &Screen) 
         Constraint::Length(1),
         Constraint::Length(1),
     ])
-    .split(frame.area());
+    .split(area);
     render_header(frame, areas[0], session, screen);
     render_canvas(frame, areas[1], areas[2], screen);
     render_footer(frame, areas[3], areas[4], screen);
+}
+
+/// Render the can-do map beside the attempt screen.
+///
+/// The map is a separate width column: the canvas keeps its full width
+/// so a curve is still readable, and the map lists the six scenarios
+/// with their short-board state (PR19, PR18).
+pub fn render_with_map(
+    frame: &mut Frame<'_>,
+    session: &FixtureSession,
+    screen: &Screen,
+    view: &PanelView,
+) {
+    let columns =
+        Layout::horizontal([Constraint::Min(100), Constraint::Length(58)]).split(frame.area());
+    render(frame, session, screen);
+    let area = columns[1];
+    if area.width == 0 {
+        return;
+    }
+    let mut lines: Vec<Line> = Vec::new();
+    lines.push(Line::from(Span::styled(
+        "can-do 地图",
+        Style::default().add_modifier(Modifier::BOLD),
+    )));
+    for entry in &view.map.entries {
+        lines.push(Line::from(format!(
+            "{} {}  {}/{}",
+            entry.name,
+            entry.state().label(),
+            entry.passed(),
+            entry.components.len()
+        )));
+    }
+    lines.push(Line::from(""));
+    lines.push(Line::from(Span::styled(
+        "可懂度面板",
+        Style::default().add_modifier(Modifier::BOLD),
+    )));
+    if let Some(panel) = view.panels.first() {
+        for line in panel.lines() {
+            lines.push(Line::from(format!("· {line}")));
+        }
+    }
+    frame.render_widget(Paragraph::new(lines).block(Block::bordered()), area);
 }
 
 fn render_header(frame: &mut Frame<'_>, area: Rect, session: &FixtureSession, screen: &Screen) {
