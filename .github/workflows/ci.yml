@@ -172,6 +172,12 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
+      # cpal links ALSA on Linux; without the dev package `cargo clippy
+      # --all-targets` fails to build app-tui (exit 101, not a lint error).
+      - name: Install audio development libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libasound2-dev pkg-config
       - uses: dtolnay/rust-toolchain@stable
         with:
           components: clippy, rustfmt
