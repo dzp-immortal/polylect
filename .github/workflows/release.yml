@@ -43,9 +43,22 @@ jobs:
       - name: Build the native engine
         run: python3 scripts/build_android.py
       - name: Assemble the debug APK
+        id: assemble
         run: |
           cd app-android
-          ./gradlew --no-daemon assembleDebug
+          set -o pipefail
+          ./gradlew --no-daemon --stacktrace assembleDebug 2>&1 | tee /tmp/assemble.log
+      # Action logs need authentication to read; the job summary is
+      # public, so a failure has to put its own tail there.
+      - name: Show the build tail on failure
+        if: failure()
+        run: |
+          {
+            echo "### assembleDebug failed"
+            echo '```'
+            tail -n 80 /tmp/assemble.log || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Name the artefact
         id: artefact
         run: |
@@ -64,9 +77,13 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             tag="${{ inputs.tag }}"
           fi
-          gh release create "$tag" \
-            --prerelease \
-            --title "Polylect ${{ steps.artefact.outputs.version }} preview" \
-            --notes-file .github/release-notes-preview.md \
-            "${{ steps.artefact.outputs.path }}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" --clobber "${{ steps.artefact.outputs.path }}"
+          else
+            gh release create "$tag" \
+              --prerelease \
+              --title "Polylect ${{ steps.artefact.outputs.version }} preview" \
+              --notes-file .github/release-notes-preview.md \
+              "${{ steps.artefact.outputs.path }}"
+          fi
           echo "sha256: ${{ steps.artefact.outputs.sha }}" >> "$GITHUB_STEP_SUMMARY"
