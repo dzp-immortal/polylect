@@ -201,13 +201,16 @@ jobs:
         env:
           ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/27.2.12479018
         run: python3 scripts/build_android.py
+      # The JVM replay test loads the library through JNA, so it needs a
+      # host build. An `x86_64-linux-android` binary links against bionic
+      # and cannot be loaded by the host JVM.
+      - name: Build the host engine for the replay test
+        run: cargo build -p engine-ffi
       - name: JVM tests (same PCM, same verdict)
-        env:
-          POLYLECT_ENGINE_LIB: ${{ github.workspace }}/target/x86_64-linux-android/release/libengine_ffi.so
         run: |
           cd app-android
           ./gradlew --no-daemon test \
-            -Ppolylect.engine.lib="$POLYLECT_ENGINE_LIB"
+            -Ppolylect.engine.lib="$GITHUB_WORKSPACE/target/debug/libengine_ffi.so"
       - name: Release APK
         run: |
           cd app-android

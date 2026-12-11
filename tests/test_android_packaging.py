@@ -102,6 +102,13 @@ class FfiSurfaceTest(unittest.TestCase):
         ):
             self.assertIn(f"fun `{function}`", text)
 
+    def test_replay_test_uses_a_host_build(self) -> None:
+        # `x86_64-linux-android` links against bionic; JNA on the host JVM
+        # cannot load it. The replay test must point at a host build.
+        workflow = read(ROOT / ".github" / "workflows" / "ci.yml")
+        self.assertNotIn("x86_64-linux-android/release/libengine_ffi.so", workflow)
+        self.assertIn("cargo build -p engine-ffi", workflow)
+
     def test_ffi_crate_is_apache_and_has_no_content(self) -> None:
         ffi = ROOT / "engine" / "ffi" / "Cargo.toml"
         self.assertIn('license = "Apache-2.0"', read(ffi))
