@@ -21,11 +21,11 @@ packs/shanghainese/
   scripts/                本 pack 专用脚本
 engine/                   Rust 内核（Apache-2.0；T14 起，measurement/f0）
 prosody/                  Rust 韵律生成器（Apache-2.0）
-app-tui/                  Linux 终端工作坊
+app-tui/                  Linux 终端工作坊（160×96，含麦克风练习）
 app-android/              Android 练习端
 ```
 
-`prosody/`、`app-tui/`、`app-android/` 尚未创建，随各自阶段加入。
+`prosody/`、`app-android/` 尚未创建，随各自阶段加入。
 
 ## 开发
 
@@ -37,6 +37,16 @@ app-android/              Android 练习端
 python3 -m unittest discover -s tests -v
 mypy scripts tests --strict
 ruff check scripts tests
+```
+
+Rust 内核与终端工作坊：
+
+```bash
+cargo test --workspace
+cargo clippy --workspace --all-targets -- -D warnings
+cargo fmt --all -- --check
+cargo run -p app-tui            # 交互练习（需要麦克风）
+cargo run -p app-tui -- --fixture tests/fixtures/session.json
 ```
 
 Rust 内核（仓库根）：
