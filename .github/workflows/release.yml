@@ -1,0 +1,72 @@
+name: Preview release
+
+# Publishes an installable APK as a GitHub pre-release.
+#
+# This is *not* the acceptance release. G6 (real recordings and
+# native-speaker ratings) has not run, so the artefact is a preview that
+# exists so the learner can try the app. The release body says so.
+#
+# The APK is debug-signed because an unsigned APK cannot be installed.
+# The release-signed path needs a signing key that is not in the repo.
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag to publish (e.g. v0.0.1-preview.1)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  preview:
+    name: Build and publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: android-actions/setup-android@v4
+      - name: Install NDK and Rust targets
+        run: |
+          sdkmanager "ndk;27.2.12479018" "platforms;android-35" "build-tools;35.0.0"
+          rustup target add aarch64-linux-android x86_64-linux-android
+      - name: Install cargo-ndk
+        run: cargo install cargo-ndk --locked
+      - name: Build the native engine
+        run: python3 scripts/build_android.py
+      - name: Assemble the debug APK
+        run: |
+          cd app-android
+          ./gradlew --no-daemon assembleDebug
+      - name: Name the artefact
+        id: artefact
+        run: |
+          version=$(cat VERSION)
+          target="polylect-${version}-preview-debug.apk"
+          cp "app-android/app/build/outputs/apk/debug/app-debug.apk" "$target"
+          sha=$(sha256sum "$target" | cut -d' ' -f1)
+          echo "path=$target" >> "$GITHUB_OUTPUT"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: Publish pre-release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag="${{ github.ref_name }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            tag="${{ inputs.tag }}"
+          fi
+          gh release create "$tag" \
+            --prerelease \
+            --title "Polylect ${{ steps.artefact.outputs.version }} preview" \
+            --notes-file .github/release-notes-preview.md \
+            "${{ steps.artefact.outputs.path }}"
+          echo "sha256: ${{ steps.artefact.outputs.sha }}" >> "$GITHUB_STEP_SUMMARY"
