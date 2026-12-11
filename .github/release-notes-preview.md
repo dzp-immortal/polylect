@@ -4,12 +4,39 @@
 （20 条真实录音、母语者听评、SCED、可懂度）尚未执行，所以它不是
 签字发布件。
 
-## 安装
+## 下载
 
-1. 下载下方的 `polylect-0.0.1-preview-debug.apk`。
-2. 在手机上允许「安装未知来源应用」。
-3. 安装后打开，允许麦克风权限。
-4. 选一个场景，按「录一条」，说一个词。
+三个资产，按设备选一个：
+
+| 资产 | 用途 |
+|---|---|
+| `polylect-0.0.1-preview-debug.apk` | Android（arm64-v8a、x86_64） |
+| `polylect-tui-0.0.1-x86_64-linux.tar.gz` | 任意 Linux 桌面，解压即用 |
+| `polylect-tui-0.0.1preview.3-1-x86_64.pkg.tar.zst` | Arch Linux 包 |
+
+### Android
+
+1. 在手机上允许「安装未知来源应用」。
+2. 安装后打开，允许麦克风权限。
+3. 选一个场景，按「录一条」，说一个词。
+
+### Linux 终端
+
+```bash
+tar xzf polylect-tui-0.0.1-x86_64-linux.tar.gz
+./polylect-tui-0.0.1-x86_64-linux/polylect-tui
+```
+
+需要终端支持 ANSI，麦克风通过 ALSA（PipeWire 系统装 `pipewire-alsa`）。
+
+### Arch Linux
+
+```bash
+sudo pacman -U polylect-tui-0.0.1preview.3-1-x86_64.pkg.tar.zst
+polylect-tui
+```
+
+或者从源码构建：`cd packaging/arch && makepkg -si`（仓库里有 PKGBUILD）。
 
 ## 它做什么
 
@@ -36,8 +63,9 @@
 
 ## 校验
 
-发布资产附带 SHA-256；下载后可对比：
+各资产的 SHA-256 见 job summary 与下方说明；下载后可对比：
 
 ```bash
 sha256sum polylect-0.0.1-preview-debug.apk
+sha256sum polylect-tui-0.0.1preview.3-1-x86_64.pkg.tar.zst
 ```

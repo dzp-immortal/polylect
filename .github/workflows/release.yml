@@ -93,6 +93,28 @@ jobs:
           file="polylect-tui-${version}-x86_64-linux.tar.gz"
           echo "path=$file" >> "$GITHUB_OUTPUT"
           echo "sha=$(sha256sum "$file" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      # makepkg refuses to run as root and needs an Arch userland, so the
+      # package is built in an Arch container rather than on the runner.
+      # The PKGBUILD's checksum already pins the source tarball.
+      - name: Build the Arch package
+        run: |
+          rm -rf dist/arch
+          mkdir -p dist/arch
+          cp packaging/arch/PKGBUILD dist/arch/
+          docker run --rm -v "$PWD/dist/arch:/build" -w /build archlinux:base-devel bash -lc '
+            set -e
+            pacman -Sy --noconfirm --needed rust cargo alsa-lib >/dev/null
+            useradd -m builder
+            chown -R builder /build
+            su builder -c "cd /build && makepkg --noconfirm"
+          '
+          cp dist/arch/*.pkg.tar.zst .
+      - name: Name the Arch artefact
+        id: arch
+        run: |
+          file=$(ls polylect-tui-*.pkg.tar.zst | grep -v debug | head -1)
+          echo "path=$file" >> "$GITHUB_OUTPUT"
+          echo "sha=$(sha256sum "$file" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - name: Publish pre-release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -104,13 +126,15 @@ jobs:
           if gh release view "$tag" >/dev/null 2>&1; then
             gh release upload "$tag" --clobber \
               "${{ steps.artefact.outputs.path }}" \
-              "${{ steps.linux.outputs.path }}"
+              "${{ steps.linux.outputs.path }}" \
+              "${{ steps.arch.outputs.path }}"
           else
             gh release create "$tag" \
               --prerelease \
               --title "Polylect ${{ steps.artefact.outputs.version }} preview" \
               --notes-file .github/release-notes-preview.md \
               "${{ steps.artefact.outputs.path }}" \
-              "${{ steps.linux.outputs.path }}"
+              "${{ steps.linux.outputs.path }}" \
+              "${{ steps.arch.outputs.path }}"
           fi
           echo "sha256: ${{ steps.artefact.outputs.sha }}" >> "$GITHUB_STEP_SUMMARY"
