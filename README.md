@@ -2,8 +2,8 @@
 
 把「说不出」变成「说得出」的发音与表达训练系统。第一个语言包是上海话（市区中派）。
 
-> 当前版本：`0.0.1`（开发中）。规格阶段已完成；内容工具链尚未开始。
-> 本仓库当前只有发布骨架，还没有产品代码、生成数据或测试。
+> 当前版本：`0.0.1`（开发中）。规格阶段与 P1 内容已完成；P2 测量从 F0 提取开始。
+> 已有内容工具链与生成数据；Rust 内核（engine）已出现，TUI 与 Android 在后续阶段。
 
 ## 这是什么
 
@@ -19,19 +19,19 @@ tests/                    unittest
 packs/shanghainese/
   data/                   脚本生成的数据
   scripts/                本 pack 专用脚本
-engine/                   Rust 内核（Apache-2.0）
+engine/                   Rust 内核（Apache-2.0；T14 起，measurement/f0）
 prosody/                  Rust 韵律生成器（Apache-2.0）
 app-tui/                  Linux 终端工作坊
 app-android/              Android 练习端
 ```
 
-目前只创建了发布骨架；上述目录会随开发阶段逐步加入。
+`prosody/`、`app-tui/`、`app-android/` 尚未创建，随各自阶段加入。
 
 ## 开发
 
 要求 Python 3.11+、PyYAML 6+。Rust 与 Android 工具链在对应阶段加入。
 
-内容工具链加入后，在仓库根运行：
+内容工具链（仓库根）：
 
 ```bash
 python3 -m unittest discover -s tests -v
@@ -39,7 +39,13 @@ mypy scripts tests --strict
 ruff check scripts tests
 ```
 
-当前骨架阶段还没有 `scripts/` 与 `tests/`，以上命令尚未生效；CI 也会在它们建立后启用这三道门。
+Rust 内核（仓库根）：
+
+```bash
+cargo fmt --all -- --check
+cargo clippy --workspace --all-targets -- -D warnings
+cargo test --workspace
+```
 
 ## 数据与隐私
 

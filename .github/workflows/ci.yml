@@ -84,10 +84,13 @@ jobs:
           required = {
               ".github/workflows/ci.yml",
               ".gitignore",
+              "Cargo.toml",
               "LICENSE",
               "LICENSES/Apache-2.0.txt",
               "README.md",
               "VERSION",
+              "engine/Cargo.toml",
+              "engine/src/lib.rs",
               "pyproject.toml",
           }
           for name in sorted(required - set(tracked)):
@@ -132,3 +135,19 @@ jobs:
       - name: Test
         if: steps.sources.outputs.present == 'true'
         run: python3 -m unittest discover -s tests -v
+
+  rust:
+    name: Rust gates
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - name: Format
+        run: cargo fmt --all -- --check
+      - name: Clippy
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: Test
+        run: cargo test --workspace

@@ -1,0 +1,25 @@
+[package]
+name = "engine"
+description = "Language-agnostic measurement, scoring and scheduling core (no language knowledge)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+# DSP code converts between counts and time in f64 by design; the default
+# pedantic casts would force lossy-looking noise on every frame index.
+cast_precision_loss = "allow"
+cast_possible_truncation = "allow"
+cast_sign_loss = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"

@@ -28,4 +28,3 @@ app-android/local.properties
 # Local logs and build output
 *.log
 build/
-dist/
