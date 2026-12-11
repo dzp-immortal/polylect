@@ -1,0 +1,25 @@
+[package]
+name = "app-tui"
+description = "Linux terminal workshop for the polylect pronunciation trainer."
+version.workspace = true
+edition.workspace = true
+rust-version = "1.88"
+license = "GPL-3.0-only"
+
+[dependencies]
+engine = { path = "../engine" }
+ratatui = { version = "0.30", default-features = false, features = [
+    "crossterm",
+    "layout-cache",
+] }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+cast_precision_loss = "allow"
+cast_possible_truncation = "allow"
+cast_sign_loss = "allow"
+missing_errors_doc = "allow"

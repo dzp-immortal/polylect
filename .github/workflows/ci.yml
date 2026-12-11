@@ -89,10 +89,13 @@ jobs:
               "LICENSES/Apache-2.0.txt",
               "README.md",
               "VERSION",
+              "app-tui/Cargo.toml",
+              "app-tui/src/main.rs",
               "engine/Cargo.toml",
               "engine/src/lib.rs",
               "engine/tests/fixtures/tone_templates.tsv",
               "pyproject.toml",
+              "tests/fixtures/session.json",
           }
           for name in sorted(required - set(tracked)):
               errors.append(f"missing tracked release file: {name}")

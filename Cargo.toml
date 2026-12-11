@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["engine"]
+members = ["engine", "app-tui"]
 
 [workspace.package]
 version = "0.0.1"
