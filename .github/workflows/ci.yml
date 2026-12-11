@@ -103,6 +103,7 @@ jobs:
               "app-android/gradlew",
               "app-android/settings.gradle.kts",
               "app-tui/Cargo.toml",
+              "packaging/arch/PKGBUILD",
               "app-tui/data/content.tsv",
               "app-tui/data/tone_templates.tsv",
               "app-tui/src/main.rs",
@@ -167,6 +168,11 @@ jobs:
         run: python3 scripts/check_android_release.py
       - name: Vendored binding is current
         run: python3 scripts/generate_bindings.py --check
+      # Network access: fetches the tagged tarball and compares its sha256
+      # with the PKGBUILD, so a stale bump fails here rather than on a
+      # user's machine.
+      - name: Arch package checksum matches the tag
+        run: python3 scripts/update_pkgbuild.py --check
 
   rust:
     name: Rust gates

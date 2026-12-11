@@ -23,6 +23,7 @@ engine/                   Rust 内核（Apache-2.0；T14 起，measurement/f0）
 prosody/                  Rust 韵律生成器（Apache-2.0）
 app-tui/                  Linux 终端工作坊（160×96，含麦克风练习）
 app-android/              Android 练习端（Compose + UniFFI）
+packaging/arch/           Arch Linux PKGBUILD（预览包）
 engine/ffi/               UniFFI 绑定层（七个调用，无逻辑）
 ```
 
@@ -48,6 +49,13 @@ cargo clippy --workspace --all-targets -- -D warnings
 cargo fmt --all -- --check
 cargo run -p app-tui            # 交互练习（需要麦克风）
 cargo run -p app-tui -- --fixture tests/fixtures/session.json
+```
+
+Arch Linux 终端版（本地构建安装，不改系统外的东西）：
+
+```bash
+cd packaging/arch
+makepkg -si          # 需要 base-devel、cargo、rust>=1.88、alsa-lib
 ```
 
 Android 练习端（需要 JDK 21 与 Android SDK 35 / NDK 27.2；工具链版本固定在 `app-android/` 与 `Cargo.lock`）：
