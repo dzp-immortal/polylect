@@ -138,7 +138,7 @@ fn session_measuring_a_clean_curve_has_low_distance() {
     let template = ToneTemplate::find(&templates, "YinPing-2").expect("template");
     let recording = render_template(template, 0.84);
     let model = default_duration_model();
-    let measurement = measure(&recording, template, &model, "YinPing").expect("measure");
+    let measurement = measure(&recording, template, &model, "YinPing", None).expect("measure");
     assert!(
         measurement.distance < 1.0,
         "clean curve is close: {}",
@@ -154,9 +154,12 @@ fn session_dimension_scores_are_bounded() {
     let template = ToneTemplate::find(&templates, "YinPing-2").expect("template");
     let recording = render_template(template, 0.84);
     let model = default_duration_model();
-    let measurement = measure(&recording, template, &model, "YinPing").expect("measure");
+    let measurement = measure(&recording, template, &model, "YinPing", None).expect("measure");
     let dims = dimensions(&measurement, Thresholds::default());
-    assert_eq!(dims.len(), 3);
+    // Without a speaker calibration the register dimension is absent
+    // rather than guessed: contour + duration remain.
+    assert_eq!(dims.len(), 2);
+    assert!(dims.iter().all(|dim| dim.name != "register"));
     for dim in &dims {
         let score = dim.score.expect("score");
         assert!((0.0..=1.0).contains(&score), "{}: {score}", dim.name);
@@ -192,6 +195,7 @@ fn session_measurement_type_is_public() {
         points: Vec::new(),
         duration_wrong: Some(false),
         voiced_ratio: 0.8,
+        register_shift: None,
     };
     assert!((measurement.distance - 0.5).abs() < f64::EPSILON);
 }

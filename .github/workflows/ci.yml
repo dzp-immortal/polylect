@@ -85,16 +85,28 @@ jobs:
               ".github/workflows/ci.yml",
               ".gitignore",
               "Cargo.toml",
+              "Cargo.lock",
               "LICENSE",
               "LICENSES/Apache-2.0.txt",
               "README.md",
               "VERSION",
+              "app-android/app/build.gradle.kts",
+              "app-android/app/src/main/AndroidManifest.xml",
+              "app-android/app/src/main/assets/takes.tsv",
+              "app-android/app/src/main/kotlin/org/polylect/app/AudioConfig.kt",
+              "app-android/app/src/main/kotlin/org/polylect/app/MainActivity.kt",
+              "app-android/build.gradle.kts",
+              "app-android/gradlew",
+              "app-android/settings.gradle.kts",
               "app-tui/Cargo.toml",
               "app-tui/data/content.tsv",
               "app-tui/data/tone_templates.tsv",
               "app-tui/src/main.rs",
               "engine/Cargo.toml",
+              "engine/ffi/Cargo.toml",
+              "engine/ffi/src/lib.rs",
               "engine/src/lib.rs",
+              "engine/tests/fixtures/takes.tsv",
               "engine/tests/fixtures/tone_templates.tsv",
               "pyproject.toml",
               "tests/fixtures/session.json",
@@ -145,6 +157,12 @@ jobs:
         run: python3 scripts/tui_content.py --check
       - name: Evaluation splits are current
         run: python3 scripts/eval_sets.py --check
+      - name: Android packaging contract
+        run: python3 scripts/android_packaging.py --check
+      - name: Release packaging contract
+        run: python3 scripts/check_android_release.py
+      - name: Vendored binding is current
+        run: python3 scripts/generate_bindings.py --check
 
   rust:
     name: Rust gates
@@ -161,3 +179,40 @@ jobs:
         run: cargo clippy --workspace --all-targets -- -D warnings
       - name: Test
         run: cargo test --workspace
+
+  android:
+    name: Android gates
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: android-actions/setup-android@v3
+      - name: Install NDK and Rust targets
+        run: |
+          sdkmanager "ndk;27.2.12479018" "platforms;android-35" "build-tools;35.0.0"
+          rustup target add aarch64-linux-android x86_64-linux-android
+      - name: Install cargo-ndk
+        run: cargo install cargo-ndk --locked
+      - name: Build the native engine
+        env:
+          ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/27.2.12479018
+        run: python3 scripts/build_android.py
+      - name: JVM tests (same PCM, same verdict)
+        env:
+          POLYLECT_ENGINE_LIB: ${{ github.workspace }}/target/x86_64-linux-android/release/libengine_ffi.so
+        run: |
+          cd app-android
+          ./gradlew --no-daemon test \
+            -Ppolylect.engine.lib="$POLYLECT_ENGINE_LIB"
+      - name: Release APK
+        run: |
+          cd app-android
+          ./gradlew --no-daemon assembleRelease
+      - name: Release contract
+        run: |
+          python3 scripts/check_android_release.py \
+            --apk app-android/app/build/outputs/apk/release/app-release-unsigned.apk

@@ -1,0 +1,144 @@
+package org.polylect.app
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import uniffi.engine_ffi.FfiCalibration
+
+/**
+ * One practice attempt shown to the learner (T27).
+ *
+ * The screen has three parts and no score:
+ *  - what to say (hanzi, roman, gloss);
+ *  - one verdict with its scope, plus the next action;
+ *  - the six scenarios and their can-do state.
+ *
+ * The verdict never carries a 0-100 number, and every attempt shows what
+ * was evaluated and what was not (HC-9, PR19).
+ */
+data class PracticeState(
+    val row: FixtureRow?,
+    val outcome: TakeOutcome?,
+    val refusal: String?,
+    val error: String?,
+    val calibration: FfiCalibration?,
+    val contentVersion: String,
+    val canDo: Map<String, String>,
+)
+
+/** The scenarios in the order the picker shows them. */
+val SCENARIOS: List<Pair<String, String>> =
+    listOf(
+        "sc0001" to "点饮料",
+        "sc0002" to "自我介绍",
+        "sc0003" to "问路",
+        "sc0004" to "买东西",
+        "sc0005" to "道谢道歉",
+        "sc0006" to "说再见",
+    )
+
+/** Compose the verdict lines without a numeric score. */
+fun verdictLines(state: PracticeState): List<String> {
+    val outcome = state.outcome
+    return when {
+        state.refusal != null -> listOf("这次不计掌握度", state.refusal)
+        state.error != null -> listOf("这次没有录上", state.error)
+        outcome == null -> listOf("按住按钮说一句")
+        else ->
+            listOf(
+                outcome.label,
+                "本次评估：" + if (outcome.evaluated) "全部维度" else "部分维度",
+                "时长：" + PackTuning.formatSeconds(outcome.seconds),
+                "下一步：" + nextAction(outcome),
+            )
+    }
+}
+
+/** One concrete next action, never just "wrong". */
+fun nextAction(outcome: TakeOutcome): String =
+    when {
+        outcome.clean -> "换一个词再测一次"
+        outcome.code == "DurationWrong" -> "跟读长短对比，再读一遍"
+        outcome.code == "ToneRegisterWrong" -> "先听高低两档，再读一遍"
+        outcome.code == "ToneContourWrong" -> "跟着调型手势，再读一遍"
+        outcome.code == "EnteringMissing" -> "先听入声短促样本，再读一遍"
+        else -> "再听一遍示范，重读"
+    }
+
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
+@Composable
+fun PracticeScreen(
+    state: PracticeState,
+    onScenario: (String) -> Unit,
+    onRecord: () -> Unit,
+) {
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text("Polylect 内容 " + state.contentVersion) },
+            )
+        },
+    ) { padding ->
+        Column(
+            modifier = Modifier.fillMaxSize().padding(padding).padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Card(modifier = Modifier.fillMaxWidth()) {
+                Column(modifier = Modifier.padding(16.dp)) {
+                    Text("目标", style = MaterialTheme.typography.labelLarge)
+                    Text(
+                        state.row?.let { "${it.id}  ${it.tone}" } ?: "先选一个场景",
+                        style = MaterialTheme.typography.bodyMedium,
+                    )
+                }
+            }
+            Card(modifier = Modifier.fillMaxWidth()) {
+                Column(modifier = Modifier.padding(16.dp)) {
+                    for (line in verdictLines(state)) {
+                        Text(line, style = MaterialTheme.typography.bodyLarge)
+                    }
+                }
+            }
+            Button(
+                onClick = onRecord,
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Text("录一条")
+            }
+            Spacer(modifier = Modifier.height(8.dp))
+            Text("场景", style = MaterialTheme.typography.labelLarge)
+            LazyColumn(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                items(SCENARIOS) { (id, name) ->
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                    ) {
+                        Button(onClick = { onScenario(id) }) { Text(name) }
+                        Text(state.canDo[id] ?: "可开始")
+                    }
+                }
+            }
+        }
+    }
+}

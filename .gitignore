@@ -13,11 +13,18 @@ target/
 # Android / Gradle
 .gradle/
 app-android/build/
+app-android/app/build/
 app-android/local.properties
 *.apk
 *.aab
 *.jks
 *.keystore
+# Native libraries are built from source per ABI, never committed
+# (F-Droid builds them; scripts/build_android.py does it locally).
+app-android/app/src/main/jniLibs/
+# Vendored UniFFI bindings are generated from the Rust surface but
+# committed on purpose: a build must not need a generator run.
+!app-android/app/src/main/kotlin/uniffi/
 
 # Editors / OS
 .DS_Store

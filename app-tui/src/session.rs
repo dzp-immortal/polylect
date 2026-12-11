@@ -10,13 +10,20 @@
 //! testable without a microphone. The real TUI supplies a cpal-backed
 //! recorder; tests supply a scripted one.
 
-use engine::measurement::f0::{estimate, PitchTrack};
-use engine::measurement::normalize::{calibrate, normalise, resample};
-use engine::measurement::refusal::{gate, snr_db, Refusal, SignalStats, Verdict};
+use engine::analysis::{
+    calibrate_take, dimensions as engine_dimensions, measure as engine_measure,
+    quality_gate as engine_gate, Take, Template,
+};
+use engine::measurement::f0::estimate;
+use engine::measurement::normalize::Calibration;
+use engine::measurement::refusal::{Refusal, Verdict};
 use engine::policy::remediation::{practice_chain, remediation, Retest};
 use engine::scoring::diagnose::{aggregate, DiagnosisCode, Dimension};
-use engine::scoring::distance::{dtw_distance, point_diagnosis, PointDiagnosis};
 use engine::scoring::duration::{from_inventory, DurationModel};
+
+// The analysis types live in the engine so the TUI and Android cannot
+// drift; these aliases keep the app's existing names.
+pub use engine::analysis::{MeasureError, Measurement, Thresholds};
 
 use crate::flow::{intervention_name, retest_next_action, Confidence};
 use crate::geometry::Curve;
@@ -144,61 +151,16 @@ pub struct RecorderError {
     pub reason: String,
 }
 
-/// Measured evidence for one take.
-#[derive(Debug, Clone, PartialEq)]
-pub struct Measurement {
-    /// Normalised pitch curve, `2 * units`.
-    pub observed: Vec<f64>,
-    /// DTW distance to the template.
-    pub distance: f64,
-    /// Per-syllable deviation.
-    pub points: Vec<PointDiagnosis>,
-    /// Duration verdict when the tone model knows the tone.
-    pub duration_wrong: Option<bool>,
-    /// Coverage of the pitch track as a share of the take.
-    pub voiced_ratio: f64,
-}
-
-/// Why a take could not be measured.
-#[derive(Debug, Clone, PartialEq)]
-pub enum MeasureError {
-    /// The engine could not extract pitch.
-    NoPitch,
-    /// The curve could not be normalised.
-    NoVoiced,
-    /// The template is missing or malformed.
-    BadTemplate(String),
-}
-
 /// Signal quality gate before diagnosis.
+///
+/// Delegates to the engine pipeline so the TUI and Android agree.
 #[must_use]
-pub fn quality_gate(recording: &Recording, track: Option<&PitchTrack>, expected_s: f64) -> Verdict {
-    let frame_energies: Vec<f64> = recording
-        .samples
-        .chunks(480)
-        .map(|chunk| {
-            let sum: f64 = chunk.iter().map(|sample| f64::from(*sample).powi(2)).sum();
-            sum / chunk.len().max(1) as f64
-        })
-        .collect();
-    let snr = snr_db(&frame_energies).unwrap_or(0.0);
-    let voiced = track.map_or(0.0, |track| track.voiced_ratio);
-    let clipping = {
-        let clipped = recording
-            .samples
-            .iter()
-            .filter(|sample| sample.abs() >= 0.999)
-            .count();
-        clipped as f64 / recording.samples.len().max(1) as f64
-    };
-    let duration = recording.samples.len() as f64 / f64::from(recording.sample_rate);
-    gate(SignalStats {
-        snr_db: snr,
-        voiced_ratio: voiced,
-        clipping_ratio: clipping,
-        duration_s: duration,
-        expected_s,
-    })
+pub fn quality_gate(
+    recording: &Recording,
+    track: Option<&engine::measurement::f0::PitchTrack>,
+    expected_s: f64,
+) -> Verdict {
+    engine_gate(&take_of(recording), track, expected_s)
 }
 
 /// Measure a take against the template.
@@ -212,33 +174,15 @@ pub fn measure(
     template: &ToneTemplate,
     model: &DurationModel,
     tone5: &str,
+    calibration: Option<&Calibration>,
 ) -> Result<Measurement, MeasureError> {
-    let track = estimate(&recording.samples, recording.sample_rate)
-        .ok()
-        .flatten()
-        .ok_or(MeasureError::NoPitch)?;
-    let calibration = calibrate(&track).map_err(|_| MeasureError::NoVoiced)?;
-    let normalised = normalise(&track, &calibration).map_err(|_| MeasureError::NoVoiced)?;
-    let observed = resample(&normalised, template.units).map_err(|_| MeasureError::NoVoiced)?;
-    if observed.len() != template.median.len() {
-        return Err(MeasureError::BadTemplate(template.id.clone()));
-    }
-    let distance = dtw_distance(&observed, &template.median)
-        .map_err(|_| MeasureError::BadTemplate(template.id.clone()))?;
-    let points = point_diagnosis(&observed, &template.median, template.units)
-        .map_err(|_| MeasureError::BadTemplate(template.id.clone()))?;
-    let seconds = recording.samples.len() as f64 / f64::from(recording.sample_rate);
-    let duration_wrong = model
-        .classify(tone5, seconds)
-        .ok()
-        .map(|verdict| verdict.wrong);
-    Ok(Measurement {
-        observed,
-        distance,
-        points,
-        duration_wrong,
-        voiced_ratio: track.voiced_ratio,
-    })
+    engine_measure(
+        &take_of(recording),
+        &template_of(template),
+        model,
+        tone5,
+        calibration,
+    )
 }
 
 /// Turn a measurement into the engine's dimension list.
@@ -249,64 +193,21 @@ pub fn measure(
 /// task can change them without touching this module.
 #[must_use]
 pub fn dimensions(measurement: &Measurement, thresholds: Thresholds) -> Vec<Dimension> {
-    let mean_abs: f64 = measurement
-        .points
-        .iter()
-        .map(|point| point.magnitude)
-        .sum::<f64>()
-        / measurement.points.len().max(1) as f64;
-    let contour_ok = measurement.distance <= thresholds.contour;
-    let register_ok = mean_abs <= thresholds.register;
-    let mut out = vec![
-        Dimension {
-            name: "contour",
-            score: Some(if contour_ok {
-                0.9
-            } else {
-                (thresholds.contour / measurement.distance.max(1e-9)).min(1.0)
-            }),
-            diagnosis: DiagnosisCode::ToneContourWrong,
-        },
-        Dimension {
-            name: "register",
-            score: Some(if register_ok {
-                0.9
-            } else {
-                (thresholds.register / mean_abs.max(1e-9)).min(1.0)
-            }),
-            diagnosis: DiagnosisCode::ToneRegisterWrong,
-        },
-    ];
-    out.push(match measurement.duration_wrong {
-        Some(true) => Dimension {
-            name: "duration",
-            score: Some(0.5),
-            diagnosis: DiagnosisCode::DurationWrong,
-        },
-        _ => Dimension {
-            name: "duration",
-            score: Some(0.95),
-            diagnosis: DiagnosisCode::DurationWrong,
-        },
-    });
-    out
+    engine_dimensions(measurement, thresholds)
 }
 
-/// Thresholds used for the local diagnosis (PR22 hypothesis values).
-#[derive(Debug, Clone, Copy, PartialEq)]
-pub struct Thresholds {
-    /// DTW contour distance above which the contour is wrong.
-    pub contour: f64,
-    /// Mean absolute deviation in semitones above which the register is wrong.
-    pub register: f64,
+fn take_of(recording: &Recording) -> Take {
+    Take {
+        samples: recording.samples.clone(),
+        sample_rate: recording.sample_rate,
+    }
 }
 
-impl Default for Thresholds {
-    fn default() -> Self {
-        Self {
-            contour: 2.0,
-            register: 2.5,
-        }
+fn template_of(template: &ToneTemplate) -> Template {
+    Template {
+        id: template.id.clone(),
+        units: template.units,
+        median: template.median.clone(),
     }
 }
 
@@ -354,6 +255,8 @@ pub struct Session {
     pub model: DurationModel,
     /// Thresholds.
     pub thresholds: Thresholds,
+    /// Speaker calibration from the first accepted take (PR8).
+    pub calibration: Option<Calibration>,
 }
 
 /// Build the default duration model: checked tones 0.5, loose 1.0.
@@ -402,6 +305,7 @@ impl Session {
             takes: 0,
             model: default_duration_model(),
             thresholds,
+            calibration: None,
         }
     }
 
@@ -488,7 +392,16 @@ impl Session {
             }
             Verdict::Evaluable => {}
         }
-        let measurement = measure(recording, &template, &self.model, &item.tone5)?;
+        if self.calibration.is_none() {
+            self.calibration = calibrate_take(&take_of(recording)).ok();
+        }
+        let measurement = measure(
+            recording,
+            &template,
+            &self.model,
+            &item.tone5,
+            self.calibration.as_ref(),
+        )?;
         let dims = dimensions(&measurement, self.thresholds);
         let aggregate = aggregate(&dims);
         let outcome = crate::flow::run_attempt(
