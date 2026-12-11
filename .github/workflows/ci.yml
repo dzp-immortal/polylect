@@ -40,6 +40,8 @@ jobs:
               errors.append("pyproject [project].name must be polylect-content")
           if "PyYAML>=6.0" not in project.get("dependencies", []):
               errors.append("pyproject dependencies must include PyYAML>=6.0")
+          if not any(dep.startswith("opencc") for dep in project.get("dependencies", [])):
+              errors.append("pyproject dependencies must include an opencc package")
           if project.get("license") != "GPL-3.0-only":
               errors.append("pyproject license must be GPL-3.0-only")
           if project.get("requires-python") != ">=3.11":
@@ -134,7 +136,7 @@ jobs:
       - name: Install toolchain
         run: |
           python3 -m pip install --upgrade pip
-          python3 -m pip install "PyYAML>=6.0" "mypy==2.4.0" "ruff==0.17.6"
+          python3 -m pip install -e . "mypy==2.4.0" "ruff==0.17.6"
       - name: Detect Python sources
         id: sources
         run: |

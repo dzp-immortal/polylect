@@ -19,16 +19,13 @@ from collections.abc import Callable, Iterable
 from dataclasses import dataclass
 from pathlib import Path
 
+from opencc import OpenCC
+
 from scripts.dataset import SOURCES_BY_ID, locate
 from scripts.ngli import Dictionary, Entry
 from scripts.ngli import parse_file as parse_ngli
 from scripts.qieyun import Reading, tone8_by_hanzi
 from scripts.qieyun import parse_file as parse_guangyun
-
-try:
-    from opencc import OpenCC
-except ImportError:  # pragma: no cover - documented env ships opencc
-    OpenCC = None  # type: ignore[assignment,misc]
 
 
 class PoolError(RuntimeError):
@@ -68,9 +65,6 @@ def tone_lookup(readings: Iterable[Reading]) -> Callable[[str], frozenset[str]]:
     direct matches (see :func:`build_pools`).
     """
     direct = tone8_by_hanzi(readings)
-    if OpenCC is None:  # pragma: no cover
-        return lambda hanzi: direct.get(hanzi, frozenset())
-
     converter = OpenCC("t2s")
     simplified: dict[str, set[str]] = {}
     for hanzi, tones in direct.items():

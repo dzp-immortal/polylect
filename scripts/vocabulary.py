@@ -27,10 +27,7 @@ from collections.abc import Callable, Iterable, Mapping, Sequence
 from dataclasses import dataclass
 from pathlib import Path
 
-try:
-    from opencc import OpenCC
-except ImportError:  # pragma: no cover - documented env ships opencc
-    OpenCC = None  # type: ignore[assignment,misc]
+from opencc import OpenCC
 
 try:
     from scripts.qieyun import TO_TONE5, TONE8
@@ -490,8 +487,6 @@ def _resolver(
 
 
 def _convert(hanzi: str) -> str:
-    if OpenCC is None:  # pragma: no cover
-        raise VocabularyError("opencc is required to convert simplified hanzi")
     converter = OpenCC("s2t")
     converted: str = converter.convert(hanzi)
     return converted

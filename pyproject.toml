@@ -5,7 +5,7 @@ description = "Content toolchain and generated data for the polylect language tr
 readme = "README.md"
 requires-python = ">=3.11"
 license = "GPL-3.0-only"
-dependencies = ["PyYAML>=6.0"]
+dependencies = ["PyYAML>=6.0", "opencc-python-reimplemented>=0.1.7"]
 
 [tool.ruff]
 line-length = 100
@@ -17,3 +17,18 @@ select = ["E", "F", "W", "I", "UP", "B", "SIM", "PTH", "RET", "ARG", "PL"]
 [tool.mypy]
 strict = true
 python_version = "3.11"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["scripts"]
+
+# opencc has no type information. It is a declared dependency, so the
+# stub gap is ignored for that module only, rather than silenced at each
+# call site (an ignore comment would be *unused* wherever the package
+# does ship a py.typed marker, which is exactly what broke CI).
+[[tool.mypy.overrides]]
+module = ["opencc", "opencc.*"]
+ignore_missing_imports = true

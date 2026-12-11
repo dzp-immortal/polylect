@@ -40,10 +40,7 @@ except ModuleNotFoundError:  # direct execution
     from scripts.dataset import SOURCES_BY_ID, locate
     from scripts.ngli import parse_file as parse_ngli
 
-try:
-    from opencc import OpenCC
-except ImportError:  # pragma: no cover - documented env ships opencc
-    OpenCC = None  # type: ignore[assignment,misc]
+from opencc import OpenCC
 
 SCHEMA_VERSION = 1
 REPO = Path(__file__).resolve().parents[1]
@@ -580,8 +577,6 @@ def clean_roman(roman: str) -> str:
 
 @lru_cache(maxsize=1)
 def _converter() -> Any:
-    if OpenCC is None:  # pragma: no cover - env ships opencc
-        raise SentenceError("opencc is required to key readings by traditional hanzi")
     return OpenCC("s2t")
 
 
