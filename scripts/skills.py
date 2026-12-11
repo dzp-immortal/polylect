@@ -34,6 +34,7 @@ MAX_SKILLS = 50
 REPO = Path(__file__).resolve().parents[1]
 OUTPUT = REPO / "packs" / "shanghainese" / "data" / "skills.yaml"
 WORDLIST = REPO / "packs" / "shanghainese" / "data" / "wordlist.yaml"
+SCENARIOS = REPO / "packs" / "shanghainese" / "data" / "scenarios.yaml"
 
 LAYERS = ("pronunciation", "lexical", "construction", "pragmatic")
 EVIDENCE_KINDS = ("acoustic", "lexical", "construction", "receptive", "pragmatic")
@@ -178,7 +179,66 @@ def _first_entry(wordlist: dict[str, Any], structure: str, tone5: str | None = N
     raise SkillError(f"no {structure} entry found for tone5={tone5}")
 
 
-def baseline_tasks(wordlist: dict[str, Any]) -> list[dict[str, Any]]:
+def scenario_baseline(scenarios: dict[str, Any]) -> list[dict[str, Any]]:
+    """Return the comprehension and repair baseline over the scenarios.
+
+    PR25 asks for `Comprehend` and `RepairRespond` scenario baselines as
+    well as the word-level ones. They can only be built once the scenario
+    data exists (P19), which is why the first baseline had three tasks.
+
+    Each task targets the scenario's own dialogue, not a synthetic
+    sentence: a comprehension question and a repair branch both belong to
+    that scenario.
+    """
+    tasks: list[dict[str, Any]] = []
+    for scenario in scenarios.get("scenarios", []):
+        scenario_id = str(scenario["id"])
+        pack = scenario.get("input_pack", {})
+        questions = pack.get("comprehension_questions", [])
+        # Repair is probed through the scenario's own strategies plus the
+        # new-response turn, not through a synthetic branch kind.
+        repairs = [str(item) for item in pack.get("repair_strategies", [])]
+        repairs += [
+            str(branch["id"])
+            for branch in scenario.get("branches", [])
+            if branch.get("kind") == "new_response"
+        ]
+        if questions:
+            tasks.append(
+                {
+                    "id": f"bs-comprehend-{scenario_id}",
+                    "family": "comprehension",
+                    "exercise": "Comprehend",
+                    "cue": "audio",
+                    "target": scenario_id,
+                    "skills": ["structure:compound"],
+                    "purpose": "placement",
+                    "mode": "test",
+                    "scenario": scenario_id,
+                    "items": list(questions),
+                }
+            )
+        if repairs:
+            tasks.append(
+                {
+                    "id": f"bs-repair-{scenario_id}",
+                    "family": "repair",
+                    "exercise": "RepairRespond",
+                    "cue": "scenario",
+                    "target": scenario_id,
+                    "skills": ["rhythm:sandhi", "structure:compound"],
+                    "purpose": "placement",
+                    "mode": "test",
+                    "scenario": scenario_id,
+                    "items": repairs,
+                }
+            )
+    return tasks
+
+
+def baseline_tasks(
+    wordlist: dict[str, Any], scenarios: dict[str, Any] | None = None
+) -> list[dict[str, Any]]:
     """Return the short Placement + Test baseline.
 
     The baseline references existing word-list entries only. It covers
@@ -186,6 +246,9 @@ def baseline_tasks(wordlist: dict[str, Any]) -> list[dict[str, Any]]:
     meaning cue) and production (`MeaningProduce`). It does not attempt
     to cover every skill cell: the first baseline is a short subset by
     design (PR25).
+
+    When the scenario data is available it also carries the
+    `Comprehend` and `RepairRespond` tasks PR25 requires.
     """
     single = _first_entry(wordlist, "syllable", "YangQu")
     compound = _first_entry(wordlist, "compound")
@@ -220,17 +283,20 @@ def baseline_tasks(wordlist: dict[str, Any]) -> list[dict[str, Any]]:
             "purpose": "placement",
             "mode": "test",
         },
-    ]
+    ] + (scenario_baseline(scenarios) if scenarios is not None else [])
 
 
-def build(wordlist: dict[str, Any]) -> dict[str, Any]:
+def build(
+    wordlist: dict[str, Any],
+    scenarios: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     """Assemble the complete skills document."""
     skills = build_skills()
     return {
         "schema_version": SCHEMA_VERSION,
         "generated_by": "scripts/skills.py",
         "skills": skills,
-        "baseline": baseline_tasks(wordlist),
+        "baseline": baseline_tasks(wordlist, scenarios),
     }
 
 
@@ -293,8 +359,12 @@ def _validate_baseline(
     wordlist: dict[str, Any],
     known: set[str],
     errors: list[str],
+    scenario_ids: set[str] | None = None,
 ) -> None:
     entry_ids = {str(entry.get("id")) for entry in wordlist.get("entries", [])}
+    # Comprehension and repair tasks target a scenario, not a word-list
+    # entry; both namespaces are checked.
+    valid_targets = entry_ids | (scenario_ids or set())
     seen: set[str] = set()
     for task in baseline:
         task_id = str(task.get("id", ""))
@@ -305,7 +375,7 @@ def _validate_baseline(
             errors.append(f"{task_id}: baseline purpose must be placement")
         if task.get("mode") != "test":
             errors.append(f"{task_id}: baseline mode must be test")
-        if str(task.get("target")) not in entry_ids:
+        if str(task.get("target")) not in valid_targets:
             errors.append(f"{task_id}: unknown baseline target {task.get('target')!r}")
         for skill in task.get("skills", []):
             if skill not in known:
@@ -314,7 +384,11 @@ def _validate_baseline(
             errors.append(f"{task_id}: baseline carries a profile or prior field")
 
 
-def validate(document: dict[str, Any], wordlist: dict[str, Any]) -> list[str]:
+def validate(
+    document: dict[str, Any],
+    wordlist: dict[str, Any],
+    scenarios: dict[str, Any] | None = None,
+) -> list[str]:
     """Return contract violations; an empty list means valid."""
     errors: list[str] = []
     skills = document.get("skills", [])
@@ -323,7 +397,10 @@ def validate(document: dict[str, Any], wordlist: dict[str, Any]) -> list[str]:
         errors.append("duplicate skill ids")
     known = _validate_skills(skills, errors)
     _validate_wordlist(wordlist, known, errors)
-    _validate_baseline(document.get("baseline", []), wordlist, known, errors)
+    scenario_ids = {
+        str(scenario["id"]) for scenario in (scenarios or {}).get("scenarios", [])
+    }
+    _validate_baseline(document.get("baseline", []), wordlist, known, errors, scenario_ids)
     return errors
 
 
@@ -333,6 +410,13 @@ def write(document: dict[str, Any], path: Path) -> None:
         yaml.safe_dump(document, allow_unicode=True, sort_keys=True),
         encoding="utf-8",
     )
+
+
+def load_scenarios(path: Path = SCENARIOS) -> dict[str, Any]:
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        raise SkillError(f"{path}: scenario root must be a mapping")
+    return data
 
 
 def load_wordlist(path: Path = WORDLIST) -> dict[str, Any]:
@@ -347,6 +431,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--check", action="store_true", help="validate without writing")
     parser.add_argument("--out", type=Path, default=OUTPUT)
     parser.add_argument("--wordlist", type=Path, default=WORDLIST)
+    parser.add_argument("--scenarios", type=Path, default=SCENARIOS)
     return parser
 
 
@@ -354,17 +439,22 @@ def main(argv: Sequence[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     try:
         wordlist = load_wordlist(args.wordlist)
-        document = build(wordlist)
+        scenarios = load_scenarios(args.scenarios) if args.scenarios.is_file() else None
+        document = build(wordlist, scenarios)
     except (OSError, SkillError) as error:
         print(f"error: {error}", file=sys.stderr)
         return 1
-    errors = validate(document, wordlist)
+    errors = validate(document, wordlist, scenarios)
     if errors:
         for message in errors:
             print(f"error: {message}", file=sys.stderr)
         return 1
     if args.check:
-        print(f"ok: {len(document['skills'])} skills, {len(document['baseline'])} baseline tasks")
+        families = sorted({str(task["family"]) for task in document["baseline"]})
+        print(
+            f"ok: {len(document['skills'])} skills, "
+            f"{len(document['baseline'])} baseline tasks ({', '.join(families)})"
+        )
         return 0
     write(document, args.out)
     print(f"ok: wrote {args.out}")

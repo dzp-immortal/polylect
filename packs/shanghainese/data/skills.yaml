@@ -27,6 +27,174 @@ baseline:
   - tone:YangQu:single
   - structure:syllable
   target: w0003
+- cue: audio
+  exercise: Comprehend
+  family: comprehension
+  id: bs-comprehend-sc0001
+  items:
+  - cq-sc0001-01
+  - cq-sc0001-02
+  mode: test
+  purpose: placement
+  scenario: sc0001
+  skills:
+  - structure:compound
+  target: sc0001
+- cue: scenario
+  exercise: RepairRespond
+  family: repair
+  id: bs-repair-sc0001
+  items:
+  - request_repeat
+  - confirm_price
+  - turn-sc0001-02
+  mode: test
+  purpose: placement
+  scenario: sc0001
+  skills:
+  - rhythm:sandhi
+  - structure:compound
+  target: sc0001
+- cue: audio
+  exercise: Comprehend
+  family: comprehension
+  id: bs-comprehend-sc0002
+  items:
+  - cq-sc0002-01
+  - cq-sc0002-02
+  mode: test
+  purpose: placement
+  scenario: sc0002
+  skills:
+  - structure:compound
+  target: sc0002
+- cue: scenario
+  exercise: RepairRespond
+  family: repair
+  id: bs-repair-sc0002
+  items:
+  - confirm_identity
+  - ask_clarify
+  - turn-sc0002-02
+  mode: test
+  purpose: placement
+  scenario: sc0002
+  skills:
+  - rhythm:sandhi
+  - structure:compound
+  target: sc0002
+- cue: audio
+  exercise: Comprehend
+  family: comprehension
+  id: bs-comprehend-sc0003
+  items:
+  - cq-sc0003-01
+  - cq-sc0003-02
+  mode: test
+  purpose: placement
+  scenario: sc0003
+  skills:
+  - structure:compound
+  target: sc0003
+- cue: scenario
+  exercise: RepairRespond
+  family: repair
+  id: bs-repair-sc0003
+  items:
+  - request_repeat
+  - confirm_key_point
+  - turn-sc0003-01
+  mode: test
+  purpose: placement
+  scenario: sc0003
+  skills:
+  - rhythm:sandhi
+  - structure:compound
+  target: sc0003
+- cue: audio
+  exercise: Comprehend
+  family: comprehension
+  id: bs-comprehend-sc0004
+  items:
+  - cq-sc0004-01
+  - cq-sc0004-02
+  mode: test
+  purpose: placement
+  scenario: sc0004
+  skills:
+  - structure:compound
+  target: sc0004
+- cue: scenario
+  exercise: RepairRespond
+  family: repair
+  id: bs-repair-sc0004
+  items:
+  - confirm_price
+  - confirm_quantity
+  - turn-sc0004-02
+  mode: test
+  purpose: placement
+  scenario: sc0004
+  skills:
+  - rhythm:sandhi
+  - structure:compound
+  target: sc0004
+- cue: audio
+  exercise: Comprehend
+  family: comprehension
+  id: bs-comprehend-sc0005
+  items:
+  - cq-sc0005-01
+  - cq-sc0005-02
+  mode: test
+  purpose: placement
+  scenario: sc0005
+  skills:
+  - structure:compound
+  target: sc0005
+- cue: scenario
+  exercise: RepairRespond
+  family: repair
+  id: bs-repair-sc0005
+  items:
+  - request_repeat
+  - ask_clarify
+  - turn-sc0005-01
+  mode: test
+  purpose: placement
+  scenario: sc0005
+  skills:
+  - rhythm:sandhi
+  - structure:compound
+  target: sc0005
+- cue: audio
+  exercise: Comprehend
+  family: comprehension
+  id: bs-comprehend-sc0006
+  items:
+  - cq-sc0006-01
+  - cq-sc0006-02
+  mode: test
+  purpose: placement
+  scenario: sc0006
+  skills:
+  - structure:compound
+  target: sc0006
+- cue: scenario
+  exercise: RepairRespond
+  family: repair
+  id: bs-repair-sc0006
+  items:
+  - confirm_next_meeting
+  - request_repeat
+  - turn-sc0006-01
+  mode: test
+  purpose: placement
+  scenario: sc0006
+  skills:
+  - rhythm:sandhi
+  - structure:compound
+  target: sc0006
 generated_by: scripts/skills.py
 schema_version: 1
 skills:

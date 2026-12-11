@@ -19,13 +19,18 @@ from scripts.skills import (
     write,
 )
 
-WORDLIST = (
-    Path(__file__).resolve().parents[1] / "packs" / "shanghainese" / "data" / "wordlist.yaml"
-)
+DATA = Path(__file__).resolve().parents[1] / "packs" / "shanghainese" / "data"
+WORDLIST = DATA / "wordlist.yaml"
+SCENARIOS = DATA / "scenarios.yaml"
 
 
 def _wordlist() -> dict[str, Any]:
     data: dict[str, Any] = yaml.safe_load(WORDLIST.read_text(encoding="utf-8"))
+    return data
+
+
+def _scenarios() -> dict[str, Any]:
+    data: dict[str, Any] = yaml.safe_load(SCENARIOS.read_text(encoding="utf-8"))
     return data
 
 
@@ -99,13 +104,14 @@ class BaselineTest(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls) -> None:
-        cls.document = build(_wordlist())
+        cls.document = build(_wordlist(), _scenarios())
 
     def test_baseline_targets_resolve(self) -> None:
         entry_ids = {entry["id"] for entry in _wordlist()["entries"]}
+        scenario_ids = {scenario["id"] for scenario in _scenarios()["scenarios"]}
         skill_ids = {skill["id"] for skill in self.document["skills"]}
         for task in self.document["baseline"]:
-            self.assertIn(task["target"], entry_ids, task["id"])
+            self.assertIn(task["target"], entry_ids | scenario_ids, task["id"])
             for skill in task["skills"]:
                 self.assertIn(skill, skill_ids, task["id"])
 
@@ -123,15 +129,41 @@ class BaselineTest(unittest.TestCase):
         families = {task["family"] for task in self.document["baseline"]}
         self.assertTrue({"perception", "production", "word"} <= families)
 
+    def test_baseline_covers_comprehension_and_repair(self) -> None:
+        # PR25 asks for scenario comprehension and repair baselines; they
+        # can only exist once the scenario data does (P19).
+        families = {task["family"] for task in self.document["baseline"]}
+        self.assertTrue({"comprehension", "repair"} <= families)
+        scenarios = {
+            task["target"]
+            for task in self.document["baseline"]
+            if task["family"] == "comprehension"
+        }
+        self.assertEqual(len(scenarios), len(_scenarios()["scenarios"]))
+
+    def test_baseline_items_resolve_inside_their_scenario(self) -> None:
+        # A comprehension task must point at that scenario's question ids,
+        # and a repair task at its strategies or response branches.
+        scenarios = {scenario["id"]: scenario for scenario in _scenarios()["scenarios"]}
+        for task in self.document["baseline"]:
+            if "items" not in task:
+                continue
+            scenario = scenarios[task["scenario"]]
+            pack = scenario["input_pack"]
+            allowed = set(pack["comprehension_questions"]) | set(pack["repair_strategies"])
+            allowed |= {branch["id"] for branch in scenario["branches"]}
+            for item in task["items"]:
+                self.assertIn(item, allowed, task["id"])
+
     def test_baseline_helpers_agree_with_document(self) -> None:
-        tasks = baseline_tasks(_wordlist())
+        tasks = baseline_tasks(_wordlist(), _scenarios())
         self.assertEqual(tasks, self.document["baseline"])
 
 
 class ValidationTest(unittest.TestCase):
     def setUp(self) -> None:
         self.wordlist = _wordlist()
-        self.document = build(self.wordlist)
+        self.document = build(self.wordlist, _scenarios())
 
     def test_duplicate_id_is_caught(self) -> None:
         self.document["skills"].append(dict(self.document["skills"][0]))
