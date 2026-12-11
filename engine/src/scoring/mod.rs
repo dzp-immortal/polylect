@@ -1,11 +1,15 @@
 //! Scoring: distance, diagnosis and scheduling.
 
 pub mod diagnose;
+pub mod diagnosis_table;
 pub mod distance;
 pub mod duration;
 pub mod perturbation;
 
 pub use diagnose::{aggregate, pick_primary, Aggregate, DiagnosisCode, Dimension};
+pub use diagnosis_table::{
+    decide, matches as decision_matches, refusal_label, Decision, Evidence, SkillKind, Thresholds,
+};
 pub use distance::{
     binary_match, dtw_distance, point_diagnosis, Direction, DistanceError, PointDiagnosis,
 };

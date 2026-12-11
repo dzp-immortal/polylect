@@ -2,6 +2,7 @@
 
 pub mod exercises;
 pub mod item_schedule;
+pub mod remediation;
 pub mod scheduler;
 pub mod simulate;
 
@@ -13,6 +14,10 @@ pub use exercises::{
 pub use item_schedule::{
     backlog_pressure, interval, retrievability, review, Grade, ItemState, LeitnerBox,
     RetentionReport, ScheduleError, ALGORITHM_VERSION, DESIRED_RETENTION, SCHEDULER_VERSION,
+};
+pub use remediation::{
+    chain_ends_on_new_carrier, coverage_ok, practice_chain, remediation, ChainStep, Intervention,
+    Remediation, Retest, RetestOutcome,
 };
 pub use scheduler::{
     apply_retention_check, coverage_starved, fatigue_guard, milestone, plan_placement, plan_skills,
