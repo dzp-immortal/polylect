@@ -91,6 +91,7 @@ jobs:
               "VERSION",
               "engine/Cargo.toml",
               "engine/src/lib.rs",
+              "engine/tests/fixtures/tone_templates.tsv",
               "pyproject.toml",
           }
           for name in sorted(required - set(tracked)):
