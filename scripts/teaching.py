@@ -146,7 +146,7 @@ def scripts_for(code: str) -> list[dict[str, Any]]:
 
 EXPLAIN: dict[str, str] = {
     "ToneContourWrong": "声调不是音量，是音高走向；结尾降下去才算完成",
-    "ToneRegisterWrong": "调域是整句的高低位置，不是音量大小",
+    "ToneRegisterWrong": "整句听起来比示范高（或低）了一档；高低位置不是音量大小",
     "ToneTimingWrong": "节奏靠字数分配时间，不是每字等长",
     "EnteringMissing": "入声靠结尾突然关住，不是单纯读短",
     "DurationWrong": "入声只占舒声的一半左右，拖长就变成另一个字",

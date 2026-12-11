@@ -179,7 +179,10 @@ def code_items(
                     "id": f"px-{code_lower}-{carrier}-1-ok",
                     "layer": "Pronunciation",
                     "skill_ids": skills_for_code(code, skills)[:2],
+                    # A positive item confirms the absence of the error;
+                    # the code it belongs to is kept for coverage counting.
                     "diagnosis_codes": [],
+                    "positive_for": code,
                     "carrier": carrier,
                     "difficulty": 1,
                     "cue": "Audio",

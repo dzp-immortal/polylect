@@ -1,9 +1,15 @@
 //! Learning policy: scheduling, mastery, exercises and feedback.
 
+pub mod exercises;
 pub mod item_schedule;
 pub mod scheduler;
 pub mod simulate;
 
+pub use exercises::{
+    check_meaning_quota, escalate, is_valid_transfer, rung_for, Escalation, ExerciseGroup,
+    ExerciseKind, Feedback, FeedbackBundle, FeedbackError, FeedbackKind, LadderRung, Modality,
+    QuotaError, MEANING_PRODUCE_QUOTA,
+};
 pub use item_schedule::{
     backlog_pressure, interval, retrievability, review, Grade, ItemState, LeitnerBox,
     RetentionReport, ScheduleError, ALGORITHM_VERSION, DESIRED_RETENTION, SCHEDULER_VERSION,

@@ -46,6 +46,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: ToneContourWrong
   skill_ids:
   - tone:YinPing:single
   - tone:YinQu:single
@@ -99,6 +100,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: ToneContourWrong
   skill_ids:
   - tone:YinPing:single
   - tone:YinQu:single
@@ -152,6 +154,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: ToneContourWrong
   skill_ids:
   - tone:YinPing:single
   - tone:YinQu:single
@@ -205,6 +208,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: ToneRegisterWrong
   skill_ids:
   - tone:YinPing:single
   - tone:YinQu:single
@@ -258,6 +262,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: ToneRegisterWrong
   skill_ids:
   - tone:YinPing:single
   - tone:YinQu:single
@@ -311,6 +316,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: ToneRegisterWrong
   skill_ids:
   - tone:YinPing:single
   - tone:YinQu:single
@@ -364,6 +370,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: ToneTimingWrong
   skill_ids:
   - rhythm:duration
   - rhythm:sandhi
@@ -417,6 +424,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: ToneTimingWrong
   skill_ids:
   - rhythm:duration
   - rhythm:sandhi
@@ -470,6 +478,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: ToneTimingWrong
   skill_ids:
   - rhythm:duration
   - rhythm:sandhi
@@ -523,6 +532,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: EnteringMissing
   skill_ids:
   - entering:checked
   - entering:short-duration
@@ -576,6 +586,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: EnteringMissing
   skill_ids:
   - entering:checked
   - entering:short-duration
@@ -629,6 +640,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: EnteringMissing
   skill_ids:
   - entering:checked
   - entering:short-duration
@@ -682,6 +694,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: DurationWrong
   skill_ids:
   - rhythm:duration
   - rhythm:sandhi
@@ -735,6 +748,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: DurationWrong
   skill_ids:
   - rhythm:duration
   - rhythm:sandhi
@@ -788,6 +802,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: DurationWrong
   skill_ids:
   - rhythm:duration
   - rhythm:sandhi
@@ -841,6 +856,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: VoicingWrong
   skill_ids:
   - voicing:p/b
   - voicing:t/d
@@ -894,6 +910,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: VoicingWrong
   skill_ids:
   - voicing:p/b
   - voicing:t/d
@@ -947,6 +964,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: VoicingWrong
   skill_ids:
   - voicing:p/b
   - voicing:t/d
@@ -1000,6 +1018,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: NotEvaluable
   skill_ids:
   - perception:tone:YinPing
   - perception:tone:YinQu
@@ -1053,6 +1072,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: NotEvaluable
   skill_ids:
   - perception:tone:YinPing
   - perception:tone:YinQu
@@ -1106,6 +1126,7 @@ items:
   is_positive: true
   layer: Pronunciation
   model_audio: null
+  positive_for: NotEvaluable
   skill_ids:
   - perception:tone:YinPing
   - perception:tone:YinQu

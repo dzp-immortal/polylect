@@ -97,7 +97,7 @@ scripts:
   confirm: 这次同一句里最高和最低相差是否超过 3 个音级做到了
   cue: 整句像在同一条横线上，不要越读越高
   diagnosis: ToneRegisterWrong
-  explain: 调域是整句的高低位置，不是音量大小
+  explain: 整句听起来比示范高（或低）了一档；高低位置不是音量大小
   id: ts-toneregisterwrong-syllable-1
   is_positive: false
   misconception: 整句比示范高一大截，以为大声就是读对
@@ -110,7 +110,7 @@ scripts:
   confirm: 这次同一句里最高和最低相差是否超过 3 个音级做到了
   cue: 整句像在同一条横线上，不要越读越高
   diagnosis: ToneRegisterWrong
-  explain: 调域是整句的高低位置，不是音量大小
+  explain: 整句听起来比示范高（或低）了一档；高低位置不是音量大小
   id: ts-toneregisterwrong-word-1
   is_positive: false
   misconception: 整句比示范高一大截，以为大声就是读对
@@ -123,7 +123,7 @@ scripts:
   confirm: 这次同一句里最高和最低相差是否超过 3 个音级做到了
   cue: 整句像在同一条横线上，不要越读越高
   diagnosis: ToneRegisterWrong
-  explain: 调域是整句的高低位置，不是音量大小
+  explain: 整句听起来比示范高（或低）了一档；高低位置不是音量大小
   id: ts-toneregisterwrong-frame-1
   is_positive: false
   misconception: 整句比示范高一大截，以为大声就是读对
@@ -136,7 +136,7 @@ scripts:
   confirm: 这次同一句里最高和最低相差是否超过 3 个音级做到了
   cue: 整句像在同一条横线上，不要越读越高
   diagnosis: ToneRegisterWrong
-  explain: 调域是整句的高低位置，不是音量大小
+  explain: 整句听起来比示范高（或低）了一档；高低位置不是音量大小
   id: ts-toneregisterwrong-syllable-2
   is_positive: false
   misconception: 压得很低，怕吵到别人
@@ -149,7 +149,7 @@ scripts:
   confirm: 这次同一句里最高和最低相差是否超过 3 个音级做到了
   cue: 整句像在同一条横线上，不要越读越高
   diagnosis: ToneRegisterWrong
-  explain: 调域是整句的高低位置，不是音量大小
+  explain: 整句听起来比示范高（或低）了一档；高低位置不是音量大小
   id: ts-toneregisterwrong-word-2
   is_positive: false
   misconception: 压得很低，怕吵到别人
@@ -162,7 +162,7 @@ scripts:
   confirm: 这次同一句里最高和最低相差是否超过 3 个音级做到了
   cue: 整句像在同一条横线上，不要越读越高
   diagnosis: ToneRegisterWrong
-  explain: 调域是整句的高低位置，不是音量大小
+  explain: 整句听起来比示范高（或低）了一档；高低位置不是音量大小
   id: ts-toneregisterwrong-frame-2
   is_positive: false
   misconception: 压得很低，怕吵到别人
