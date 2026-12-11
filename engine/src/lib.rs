@@ -4,6 +4,7 @@
 //! content arrives through pack data; this crate only knows skills,
 //! evidence and numbers.
 
+pub mod learner;
 pub mod measurement;
 pub mod policy;
 pub mod scoring;
