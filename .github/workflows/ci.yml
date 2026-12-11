@@ -90,6 +90,8 @@ jobs:
               "README.md",
               "VERSION",
               "app-tui/Cargo.toml",
+              "app-tui/data/content.tsv",
+              "app-tui/data/tone_templates.tsv",
               "app-tui/src/main.rs",
               "engine/Cargo.toml",
               "engine/src/lib.rs",
@@ -139,6 +141,10 @@ jobs:
       - name: Test
         if: steps.sources.outputs.present == 'true'
         run: python3 -m unittest discover -s tests -v
+      - name: TUI content is current
+        run: python3 scripts/tui_content.py --check
+      - name: Evaluation splits are current
+        run: python3 scripts/eval_sets.py --check
 
   rust:
     name: Rust gates
