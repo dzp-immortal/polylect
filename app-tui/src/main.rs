@@ -7,6 +7,9 @@
 //!
 //! The fixture mode never opens the alternate screen, so it works over
 //! SSH, in CI and in a pipe. The interactive mode needs a microphone.
+//!
+//! Practice content is compiled in, so a copied binary runs from any
+//! directory; `--content` and `--templates` override it.
 
 use std::path::PathBuf;
 use std::process::ExitCode;
@@ -16,38 +19,90 @@ use app_tui::fixture::FixtureSession;
 use app_tui::mic::Microphone;
 use app_tui::render_fixture;
 
-const CONTENT_PATH: &str = "app-tui/data/content.tsv";
-const TEMPLATES_PATH: &str = "app-tui/data/tone_templates.tsv";
+/// The practice content is embedded so a downloaded binary works on its
+/// own, without a checkout and without a working-directory assumption.
+/// Both files are generated GPL content; `app-tui` is GPL, so embedding
+/// is allowed (HC-8).
+const CONTENT: &str = include_str!("../data/content.tsv");
+const TEMPLATES: &str = include_str!("../data/tone_templates.tsv");
 const SCENARIOS: [&str; 6] = ["sc0001", "sc0002", "sc0003", "sc0004", "sc0005", "sc0006"];
 
-fn main() -> ExitCode {
+struct Options {
+    fixture: Option<PathBuf>,
+    content: Option<PathBuf>,
+    templates: Option<PathBuf>,
+}
+
+fn parse_args() -> Result<Options, ExitCode> {
+    let mut options = Options {
+        fixture: None,
+        content: None,
+        templates: None,
+    };
     let mut args = std::env::args().skip(1);
-    let mut fixture: Option<PathBuf> = None;
     while let Some(arg) = args.next() {
         match arg.as_str() {
             "--fixture" => {
                 let Some(path) = args.next() else {
                     eprintln!("--fixture needs a path");
-                    return ExitCode::FAILURE;
+                    return Err(ExitCode::FAILURE);
                 };
-                fixture = Some(PathBuf::from(path));
+                options.fixture = Some(PathBuf::from(path));
+            }
+            "--content" => {
+                let Some(path) = args.next() else {
+                    eprintln!("--content needs a path");
+                    return Err(ExitCode::FAILURE);
+                };
+                options.content = Some(PathBuf::from(path));
+            }
+            "--templates" => {
+                let Some(path) = args.next() else {
+                    eprintln!("--templates needs a path");
+                    return Err(ExitCode::FAILURE);
+                };
+                options.templates = Some(PathBuf::from(path));
             }
             "--help" | "-h" => {
-                println!("usage: app-tui [--fixture <session.json>]");
-                println!("  --fixture  render one fixture to 160x96 text and exit");
-                println!("  no args    start the interactive workshop");
-                return ExitCode::SUCCESS;
+                println!("usage: polylect-tui [--fixture <session.json>]");
+                println!("       polylect-tui [--content <path>] [--templates <path>]");
+                println!("  --fixture    render one fixture to 160x96 text and exit");
+                println!("  --content    override the embedded practice content");
+                println!("  --templates  override the embedded tone templates");
+                println!("  no args      start the interactive workshop");
+                return Err(ExitCode::SUCCESS);
             }
             other => {
                 eprintln!("unknown argument: {other}");
-                return ExitCode::FAILURE;
+                return Err(ExitCode::FAILURE);
             }
         }
     }
-    if let Some(path) = fixture {
+    Ok(options)
+}
+
+fn main() -> ExitCode {
+    let options = match parse_args() {
+        Ok(options) => options,
+        Err(code) => return code,
+    };
+    if let Some(path) = options.fixture {
         return fixture_mode(&path);
     }
-    interactive_mode()
+    interactive_mode(options.content.as_deref(), options.templates.as_deref())
+}
+
+fn read_or_embedded(path: Option<&std::path::Path>, embedded: &'static str) -> String {
+    match path {
+        None => embedded.to_owned(),
+        Some(path) => match std::fs::read_to_string(path) {
+            Ok(text) => text,
+            Err(error) => {
+                eprintln!("cannot read {}: {error}", path.display());
+                String::new()
+            }
+        },
+    }
 }
 
 fn fixture_mode(path: &PathBuf) -> ExitCode {
@@ -69,21 +124,18 @@ fn fixture_mode(path: &PathBuf) -> ExitCode {
     ExitCode::SUCCESS
 }
 
-fn interactive_mode() -> ExitCode {
-    let content = match std::fs::read_to_string(CONTENT_PATH) {
-        Ok(text) => text,
-        Err(error) => {
-            eprintln!("cannot read {CONTENT_PATH}: {error}");
-            return ExitCode::FAILURE;
-        }
-    };
-    let templates = match std::fs::read_to_string(TEMPLATES_PATH) {
-        Ok(text) => text,
-        Err(error) => {
-            eprintln!("cannot read {TEMPLATES_PATH}: {error}");
-            return ExitCode::FAILURE;
-        }
-    };
+fn interactive_mode(
+    content_path: Option<&std::path::Path>,
+    templates_path: Option<&std::path::Path>,
+) -> ExitCode {
+    let content = read_or_embedded(content_path, CONTENT);
+    if content.is_empty() {
+        return ExitCode::FAILURE;
+    }
+    let templates = read_or_embedded(templates_path, TEMPLATES);
+    if templates.is_empty() {
+        return ExitCode::FAILURE;
+    }
     let scenarios: Vec<String> = SCENARIOS.iter().map(|id| (*id).to_owned()).collect();
     let mut app = App::new(
         &content,

@@ -40,6 +40,12 @@ jobs:
           rustup target add aarch64-linux-android x86_64-linux-android
       - name: Install cargo-ndk
         run: cargo install cargo-ndk --locked
+      # The TUI links ALSA through cpal; the Android build does not need
+      # it, so it is installed before the first host build.
+      - name: Install audio headers for the TUI
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libasound2-dev pkg-config
       - name: Build the native engine
         run: python3 scripts/build_android.py
       - name: Assemble the debug APK
@@ -69,6 +75,24 @@ jobs:
           echo "path=$target" >> "$GITHUB_OUTPUT"
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
           echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: Build the Linux TUI
+        run: |
+          cargo build --release -p app-tui
+          version=$(cat VERSION)
+          target="polylect-tui-${version}-x86_64-linux"
+          mkdir -p "dist/$target"
+          cp target/release/app-tui "dist/$target/polylect-tui"
+          cp LICENSE "dist/$target/LICENSE"
+          cp README.md "dist/$target/README.md"
+          tar -C dist -czf "polylect-tui-${version}-x86_64-linux.tar.gz" "$target"
+          sha256sum "polylect-tui-${version}-x86_64-linux.tar.gz" >> SHA256SUMS.txt
+      - name: Name the Linux artefact
+        id: linux
+        run: |
+          version=$(cat VERSION)
+          file="polylect-tui-${version}-x86_64-linux.tar.gz"
+          echo "path=$file" >> "$GITHUB_OUTPUT"
+          echo "sha=$(sha256sum "$file" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - name: Publish pre-release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -78,12 +102,15 @@ jobs:
             tag="${{ inputs.tag }}"
           fi
           if gh release view "$tag" >/dev/null 2>&1; then
-            gh release upload "$tag" --clobber "${{ steps.artefact.outputs.path }}"
+            gh release upload "$tag" --clobber \
+              "${{ steps.artefact.outputs.path }}" \
+              "${{ steps.linux.outputs.path }}"
           else
             gh release create "$tag" \
               --prerelease \
               --title "Polylect ${{ steps.artefact.outputs.version }} preview" \
               --notes-file .github/release-notes-preview.md \
-              "${{ steps.artefact.outputs.path }}"
+              "${{ steps.artefact.outputs.path }}" \
+              "${{ steps.linux.outputs.path }}"
           fi
           echo "sha256: ${{ steps.artefact.outputs.sha }}" >> "$GITHUB_STEP_SUMMARY"
