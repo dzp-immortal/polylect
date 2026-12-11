@@ -2,6 +2,7 @@
 
 pub mod exercises;
 pub mod item_schedule;
+pub mod meaning_produce;
 pub mod remediation;
 pub mod scheduler;
 pub mod simulate;
@@ -14,6 +15,10 @@ pub use exercises::{
 pub use item_schedule::{
     backlog_pressure, interval, retrievability, review, Grade, ItemState, LeitnerBox,
     RetentionReport, ScheduleError, ALGORITHM_VERSION, DESIRED_RETENTION, SCHEDULER_VERSION,
+};
+pub use meaning_produce::{
+    audit, image_task, meaning_task, read_aloud_task, scheduler_cue_strength, CueType,
+    ProductionTask, QuotaAudit, ReceptiveEvidence, RepairEvidence, TaskPurpose,
 };
 pub use remediation::{
     chain_ends_on_new_carrier, coverage_ok, practice_chain, remediation, ChainStep, Intervention,
