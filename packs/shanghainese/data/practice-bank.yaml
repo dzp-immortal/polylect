@@ -1,0 +1,3309 @@
+generated_by: scripts/practice.py
+items:
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-tonecontourwrong-syllable-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-2
+  id: px-tonecontourwrong-syllable-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-tonecontourwrong-ok
+  id: px-tonecontourwrong-syllable-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-tonecontourwrong-word-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-2
+  id: px-tonecontourwrong-word-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-tonecontourwrong-ok
+  id: px-tonecontourwrong-word-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-tonecontourwrong-frame-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-2
+  id: px-tonecontourwrong-frame-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-tonecontourwrong-ok
+  id: px-tonecontourwrong-frame-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneRegisterWrong
+  difficulty: 1
+  expected: register within ±2.5 st
+  feedback_script_id: ts-toneregisterwrong-syllable-1
+  id: px-toneregisterwrong-syllable-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 整句最高和最低相差是否≤3 个音级
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneRegisterWrong
+  difficulty: 1
+  expected: register within ±2.5 st
+  feedback_script_id: ts-toneregisterwrong-syllable-2
+  id: px-toneregisterwrong-syllable-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 整句最高和最低相差是否≤3 个音级
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-toneregisterwrong-ok
+  id: px-toneregisterwrong-syllable-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 整句最高和最低相差是否≤3 个音级
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneRegisterWrong
+  difficulty: 2
+  expected: register within ±2.5 st
+  feedback_script_id: ts-toneregisterwrong-word-1
+  id: px-toneregisterwrong-word-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 整句最高和最低相差是否≤3 个音级
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneRegisterWrong
+  difficulty: 3
+  expected: register within ±2.5 st
+  feedback_script_id: ts-toneregisterwrong-word-2
+  id: px-toneregisterwrong-word-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 整句最高和最低相差是否≤3 个音级
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-toneregisterwrong-ok
+  id: px-toneregisterwrong-word-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 整句最高和最低相差是否≤3 个音级
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneRegisterWrong
+  difficulty: 2
+  expected: register within ±2.5 st
+  feedback_script_id: ts-toneregisterwrong-frame-1
+  id: px-toneregisterwrong-frame-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 整句最高和最低相差是否≤3 个音级
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneRegisterWrong
+  difficulty: 3
+  expected: register within ±2.5 st
+  feedback_script_id: ts-toneregisterwrong-frame-2
+  id: px-toneregisterwrong-frame-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 整句最高和最低相差是否≤3 个音级
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-toneregisterwrong-ok
+  id: px-toneregisterwrong-frame-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  - tone:YinQu:single
+  success_criterion: 整句最高和最低相差是否≤3 个音级
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 1
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-syllable-1
+  id: px-tonetimingwrong-syllable-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 1
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-syllable-2
+  id: px-tonetimingwrong-syllable-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-tonetimingwrong-ok
+  id: px-tonetimingwrong-syllable-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 2
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-word-1
+  id: px-tonetimingwrong-word-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 3
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-word-2
+  id: px-tonetimingwrong-word-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-tonetimingwrong-ok
+  id: px-tonetimingwrong-word-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 2
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-frame-1
+  id: px-tonetimingwrong-frame-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 3
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-frame-2
+  id: px-tonetimingwrong-frame-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-tonetimingwrong-ok
+  id: px-tonetimingwrong-frame-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - EnteringMissing
+  difficulty: 1
+  expected: short checked coda
+  feedback_script_id: ts-enteringmissing-syllable-1
+  id: px-enteringmissing-syllable-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - entering:checked
+  - entering:short-duration
+  success_criterion: 结尾是否有突然关断
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - EnteringMissing
+  difficulty: 1
+  expected: short checked coda
+  feedback_script_id: ts-enteringmissing-syllable-2
+  id: px-enteringmissing-syllable-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - entering:checked
+  - entering:short-duration
+  success_criterion: 结尾是否有突然关断
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-enteringmissing-ok
+  id: px-enteringmissing-syllable-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - entering:checked
+  - entering:short-duration
+  success_criterion: 结尾是否有突然关断
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - EnteringMissing
+  difficulty: 2
+  expected: short checked coda
+  feedback_script_id: ts-enteringmissing-word-1
+  id: px-enteringmissing-word-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - entering:checked
+  - entering:short-duration
+  success_criterion: 结尾是否有突然关断
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - EnteringMissing
+  difficulty: 3
+  expected: short checked coda
+  feedback_script_id: ts-enteringmissing-word-2
+  id: px-enteringmissing-word-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - entering:checked
+  - entering:short-duration
+  success_criterion: 结尾是否有突然关断
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-enteringmissing-ok
+  id: px-enteringmissing-word-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - entering:checked
+  - entering:short-duration
+  success_criterion: 结尾是否有突然关断
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - EnteringMissing
+  difficulty: 2
+  expected: short checked coda
+  feedback_script_id: ts-enteringmissing-frame-1
+  id: px-enteringmissing-frame-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - entering:checked
+  - entering:short-duration
+  success_criterion: 结尾是否有突然关断
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - EnteringMissing
+  difficulty: 3
+  expected: short checked coda
+  feedback_script_id: ts-enteringmissing-frame-2
+  id: px-enteringmissing-frame-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - entering:checked
+  - entering:short-duration
+  success_criterion: 结尾是否有突然关断
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-enteringmissing-ok
+  id: px-enteringmissing-frame-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - entering:checked
+  - entering:short-duration
+  success_criterion: 结尾是否有突然关断
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - DurationWrong
+  difficulty: 1
+  expected: duration ratio inside 0.40–0.60
+  feedback_script_id: ts-durationwrong-syllable-1
+  id: px-durationwrong-syllable-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 入声是否只占舒声一半左右
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - DurationWrong
+  difficulty: 1
+  expected: duration ratio inside 0.40–0.60
+  feedback_script_id: ts-durationwrong-syllable-2
+  id: px-durationwrong-syllable-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 入声是否只占舒声一半左右
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-durationwrong-ok
+  id: px-durationwrong-syllable-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 入声是否只占舒声一半左右
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - DurationWrong
+  difficulty: 2
+  expected: duration ratio inside 0.40–0.60
+  feedback_script_id: ts-durationwrong-word-1
+  id: px-durationwrong-word-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 入声是否只占舒声一半左右
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - DurationWrong
+  difficulty: 3
+  expected: duration ratio inside 0.40–0.60
+  feedback_script_id: ts-durationwrong-word-2
+  id: px-durationwrong-word-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 入声是否只占舒声一半左右
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-durationwrong-ok
+  id: px-durationwrong-word-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 入声是否只占舒声一半左右
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - DurationWrong
+  difficulty: 2
+  expected: duration ratio inside 0.40–0.60
+  feedback_script_id: ts-durationwrong-frame-1
+  id: px-durationwrong-frame-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 入声是否只占舒声一半左右
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - DurationWrong
+  difficulty: 3
+  expected: duration ratio inside 0.40–0.60
+  feedback_script_id: ts-durationwrong-frame-2
+  id: px-durationwrong-frame-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 入声是否只占舒声一半左右
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-durationwrong-ok
+  id: px-durationwrong-frame-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - rhythm:duration
+  - rhythm:sandhi
+  success_criterion: 入声是否只占舒声一半左右
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 1
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-syllable-1
+  id: px-voicingwrong-syllable-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 1
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-syllable-2
+  id: px-voicingwrong-syllable-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-voicingwrong-ok
+  id: px-voicingwrong-syllable-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 2
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-word-1
+  id: px-voicingwrong-word-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 3
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-word-2
+  id: px-voicingwrong-word-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-voicingwrong-ok
+  id: px-voicingwrong-word-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 2
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-frame-1
+  id: px-voicingwrong-frame-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 3
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-frame-2
+  id: px-voicingwrong-frame-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-voicingwrong-ok
+  id: px-voicingwrong-frame-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - NotEvaluable
+  difficulty: 1
+  expected: evaluable signal
+  feedback_script_id: ts-notevaluable-syllable-1
+  id: px-notevaluable-syllable-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  - perception:tone:YinQu
+  success_criterion: 噪声是否低于说话声且无爆音
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - NotEvaluable
+  difficulty: 1
+  expected: evaluable signal
+  feedback_script_id: ts-notevaluable-syllable-2
+  id: px-notevaluable-syllable-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  - perception:tone:YinQu
+  success_criterion: 噪声是否低于说话声且无爆音
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-notevaluable-ok
+  id: px-notevaluable-syllable-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  - perception:tone:YinQu
+  success_criterion: 噪声是否低于说话声且无爆音
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - NotEvaluable
+  difficulty: 2
+  expected: evaluable signal
+  feedback_script_id: ts-notevaluable-word-1
+  id: px-notevaluable-word-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  - perception:tone:YinQu
+  success_criterion: 噪声是否低于说话声且无爆音
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - NotEvaluable
+  difficulty: 3
+  expected: evaluable signal
+  feedback_script_id: ts-notevaluable-word-2
+  id: px-notevaluable-word-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  - perception:tone:YinQu
+  success_criterion: 噪声是否低于说话声且无爆音
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-notevaluable-ok
+  id: px-notevaluable-word-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  - perception:tone:YinQu
+  success_criterion: 噪声是否低于说话声且无爆音
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - NotEvaluable
+  difficulty: 2
+  expected: evaluable signal
+  feedback_script_id: ts-notevaluable-frame-1
+  id: px-notevaluable-frame-1
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  - perception:tone:YinQu
+  success_criterion: 噪声是否低于说话声且无爆音
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - NotEvaluable
+  difficulty: 3
+  expected: evaluable signal
+  feedback_script_id: ts-notevaluable-frame-2
+  id: px-notevaluable-frame-2
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  - perception:tone:YinQu
+  success_criterion: 噪声是否低于说话声且无爆音
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Audio
+  diagnosis_codes: []
+  difficulty: 1
+  expected: accepted variant
+  feedback_script_id: ts-notevaluable-ok
+  id: px-notevaluable-frame-1-ok
+  is_positive: true
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  - perception:tone:YinQu
+  success_criterion: 噪声是否低于说话声且无爆音
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-perception-tone-YinPing-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-perception-tone-YinPing-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-perception-tone-YinPing-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinPing
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0102
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-perception-tone-YinQu-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0107
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-perception-tone-YinQu-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0107
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-perception-tone-YinQu-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0107
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-perception-tone-YangQu-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YangQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0101
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-perception-tone-YangQu-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YangQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0101
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-perception-tone-YangQu-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YangQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0101
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-perception-tone-YinRu-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0108
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-perception-tone-YinRu-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0108
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-perception-tone-YinRu-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YinRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0108
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-perception-tone-YangRu-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YangRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0116
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-perception-tone-YangRu-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YangRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0116
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-perception-tone-YangRu-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - perception:tone:YangRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0116
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YinPing-single-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YinPing-single-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YinPing-single-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YinQu-single-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0002
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YinQu-single-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0002
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YinQu-single-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0002
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YangQu-single-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YangQu-single-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YangQu-single-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangQu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YinRu-single-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinRu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YinRu-single-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinRu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YinRu-single-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinRu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YangRu-single-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangRu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0005
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YangRu-single-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangRu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0005
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YangRu-single-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangRu:single
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0005
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YinPing-first-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YinPing-first-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YinPing-first-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0073
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YinPing-second-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YinPing-second-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YinPing-second-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinPing:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YinQu-first-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinQu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0075
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YinQu-first-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinQu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0075
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YinQu-first-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinQu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0075
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YinQu-second-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinQu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0076
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YinQu-second-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinQu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0076
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YinQu-second-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinQu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0076
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YangQu-first-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangQu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0072
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YangQu-first-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangQu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0072
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YangQu-first-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangQu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0072
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YangQu-second-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangQu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0072
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YangQu-second-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangQu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0072
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YangQu-second-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangQu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0072
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YinRu-first-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinRu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0076
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YinRu-first-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinRu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0076
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YinRu-first-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinRu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0076
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YinRu-second-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinRu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0081
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YinRu-second-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinRu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0081
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YinRu-second-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YinRu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0081
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YangRu-first-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangRu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YangRu-first-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangRu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YangRu-first-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangRu:first
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-YangRu-second-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangRu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0072
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-YangRu-second-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangRu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0072
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-YangRu-second-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone:YangRu:second
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0072
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-class-YinPing-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinPing
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-class-YinPing-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinPing
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-class-YinPing-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinPing
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-class-YangPing-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangPing
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-class-YangPing-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangPing
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-class-YangPing-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangPing
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-class-YinShang-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinShang
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0006
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-class-YinShang-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinShang
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0006
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-class-YinShang-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinShang
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0006
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-class-YangShang-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangShang
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0008
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-class-YangShang-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangShang
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0008
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-class-YangShang-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangShang
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0008
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-class-YinQu-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0002
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-class-YinQu-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0002
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-class-YinQu-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0002
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-class-YangQu-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0007
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-class-YangQu-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0007
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-class-YangQu-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangQu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0007
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-class-YinRu-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-class-YinRu-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-class-YinRu-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YinRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-tone-class-YangRu-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0005
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-tone-class-YangRu-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0005
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-tone-class-YangRu-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - tone-class:YangRu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0005
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 1
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-syllable-1
+  id: px-skill-voicing-p-b-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0012
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 2
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-word-1
+  id: px-skill-voicing-p-b-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0012
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 3
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-frame-1
+  id: px-skill-voicing-p-b-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:p/b
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0012
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 1
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-syllable-1
+  id: px-skill-voicing-t-d-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0006
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 2
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-word-1
+  id: px-skill-voicing-t-d-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0006
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 3
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-frame-1
+  id: px-skill-voicing-t-d-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:t/d
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0006
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 1
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-syllable-1
+  id: px-skill-voicing-k-g-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:k/g
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 2
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-word-1
+  id: px-skill-voicing-k-g-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:k/g
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 3
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-frame-1
+  id: px-skill-voicing-k-g-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:k/g
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 1
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-syllable-1
+  id: px-skill-voicing-ts-z-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:ts/z
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 2
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-word-1
+  id: px-skill-voicing-ts-z-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:ts/z
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 3
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-frame-1
+  id: px-skill-voicing-ts-z-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:ts/z
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0003
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 1
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-syllable-1
+  id: px-skill-voicing-c-j-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:c/j
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0011
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 2
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-word-1
+  id: px-skill-voicing-c-j-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:c/j
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0011
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - VoicingWrong
+  difficulty: 3
+  expected: phonation matches the expected class
+  feedback_script_id: ts-voicingwrong-frame-1
+  id: px-skill-voicing-c-j-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - voicing:c/j
+  success_criterion: 浊音出声前喉咙是否振动
+  target: w0011
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-final-aq-eq-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:aq/eq
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-final-aq-eq-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:aq/eq
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-final-aq-eq-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:aq/eq
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-final-eq-aq-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:eq/aq
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-final-eq-aq-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:eq/aq
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-final-eq-aq-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:eq/aq
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0004
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-final-an-aon-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:an/aon
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0025
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-final-an-aon-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:an/aon
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0025
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-final-an-aon-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:an/aon
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0025
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-final-aon-an-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:aon/an
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0025
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-final-aon-an-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:aon/an
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0025
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-final-aon-an-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:aon/an
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0025
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-final-oe-uoe-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:oe/uoe
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0022
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-final-oe-uoe-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:oe/uoe
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0022
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-final-oe-uoe-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:oe/uoe
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0022
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-final-uoe-oe-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:uoe/oe
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0022
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-final-uoe-oe-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:uoe/oe
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0022
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-final-uoe-oe-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:uoe/oe
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0022
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-final-iu-ioe-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:iu/ioe
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0008
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-final-iu-ioe-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:iu/ioe
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0008
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-final-iu-ioe-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:iu/ioe
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0008
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 1
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-syllable-1
+  id: px-skill-final-ioe-iu-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:ioe/iu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0008
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 2
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-word-1
+  id: px-skill-final-ioe-iu-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:ioe/iu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0008
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneContourWrong
+  difficulty: 3
+  expected: contour matches the template variant
+  feedback_script_id: ts-tonecontourwrong-frame-1
+  id: px-skill-final-ioe-iu-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - final:ioe/iu
+  success_criterion: 最后一个字是否比第一个字低
+  target: w0008
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 1
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-syllable-1
+  id: px-skill-structure-syllable-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - structure:syllable
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 2
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-word-1
+  id: px-skill-structure-syllable-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - structure:syllable
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 3
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-frame-1
+  id: px-skill-structure-syllable-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - structure:syllable
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0001
+  transfer_task: null
+  variants: []
+- carrier: syllable
+  cue: Audio
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 1
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-syllable-1
+  id: px-skill-structure-compound-syllable
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - structure:compound
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: word
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 2
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-word-1
+  id: px-skill-structure-compound-word
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - structure:compound
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+- carrier: frame
+  cue: Hanzi
+  diagnosis_codes:
+  - ToneTimingWrong
+  difficulty: 3
+  expected: syllable durations match the model
+  feedback_script_id: ts-tonetimingwrong-frame-1
+  id: px-skill-structure-compound-frame
+  is_positive: false
+  layer: Pronunciation
+  model_audio: null
+  skill_ids:
+  - structure:compound
+  success_criterion: 前后两个字长度是否明显不同
+  target: w0071
+  transfer_task: null
+  variants: []
+schema_version: 1
