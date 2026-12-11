@@ -1,6 +1,7 @@
 //! Linux terminal workshop for the polylect trainer.
 
 pub mod fixture;
+pub mod flow;
 pub mod geometry;
 pub mod screen;
 
