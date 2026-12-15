@@ -24,15 +24,23 @@ use crate::cando::{
 };
 use crate::flow::Confidence;
 use crate::geometry::Curve;
+use crate::lesson::{Completion, LearningState};
 use crate::session::{
     is_failure, parse_content, parse_templates, retest_line, target_line, PracticeItem, Recorder,
     RecorderError, Recording, Session, SessionPhase, Thresholds, ToneTemplate,
 };
 
+const DEFAULT_LESSONS: &str = include_str!("../data/lessons.tsv");
+const DEFAULT_ACTIVITIES: &str = include_str!("../data/activities.tsv");
+
 /// Which view is on screen.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum View {
-    /// Pick one of the six scenarios.
+    /// Course-first entry: units, lessons and progress.
+    Course,
+    /// One opened lesson and its activity steps.
+    Lesson,
+    /// Pick one of the six scenarios (old single-character diagnostic).
     Picker,
     /// Practice one item.
     Practice,
@@ -60,6 +68,10 @@ pub struct App {
     pub recorder: Box<dyn Recorder>,
     /// can-do map.
     pub map: CanDoMap,
+    /// Learning-mode course state (in memory only).
+    pub learning: LearningState,
+    /// View to return to after closing the map.
+    pub map_return: View,
     /// Last recorder error, if any.
     pub error: Option<String>,
     /// Whether to quit.
@@ -67,11 +79,31 @@ pub struct App {
 }
 
 impl App {
-    /// Build the app from raw TSV text.
+    /// Build the app from raw TSV text with the embedded curriculum.
     #[must_use]
     pub fn new(
         content: &str,
         templates: &str,
+        scenarios: &[String],
+        recorder: Box<dyn Recorder>,
+    ) -> Self {
+        Self::with_curriculum(
+            content,
+            templates,
+            DEFAULT_LESSONS,
+            DEFAULT_ACTIVITIES,
+            scenarios,
+            recorder,
+        )
+    }
+
+    /// Build the app from explicit content and curriculum TSV text.
+    #[must_use]
+    pub fn with_curriculum(
+        content: &str,
+        templates: &str,
+        lessons: &str,
+        activities: &str,
         scenarios: &[String],
         recorder: Box<dyn Recorder>,
     ) -> Self {
@@ -84,11 +116,13 @@ impl App {
             templates,
             scenarios: scenarios.to_vec(),
             scenario: scenarios.first().cloned().unwrap_or_default(),
-            view: View::Picker,
+            view: View::Course,
             session: None,
             confidence: Confidence::Medium,
             recorder,
             map,
+            learning: LearningState::new(lessons, activities),
+            map_return: View::Course,
             error: None,
             quit: false,
         }
@@ -115,21 +149,81 @@ impl App {
         };
     }
 
+    /// Open a lesson by index and switch to the lesson view.
+    pub fn open_lesson(&mut self, index: usize) {
+        if self.learning.open_lesson(index) {
+            self.view = View::Lesson;
+        }
+    }
+
+    /// Open a lesson by id and switch to the lesson view.
+    pub fn open_lesson_by_id(&mut self, lesson_id: &str) -> bool {
+        if self.learning.open_lesson_by_id(lesson_id) {
+            self.view = View::Lesson;
+            true
+        } else {
+            false
+        }
+    }
+
+    fn toggle_map(&mut self) {
+        if self.view == View::Map {
+            self.view = self.map_return;
+        } else {
+            self.map_return = self.view;
+            self.view = View::Map;
+        }
+    }
+
     /// Handle one key.
     pub fn key(&mut self, key: char) {
         match key {
-            'q' | 'Q' => self.quit = true,
-            't' | 'T' => {
-                self.view = if self.view == View::Map {
-                    if self.session.is_some() {
-                        View::Practice
-                    } else {
-                        View::Picker
-                    }
-                } else {
-                    View::Map
-                };
+            'q' | 'Q' => {
+                self.quit = true;
+                return;
             }
+            't' | 'T' => {
+                self.toggle_map();
+                return;
+            }
+            'd' | 'D' => {
+                self.view = View::Picker;
+                return;
+            }
+            'b' | 'B' => {
+                self.view = View::Course;
+                return;
+            }
+            'c' | 'C' => {
+                self.cycle_confidence();
+                return;
+            }
+            _ => {}
+        }
+        match self.view {
+            View::Course => match key {
+                'j' | 'J' => self.learning.next_lesson(),
+                'k' | 'K' => self.learning.prev_lesson(),
+                'l' | 'L' | ' ' if self.learning.open_selected_lesson() => {
+                    self.view = View::Lesson;
+                }
+                _ => {}
+            },
+            View::Lesson => match key {
+                'n' | 'N' => self.learning.next_activity(),
+                'p' | 'P' => self.learning.prev_activity(),
+                's' | 'S' => {
+                    self.learning.complete_current();
+                }
+                'r' | 'R' => self.record_lesson(),
+                _ => {}
+            },
+            View::Picker | View::Practice | View::Map => self.legacy_key(key),
+        }
+    }
+
+    fn legacy_key(&mut self, key: char) {
+        match key {
             '1'..='6' => {
                 let index = key.to_digit(10).unwrap_or(1) as usize - 1;
                 if let Some(scenario) = self.scenarios.get(index).cloned() {
@@ -137,13 +231,24 @@ impl App {
                 }
             }
             'r' | 'R' => self.record(),
-            'c' | 'C' => self.cycle_confidence(),
             'n' | 'N' => {
                 if let Some(session) = &mut self.session {
                     session.advance();
                 }
             }
             _ => {}
+        }
+    }
+
+    fn record_lesson(&mut self) {
+        let recorded = self.learning.record_current(
+            &self.items,
+            &self.templates,
+            self.recorder.as_mut(),
+            self.confidence,
+        );
+        if recorded {
+            self.error = None;
         }
     }
 
@@ -237,10 +342,202 @@ impl App {
     /// Draw one frame.
     pub fn draw(&self, frame: &mut ratatui::Frame<'_>) {
         match self.view {
+            View::Course => self.draw_course(frame),
+            View::Lesson => self.draw_lesson(frame),
             View::Picker => self.draw_picker(frame),
             View::Practice => self.draw_practice(frame),
             View::Map => self.draw_map(frame),
         }
+    }
+
+    fn draw_course(&self, frame: &mut ratatui::Frame<'_>) {
+        use ratatui::style::{Modifier, Style};
+        use ratatui::text::{Line, Span};
+        use ratatui::widgets::{Block, Paragraph, Wrap};
+        let (overall_done, overall_total) = self.learning.overall_completion();
+        let mut lines = vec![
+            Line::from(Span::styled(
+                "polylect 学习模式 — 课程优先入口",
+                Style::default().add_modifier(Modifier::BOLD),
+            )),
+            Line::from(format!(
+                "总进度：{overall_done}/{overall_total} 活动 · j/k 选课 · l/Enter 打开 · d 单字诊断 · t 地图 · q 退出"
+            )),
+            Line::from("无真人音频提示：文本回退只完成理解/自检，听力目标保持待补，不冒充听力训练。"),
+            Line::from(""),
+        ];
+        let mut last_unit = String::new();
+        for (index, lesson) in self.learning.curriculum.lessons.iter().enumerate() {
+            if lesson.unit_id != last_unit {
+                lines.push(Line::from(Span::styled(
+                    format!("{}（{}）", lesson.unit_title, lesson.unit_id),
+                    Style::default().add_modifier(Modifier::BOLD),
+                )));
+                if !lesson.can_do.trim().is_empty() {
+                    lines.push(Line::from(format!("  can-do：{}", lesson.can_do)));
+                }
+                last_unit.clone_from(&lesson.unit_id);
+            }
+            let (done, total) = self.learning.lesson_completion(lesson);
+            let marker = if index == self.learning.selected_lesson {
+                "▶"
+            } else {
+                " "
+            };
+            let status = if total > 0 && done == total {
+                "[x]"
+            } else if done > 0 {
+                "[~]"
+            } else {
+                "[ ]"
+            };
+            lines.push(Line::from(format!(
+                "{} {} {} · {}/{} · 音频:{}",
+                marker, status, lesson.title, done, total, lesson.audio_summary
+            )));
+        }
+        lines.push(Line::from(""));
+        if let Some(lesson) = self.learning.selected_lesson() {
+            lines.push(Line::from(format!(
+                "当前课：{}（{}）",
+                lesson.title, lesson.id
+            )));
+            lines.push(Line::from(format!("目标：{}", lesson.objective)));
+            let activities = self.learning.curriculum.activities_for(&lesson.id);
+            if let Some(first) = activities.first() {
+                lines.push(Line::from(format!(
+                    "下一活动：{} · {} · 音频 {}",
+                    first.title, first.objective, first.audio_status
+                )));
+            }
+        }
+        lines.push(Line::from(""));
+        lines.push(Line::from(Span::styled(
+            "can-do 地图",
+            Style::default().add_modifier(Modifier::BOLD),
+        )));
+        let panel = self.panel();
+        for entry in &panel.map.entries {
+            lines.push(Line::from(format!(
+                "  {} {} [{}] {}",
+                entry.scenario,
+                entry.name,
+                entry.state().label(),
+                entry.can_do
+            )));
+        }
+        let paragraph = Paragraph::new(lines)
+            .block(Block::bordered().title(" 课程 "))
+            .wrap(Wrap { trim: true });
+        frame.render_widget(paragraph, frame.area());
+    }
+
+    #[allow(clippy::too_many_lines)]
+    fn draw_lesson(&self, frame: &mut ratatui::Frame<'_>) {
+        use ratatui::style::{Modifier, Style};
+        use ratatui::text::{Line, Span};
+        use ratatui::widgets::{Block, Paragraph, Wrap};
+        let Some(lesson) = self.learning.current_lesson() else {
+            let paragraph = Paragraph::new("没有打开的课；按 b 返回课程列表。")
+                .block(Block::bordered().title(" 学习模式 "));
+            frame.render_widget(paragraph, frame.area());
+            return;
+        };
+        let activities = self.learning.current_activities();
+        let (lesson_done, lesson_total) = self.learning.lesson_completion(lesson);
+        let (overall_done, overall_total) = self.learning.overall_completion();
+        let mut lines = vec![
+            Line::from(Span::styled(
+                format!("{} / {}", lesson.unit_title, lesson.title),
+                Style::default().add_modifier(Modifier::BOLD),
+            )),
+            Line::from(format!(
+                "进度：{lesson_done}/{lesson_total} 活动 · 总进度 {overall_done}/{overall_total} · 音频汇总 {}",
+                lesson.audio_summary
+            )),
+            Line::from(format!("课目标：{}", lesson.objective)),
+            Line::from(format!("can-do：{}", lesson.can_do)),
+            Line::from(""),
+        ];
+        if let Some(activity) = activities.get(self.learning.current_activity) {
+            lines.push(Line::from(Span::styled(
+                format!(
+                    "活动 {}/{} · {} / {} / {}",
+                    self.learning.current_activity + 1,
+                    activities.len(),
+                    activity.kind,
+                    activity.strand,
+                    activity.assessment_role
+                ),
+                Style::default().add_modifier(Modifier::BOLD),
+            )));
+            lines.push(Line::from(format!("标题：{}", activity.title)));
+            lines.push(Line::from(format!("目标：{}", activity.objective)));
+            lines.push(Line::from(format!("说明：{}", activity.instruction)));
+            lines.push(Line::from(format!("内容：{}", activity.content)));
+            let audio_line = match activity.audio_status.as_str() {
+                "missing" => {
+                    "音频：missing（无真人音频）— 文本回退；听力目标待补，不冒充听力训练".to_owned()
+                }
+                "synthetic_only" => {
+                    "音频：synthetic_only（无真人音频，只有合成声调哨）— 不是真人示范；听力目标待补"
+                        .to_owned()
+                }
+                other => format!("音频：{other}"),
+            };
+            lines.push(Line::from(audio_line));
+            if !activity.fallback.trim().is_empty() {
+                lines.push(Line::from(format!("回退：{}", activity.fallback)));
+            }
+            if activity.can_record() {
+                if activity.is_test_mode() {
+                    lines.push(Line::from(
+                        "测试态：首次尝试记 Test，不即时给过程反馈或重试；重试另记练习；NotEvaluable 不计失败",
+                    ));
+                } else {
+                    let target = activity.practice_target_id.as_deref().unwrap_or("");
+                    lines.push(Line::from(format!(
+                        "练习态录音：可选（不强制）· 目标 {target} · 复用现有诊断与反馈"
+                    )));
+                }
+            } else {
+                lines.push(Line::from(
+                    "本活动不录音：按 s 完成自检（不生成掌握度 Attempt）",
+                ));
+            }
+            let progress = self.learning.progress_for(&activity.id);
+            let completion = progress.map_or(Completion::NotStarted, |value| value.completion);
+            lines.push(Line::from(format!("本活动状态：{}", completion.label())));
+            if let Some(progress) = progress {
+                if let Some(attempt) = &progress.test_attempt {
+                    lines.push(Line::from(format!("首次 Test：{}", attempt.line)));
+                }
+                if progress.practice_attempts > 0 {
+                    lines.push(Line::from(format!(
+                        "练习尝试：{}（重试另记练习 {} · NotEvaluable {}）",
+                        progress.practice_attempts,
+                        progress.practice_retries,
+                        progress.not_evaluable
+                    )));
+                }
+            }
+        } else {
+            lines.push(Line::from("（本课没有活动）"));
+        }
+        if let Some(message) = &self.learning.last_message {
+            lines.push(Line::from(format!("提示：{message}")));
+        }
+        for feedback in &self.learning.last_feedback {
+            lines.push(Line::from(feedback.clone()));
+        }
+        lines.push(Line::from(""));
+        lines.push(Line::from(
+            "n 下一活动 · p 上一活动 · s 完成自检 · r 录音 · c 置信度 · b 返回课程 · t 地图 · q 退出",
+        ));
+        let paragraph = Paragraph::new(lines)
+            .block(Block::bordered().title(" 学习模式 "))
+            .wrap(Wrap { trim: true });
+        frame.render_widget(paragraph, frame.area());
     }
 
     fn draw_picker(&self, frame: &mut ratatui::Frame<'_>) {

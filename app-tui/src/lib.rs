@@ -5,6 +5,7 @@ pub mod cando;
 pub mod fixture;
 pub mod flow;
 pub mod geometry;
+pub mod lesson;
 pub mod mic;
 pub mod screen;
 pub mod session;

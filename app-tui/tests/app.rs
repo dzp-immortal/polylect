@@ -38,11 +38,23 @@ fn take(seconds: f64) -> Recording {
 }
 
 #[test]
-fn app_starts_on_the_picker() {
+fn app_starts_on_the_course_view() {
     let app = app();
-    assert_eq!(app.view, View::Picker);
+    assert_eq!(app.view, View::Course);
     assert_eq!(app.scenarios.len(), 6);
     assert!(app.session.is_none());
+    let text = app.render();
+    assert!(text.contains("polylect 学习模式"));
+    assert!(text.contains("声音地图与学习方式"));
+    assert!(text.contains("能点一杯饮料并确认价格"));
+    assert!(text.contains("无真人音频"));
+}
+
+#[test]
+fn app_diagnostic_entry_keeps_the_scenario_picker() {
+    let mut app = app();
+    app.key('d');
+    assert_eq!(app.view, View::Picker);
     let text = app.render();
     assert!(text.contains("polylect 工作坊"));
     assert!(text.contains("场景 1"));
@@ -52,6 +64,7 @@ fn app_starts_on_the_picker() {
 #[test]
 fn app_picks_a_scenario_and_shows_the_first_item() {
     let mut app = app();
+    app.key('d');
     app.key('1');
     assert_eq!(app.view, View::Practice);
     let session = app.session.as_ref().expect("session");
@@ -90,6 +103,7 @@ fn app_records_and_reports_a_refusal() {
             sample_rate: 16_000,
         }])),
     );
+    app.key('d');
     app.key('1');
     app.key('r');
     let session = app.session.as_ref().expect("session");
@@ -129,6 +143,7 @@ fn app_records_a_clean_take_into_a_verdict() {
             sample_rate: 16_000,
         }])),
     );
+    app.key('d');
     app.key('1');
     app.key('r');
     let text = app.render();
@@ -150,12 +165,19 @@ fn app_map_view_lists_the_six_scenarios() {
     }
     assert!(text.contains("可懂度面板"));
     app.key('t');
+    assert_eq!(app.view, View::Course);
+    app.key('d');
+    assert_eq!(app.view, View::Picker);
+    app.key('t');
+    assert_eq!(app.view, View::Map);
+    app.key('t');
     assert_eq!(app.view, View::Picker);
 }
 
 #[test]
 fn app_next_item_advances() {
     let mut app = app();
+    app.key('d');
     app.key('1');
     let before = app
         .session

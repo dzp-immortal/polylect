@@ -201,37 +201,39 @@ activities:
 - assessment_role: practice
   audio_requirement: optional
   audio_status: missing
-  content: 句子s0001：我要一杯果汁（ngu iau iq pe ku tseq，我想点一杯果汁）；练习px-skill-tone-YangRu-single-frame：目标
-    w0005 勿（veq，）；形式perception:tone:YinQu：阴去调型辨识（perception）；反馈脚本ts-tonecontourwrong-frame-1：确认「这次最后一个字是否比第一个字低做到了」；提示「像下楼梯一样，最后一级比第一级低」；行动「先听一个正确调型，再只改结尾」；文本回退：没有真人示范音：按罗马字和释义跟读；录音只作练习态诊断，不计测试分数，不把文本回退冒充听力训练。
+  content: 句子s0001：我要一杯果汁（ngu iau iq pe ku tseq，我想点一杯果汁）；练习px-notevaluable-frame-1：目标
+    w0102 師（sy，）；形式perception:tone:YinQu：阴去调型辨识（perception）；反馈脚本ts-notevaluable-frame-1：确认「这次环境噪声是否低于说话声，录音是否没有爆音做到了」；提示「先听环境，再开口」；行动「换到安静处，麦克风离嘴
+    10–15 厘米重录」；文本回退：没有真人示范音：按罗马字和释义跟读；录音只作练习态诊断，不计测试分数，不把文本回退冒充听力训练。
   fallback: 没有真人示范音：按罗马字和释义跟读；录音只作练习态诊断，不计测试分数，不把文本回退冒充听力训练。
-  feedback_script_id: ts-tonecontourwrong-frame-1
+  feedback_script_id: ts-notevaluable-frame-1
   id: act-sc0001-03-01
   instruction: 看罗马字和释义说一句场景话；允许提示，先完成再求准确。
   kind: guided_output
   lesson_id: les-sc0001-03
   materials:
   - sentence:s0001
-  - practice:px-skill-tone-YangRu-single-frame
+  - practice:px-notevaluable-frame-1
   - skill:perception:tone:YinQu
-  - script:ts-tonecontourwrong-frame-1
+  - script:ts-notevaluable-frame-1
   objective: 用点饮料场景的语块做半提示产出
   order: 1
-  practice_item_id: px-skill-tone-YangRu-single-frame
+  practice_item_id: px-notevaluable-frame-1
   recording: optional
   scenario_id: sc0001
   strand: meaning_output
-  success_criterion: 最后一个字是否比第一个字低
+  success_criterion: 噪声是否低于说话声且无爆音
   title: 带提示说出来
 - assessment_role: summative
   audio_requirement: required
   audio_status: missing
   content: 场景：点饮料（sc0001）；目标：能点一杯饮料并确认价格；回应分支turn-sc0001-01（opening）：侬要啥 / non iau
-    sa / 你要什么；回应分支turn-sc0001-02（new_response）：一杯四块 / iq pe sy khue / 一杯四块；练习px-skill-tone-YangRu-single-frame：目标
-    w0005 勿（veq，）；形式perception:tone:YinQu：阴去调型辨识（perception）；反馈脚本ts-tonecontourwrong-frame-1：确认「这次最后一个字是否比第一个字低做到了」；提示「像下楼梯一样，最后一级比第一级低」；行动「先听一个正确调型，再只改结尾」；练习循环：rehearsal：带示范排练，允许提示；formal：撤支架正式任务，换新回应；repair：对方追问或误解后完成修复；修复策略：request_repeat、confirm_price；评分表
+    sa / 你要什么；回应分支turn-sc0001-02（new_response）：一杯四块 / iq pe sy khue / 一杯四块；练习px-notevaluable-frame-1：目标
+    w0102 師（sy，）；形式perception:tone:YinQu：阴去调型辨识（perception）；反馈脚本ts-notevaluable-frame-1：确认「这次环境噪声是否低于说话声，录音是否没有爆音做到了」；提示「先听环境，再开口」；行动「换到安静处，麦克风离嘴
+    10–15 厘米重录」；练习循环：rehearsal：带示范排练，允许提示；formal：撤支架正式任务，换新回应；repair：对方追问或误解后完成修复；修复策略：request_repeat、confirm_price；评分表
     rb-drink-001：task_completion(0.4)、production_intelligibility(0.3)、fluency(0.2)、politeness(0.1)；文本回退：无真人音频：由真人/自评按
     rubric 执行角色任务；不冒充自动对话或听力训练。
   fallback: 无真人音频：由真人/自评按 rubric 执行角色任务；不冒充自动对话或听力训练。
-  feedback_script_id: ts-tonecontourwrong-frame-1
+  feedback_script_id: ts-notevaluable-frame-1
   id: act-sc0001-04-01
   instruction: 按排练→正式→修复完成角色任务；测试态先记录首次 Test，不即时提示或重试；重试另记练习。
   kind: scenario_task
@@ -240,12 +242,12 @@ activities:
   - scenario:sc0001
   - branch:turn-sc0001-01
   - branch:turn-sc0001-02
-  - practice:px-skill-tone-YangRu-single-frame
+  - practice:px-notevaluable-frame-1
   - skill:perception:tone:YinQu
-  - script:ts-tonecontourwrong-frame-1
+  - script:ts-notevaluable-frame-1
   objective: 完成能点一杯饮料并确认价格并在新回应后修复
   order: 1
-  practice_item_id: px-skill-tone-YangRu-single-frame
+  practice_item_id: px-notevaluable-frame-1
   recording: optional
   scenario_id: sc0001
   strand: meaning_output
@@ -255,8 +257,8 @@ activities:
   audio_requirement: optional
   audio_status: missing
   content: 场景：点饮料（sc0001）；目标：能点一杯饮料并确认价格；回应分支turn-sc0001-02（new_response）：一杯四块 / iq
-    pe sy khue / 一杯四块；句子s0004：勿要，谢谢侬（veq iau zia zia non，不用了，谢谢）；练习px-skill-tone-YangRu-single-frame：目标
-    w0005 勿（veq，）；形式perception:tone:YinQu：阴去调型辨识（perception）；练习循环：rehearsal：带示范排练，允许提示；formal：撤支架正式任务，换新回应；repair：对方追问或误解后完成修复；修复策略：request_repeat、confirm_price；评分表
+    pe sy khue / 一杯四块；句子s0004：勿要，谢谢侬（veq iau zia zia non，不用了，谢谢）；练习px-notevaluable-frame-1：目标
+    w0102 師（sy，）；形式perception:tone:YinQu：阴去调型辨识（perception）；练习循环：rehearsal：带示范排练，允许提示；formal：撤支架正式任务，换新回应；repair：对方追问或误解后完成修复；修复策略：request_repeat、confirm_price；评分表
     rb-drink-001：task_completion(0.4)、production_intelligibility(0.3)、fluency(0.2)、politeness(0.1)；迁移：换新回应/新载体，首次尝试记
     Test，不即时反馈或重试；文本回退：无真人音频：由真人/自评按 rubric 执行角色任务；不冒充自动对话或听力训练。
   fallback: 无真人音频：由真人/自评按 rubric 执行角色任务；不冒充自动对话或听力训练。
@@ -269,11 +271,11 @@ activities:
   - scenario:sc0001
   - branch:turn-sc0001-02
   - sentence:s0004
-  - practice:px-skill-tone-YangRu-single-frame
+  - practice:px-notevaluable-frame-1
   - skill:perception:tone:YinQu
   objective: 换新回应/新载体完成迁移检查
   order: 1
-  practice_item_id: px-skill-tone-YangRu-single-frame
+  practice_item_id: px-notevaluable-frame-1
   recording: optional
   scenario_id: sc0001
   strand: fluency

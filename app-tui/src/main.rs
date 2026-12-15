@@ -9,7 +9,8 @@
 //! SSH, in CI and in a pipe. The interactive mode needs a microphone.
 //!
 //! Practice content is compiled in, so a copied binary runs from any
-//! directory; `--content` and `--templates` override it.
+//! directory; `--content`, `--templates`, `--lessons` and `--activities`
+//! override it.
 
 use std::path::PathBuf;
 use std::process::ExitCode;
@@ -25,12 +26,16 @@ use app_tui::render_fixture;
 /// is allowed (HC-8).
 const CONTENT: &str = include_str!("../data/content.tsv");
 const TEMPLATES: &str = include_str!("../data/tone_templates.tsv");
+const LESSONS: &str = include_str!("../data/lessons.tsv");
+const ACTIVITIES: &str = include_str!("../data/activities.tsv");
 const SCENARIOS: [&str; 6] = ["sc0001", "sc0002", "sc0003", "sc0004", "sc0005", "sc0006"];
 
 struct Options {
     fixture: Option<PathBuf>,
     content: Option<PathBuf>,
     templates: Option<PathBuf>,
+    lessons: Option<PathBuf>,
+    activities: Option<PathBuf>,
 }
 
 fn parse_args() -> Result<Options, ExitCode> {
@@ -38,6 +43,8 @@ fn parse_args() -> Result<Options, ExitCode> {
         fixture: None,
         content: None,
         templates: None,
+        lessons: None,
+        activities: None,
     };
     let mut args = std::env::args().skip(1);
     while let Some(arg) = args.next() {
@@ -63,13 +70,31 @@ fn parse_args() -> Result<Options, ExitCode> {
                 };
                 options.templates = Some(PathBuf::from(path));
             }
+            "--lessons" => {
+                let Some(path) = args.next() else {
+                    eprintln!("--lessons needs a path");
+                    return Err(ExitCode::FAILURE);
+                };
+                options.lessons = Some(PathBuf::from(path));
+            }
+            "--activities" => {
+                let Some(path) = args.next() else {
+                    eprintln!("--activities needs a path");
+                    return Err(ExitCode::FAILURE);
+                };
+                options.activities = Some(PathBuf::from(path));
+            }
             "--help" | "-h" => {
                 println!("usage: polylect-tui [--fixture <session.json>]");
-                println!("       polylect-tui [--content <path>] [--templates <path>]");
-                println!("  --fixture    render one fixture to 160x96 text and exit");
-                println!("  --content    override the embedded practice content");
-                println!("  --templates  override the embedded tone templates");
-                println!("  no args      start the interactive workshop");
+                println!(
+                    "       polylect-tui [--content <path>] [--templates <path>] [--lessons <path>] [--activities <path>]"
+                );
+                println!("  --fixture     render one fixture to 160x96 text and exit");
+                println!("  --content     override the embedded practice content");
+                println!("  --templates   override the embedded tone templates");
+                println!("  --lessons     override the embedded curriculum lessons");
+                println!("  --activities  override the embedded curriculum activities");
+                println!("  no args       start the interactive workshop");
                 return Err(ExitCode::SUCCESS);
             }
             other => {
@@ -89,7 +114,12 @@ fn main() -> ExitCode {
     if let Some(path) = options.fixture {
         return fixture_mode(&path);
     }
-    interactive_mode(options.content.as_deref(), options.templates.as_deref())
+    interactive_mode(
+        options.content.as_deref(),
+        options.templates.as_deref(),
+        options.lessons.as_deref(),
+        options.activities.as_deref(),
+    )
 }
 
 fn read_or_embedded(path: Option<&std::path::Path>, embedded: &'static str) -> String {
@@ -127,6 +157,8 @@ fn fixture_mode(path: &PathBuf) -> ExitCode {
 fn interactive_mode(
     content_path: Option<&std::path::Path>,
     templates_path: Option<&std::path::Path>,
+    lessons_path: Option<&std::path::Path>,
+    activities_path: Option<&std::path::Path>,
 ) -> ExitCode {
     let content = read_or_embedded(content_path, CONTENT);
     if content.is_empty() {
@@ -136,10 +168,20 @@ fn interactive_mode(
     if templates.is_empty() {
         return ExitCode::FAILURE;
     }
+    let lessons = read_or_embedded(lessons_path, LESSONS);
+    if lessons.is_empty() {
+        return ExitCode::FAILURE;
+    }
+    let activities = read_or_embedded(activities_path, ACTIVITIES);
+    if activities.is_empty() {
+        return ExitCode::FAILURE;
+    }
     let scenarios: Vec<String> = SCENARIOS.iter().map(|id| (*id).to_owned()).collect();
-    let mut app = App::new(
+    let mut app = App::with_curriculum(
         &content,
         &templates,
+        &lessons,
+        &activities,
         &scenarios,
         Box::new(Microphone::new()),
     );

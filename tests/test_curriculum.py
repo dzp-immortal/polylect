@@ -456,6 +456,20 @@ class LearningTsvExportTest(unittest.TestCase):
             curriculum.activities_text(self.document, self.pack),
         )
 
+    def test_learning_tsv_export_targets_are_shipped_content_items(self) -> None:
+        content = Path(__file__).resolve().parents[1] / "app-tui" / "data" / "content.tsv"
+        shipped = {
+            line.split("\t")[0]
+            for line in content.read_text(encoding="utf-8").splitlines()[1:]
+            if line
+        }
+        columns = curriculum.ACTIVITIES_HEADER.split("\t")
+        for line in self.activities.splitlines()[1:]:
+            record = dict(zip(columns, line.split("\t"), strict=True))
+            target = record["practice_target_id"]
+            if target:
+                self.assertIn(target, shipped, record["activity_id"])
+
 
 if __name__ == "__main__":
     unittest.main()

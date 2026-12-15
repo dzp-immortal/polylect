@@ -301,6 +301,17 @@ class PackData:
                 words.update(str(item) for item in sentence.get("items") or [])
         return words
 
+    def content_words(self) -> set[str]:
+        """Word ids the TUI/Android practice TSV ships (scenario words)."""
+        shipped: set[str] = set()
+        for entry in self.lexicon:
+            scenario = (entry.get("scenarios") or [""])[0]
+            if not scenario:
+                continue
+            for word_id in entry.get("items") or []:
+                shipped.add(str(word_id))
+        return shipped
+
     def skills_for_scenario(self, scenario: dict[str, Any]) -> list[str]:
         counts: Counter[str] = Counter()
         for word_id in sorted(self.words_for_scenario(scenario)):
@@ -377,18 +388,28 @@ class PackData:
         self, scenario: dict[str, Any], skills: Sequence[str]
     ) -> str:
         words = self.words_for_scenario(scenario)
-        candidates = [item for item in self.practice if str(item.get("target")) in words]
+        shipped = self.content_words()
+        candidates = [
+            item
+            for item in self.practice
+            if str(item.get("target")) in words and str(item.get("target")) in shipped
+        ]
         if not candidates:
             for skill_id in skills:
-                candidates = [
+                matches = [
                     item
                     for item in self.practice
                     if skill_id in (item.get("skill_ids") or [])
                 ]
+                candidates = [
+                    item for item in matches if str(item.get("target")) in shipped
+                ] or matches
                 if candidates:
                     break
         if not candidates:
-            candidates = list(self.practice)
+            candidates = [
+                item for item in self.practice if str(item.get("target")) in shipped
+            ] or list(self.practice)
         ordered = sorted(
             candidates,
             key=lambda item: (
