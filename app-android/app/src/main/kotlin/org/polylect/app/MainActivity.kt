@@ -97,9 +97,12 @@ fun PracticeApp(
             try {
                 val expected = PackTuning.expectedSeconds(currentItem.tone)
                 val maxSeconds = maxOf(expected * 2.0, 1.0)
+                // Keep the raw take: the gate estimates SNR from the
+                // quietest decile, so trimming away the surrounding silence
+                // makes speech look like background noise (false LowSnr).
                 val take =
                     withContext(Dispatchers.Default) {
-                        trimSilence(recorder.record(maxSeconds))
+                        recorder.record(maxSeconds)
                     }
                 when (val gate = withContext(Dispatchers.Default) { client.gate(take, expected) }) {
                     is FfiGate.Refused -> refusal = gate.refusal.line

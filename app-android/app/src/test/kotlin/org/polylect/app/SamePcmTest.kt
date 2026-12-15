@@ -142,6 +142,23 @@ class SamePcmTest {
     }
 
     @Test
+    fun trimming_silence_before_the_gate_causes_false_low_snr() {
+        if (library == null) {
+            println("skipping native replay: POLYLECT_ENGINE_LIB is not set")
+            return
+        }
+        System.setProperty("uniffi.component.engine_ffi.libraryOverride", library)
+        val client = AnalysisClient()
+        val row = FixtureRow.parse(fixtureText()).first { it.expected == "Duration" && it.refused }
+        val expected = PackTuning.expectedSeconds(row.tone)
+        val raw = client.gate(row.pcm, expected) as FfiGate.Refused
+        assertEquals("duration", raw.refusal.reason)
+        val trimmed = trimSilence(row.pcm)
+        val trimmedGate = client.gate(trimmed, expected) as FfiGate.Refused
+        assertEquals("low_snr", trimmedGate.refusal.reason)
+    }
+
+    @Test
     fun register_needs_a_calibration() {
         if (library == null) {
             println("skipping native replay: POLYLECT_ENGINE_LIB is not set")
