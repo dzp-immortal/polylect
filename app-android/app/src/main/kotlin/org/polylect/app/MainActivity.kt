@@ -4,6 +4,7 @@ import android.Manifest
 import android.content.pm.PackageManager
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.material3.MaterialTheme
@@ -13,6 +14,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalContext
 import androidx.core.content.ContextCompat
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -22,16 +24,8 @@ import uniffi.engine_ffi.FfiGate
 
 /** The single activity; no navigation stack and no network (PR21). */
 class MainActivity : ComponentActivity() {
-    private val requestMicrophone =
-        registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        if (ContextCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO) !=
-            PackageManager.PERMISSION_GRANTED
-        ) {
-            requestMicrophone.launch(Manifest.permission.RECORD_AUDIO)
-        }
         val items = ContentLoader.loadItems(this)
         val templates = ContentLoader.loadTemplates(this)
         val recorder: Recorder = MicrophoneRecorder()
@@ -56,6 +50,8 @@ fun PracticeApp(
     var refusal by remember { mutableStateOf<String?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
     var calibration by remember { mutableStateOf<FfiCalibration?>(null) }
+    var pendingRecord by remember { mutableStateOf(false) }
+    val context = LocalContext.current
     val scope = rememberCoroutineScope()
     // The app's own content version, embedded at build time, must match
     // what the engine reports; a mismatch is a packaging bug.
@@ -83,6 +79,63 @@ fun PracticeApp(
             canDo = SCENARIOS.associate { (id, _) -> id to "可开始" },
         )
 
+    val startRecording: () -> Unit = {
+        scope.launch {
+            outcome = null
+            refusal = null
+            error = null
+            val currentItem = item
+            if (currentItem == null) {
+                error = "这个场景没有可练习的条目"
+                return@launch
+            }
+            val template = ToneTemplate.find(templates, currentItem.template)
+            if (template == null) {
+                error = "找不到调型模板：${currentItem.template}"
+                return@launch
+            }
+            try {
+                val expected = PackTuning.expectedSeconds(currentItem.tone)
+                val maxSeconds = maxOf(expected * 2.0, 1.0)
+                val take =
+                    withContext(Dispatchers.Default) {
+                        trimSilence(recorder.record(maxSeconds))
+                    }
+                when (val gate = withContext(Dispatchers.Default) { client.gate(take, expected) }) {
+                    is FfiGate.Refused -> refusal = gate.refusal.line
+                    is FfiGate.Evaluable -> {
+                        if (calibration == null) {
+                            calibration =
+                                runCatching { withContext(Dispatchers.Default) { client.calibrate(take) } }
+                                    .getOrNull()
+                        }
+                        outcome =
+                            withContext(Dispatchers.Default) {
+                                client.analyse(take, currentItem, template, calibration)
+                            }
+                    }
+                }
+            } catch (failure: RecorderError) {
+                error = failure.reason
+            } catch (failure: Exception) {
+                error = "分析失败：" + (failure.message ?: failure.javaClass.simpleName)
+            }
+        }
+    }
+    val permissionRequest =
+        rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+            if (granted) {
+                error = null
+                if (pendingRecord) {
+                    pendingRecord = false
+                    startRecording()
+                }
+            } else {
+                pendingRecord = false
+                error = "需要麦克风权限：请在系统设置里允许 Polylect 使用麦克风"
+            }
+        }
+
     PracticeScreen(
         state = state,
         onScenario = { id ->
@@ -93,6 +146,14 @@ fun PracticeApp(
             error = null
             calibration = null
         },
+        onPrevious = {
+            if (scenarioItems.isNotEmpty()) {
+                itemIndex = (itemIndex - 1 + scenarioItems.size) % scenarioItems.size
+            }
+            outcome = null
+            refusal = null
+            error = null
+        },
         onNext = {
             if (scenarioItems.isNotEmpty()) {
                 itemIndex = (itemIndex + 1) % scenarioItems.size
@@ -102,44 +163,15 @@ fun PracticeApp(
             error = null
         },
         onRecord = {
-            scope.launch {
-                outcome = null
-                refusal = null
-                error = null
-                val currentItem = item
-                if (currentItem == null) {
-                    error = "这个场景没有可练习的条目"
-                    return@launch
-                }
-                val template = ToneTemplate.find(templates, currentItem.template)
-                if (template == null) {
-                    error = "找不到调型模板：${currentItem.template}"
-                    return@launch
-                }
-                try {
-                    val expected = PackTuning.expectedSeconds(currentItem.tone)
-                    val maxSeconds = maxOf(expected * 2.0, 1.0)
-                    val take =
-                        withContext(Dispatchers.Default) {
-                            trimSilence(recorder.record(maxSeconds))
-                        }
-                    when (val gate = withContext(Dispatchers.Default) { client.gate(take, expected) }) {
-                        is FfiGate.Refused -> refusal = gate.refusal.line
-                        is FfiGate.Evaluable -> {
-                            if (calibration == null) {
-                                calibration =
-                                    runCatching { withContext(Dispatchers.Default) { client.calibrate(take) } }
-                                        .getOrNull()
-                            }
-                            outcome =
-                                withContext(Dispatchers.Default) {
-                                    client.analyse(take, currentItem, template, calibration)
-                                }
-                        }
-                    }
-                } catch (failure: RecorderError) {
-                    error = failure.reason
-                }
+            val granted =
+                ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) ==
+                    PackageManager.PERMISSION_GRANTED
+            if (!granted) {
+                pendingRecord = true
+                error = "请允许 Polylect 使用麦克风"
+                permissionRequest.launch(Manifest.permission.RECORD_AUDIO)
+            } else {
+                startRecording()
             }
         },
     )

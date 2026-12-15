@@ -67,6 +67,16 @@ class SamePcmTest {
     }
 
     @Test
+    fun recorder_prefers_the_documented_config_and_has_fallbacks() {
+        val configs = RecordConfigs.candidates()
+        assertEquals(AudioConfig.AUDIO_SOURCE, configs.first().source)
+        assertEquals(48_000, configs.first().sampleRate)
+        assertTrue(configs.any { it.source == 1 && it.sampleRate == 48_000 })
+        assertTrue(configs.any { it.sampleRate == 44_100 })
+        assertTrue(configs.any { it.sampleRate == 16_000 })
+    }
+
+    @Test
     fun pcm16_round_trips() {
         val samples = doubleArrayOf(0.0, 0.5, -0.5, 0.999)
         val bytes = ByteArray(samples.size * 2)

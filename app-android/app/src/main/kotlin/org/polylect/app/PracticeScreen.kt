@@ -93,6 +93,7 @@ fun nextAction(outcome: TakeOutcome): String =
 fun PracticeScreen(
     state: PracticeState,
     onScenario: (String) -> Unit,
+    onPrevious: () -> Unit,
     onNext: () -> Unit,
     onRecord: () -> Unit,
 ) {
@@ -141,15 +142,21 @@ fun PracticeScreen(
                     }
                 }
             }
+            Button(
+                onClick = onRecord,
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Text("录一条")
+            }
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
-                Button(
-                    onClick = onRecord,
+                OutlinedButton(
+                    onClick = onPrevious,
                     modifier = Modifier.weight(1f),
                 ) {
-                    Text("录一条")
+                    Text("上一条")
                 }
                 OutlinedButton(
                     onClick = onNext,
