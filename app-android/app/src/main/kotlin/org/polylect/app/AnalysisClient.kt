@@ -9,7 +9,7 @@ import uniffi.engine_ffi.FfiTemplate
 import uniffi.engine_ffi.FfiTone
 import uniffi.engine_ffi.FfiVerdict
 import uniffi.engine_ffi.calibrate
-import uniffi.engine_ffi.contentVersion
+import uniffi.engine_ffi.contentVersion as engineContentVersion
 import uniffi.engine_ffi.gate
 import uniffi.engine_ffi.measure
 import uniffi.engine_ffi.verdict
@@ -44,7 +44,7 @@ data class TakeOutcome(
  */
 class AnalysisClient {
     /** Content version the app must show with every attempt (PR21). */
-    fun contentVersion(): String = contentVersion()
+    fun contentVersion(): String = engineContentVersion()
 
     /** Calibrate a speaker from one clean take. */
     fun calibrate(take: Pcm16Take): FfiCalibration =

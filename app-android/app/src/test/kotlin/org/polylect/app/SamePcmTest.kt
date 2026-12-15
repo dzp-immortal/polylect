@@ -79,11 +79,12 @@ class SamePcmTest {
             return
         }
         System.setProperty("uniffi.component.engine_ffi.libraryOverride", library)
+        val client = AnalysisClient()
+        assertEquals("0.0.1", client.contentVersion())
         assertEquals("0.0.1", contentVersion())
         assertEquals(7, diagnosisCodes().size)
 
         val rows = FixtureRow.parse(fixtureText())
-        val client = AnalysisClient()
         val calibration = client.calibrate(rows.first().pcm)
 
         for (row in rows) {
