@@ -29,8 +29,12 @@ FIXTURE = ROOT / "engine" / "tests" / "fixtures" / "takes.tsv"
 ASSET = APP / "src" / "main" / "assets" / "takes.tsv"
 CONTENT = APP / "src" / "main" / "assets" / "content.tsv"
 TEMPLATES = APP / "src" / "main" / "assets" / "tone_templates.tsv"
+LESSONS = APP / "src" / "main" / "assets" / "lessons.tsv"
+ACTIVITIES = APP / "src" / "main" / "assets" / "activities.tsv"
 TUI_CONTENT = ROOT / "app-tui" / "data" / "content.tsv"
 TUI_TEMPLATES = ROOT / "app-tui" / "data" / "tone_templates.tsv"
+TUI_LESSONS = ROOT / "app-tui" / "data" / "lessons.tsv"
+TUI_ACTIVITIES = ROOT / "app-tui" / "data" / "activities.tsv"
 FASTLANE = ANDROID / "fastlane" / "metadata" / "android" / "en-US" / "full_description.txt"
 
 EXPECTED = {
@@ -164,6 +168,8 @@ def check_content(errors: list[str]) -> None:
     for asset, source, label in (
         (CONTENT, TUI_CONTENT, "content.tsv"),
         (TEMPLATES, TUI_TEMPLATES, "tone_templates.tsv"),
+        (LESSONS, TUI_LESSONS, "lessons.tsv"),
+        (ACTIVITIES, TUI_ACTIVITIES, "activities.tsv"),
     ):
         if not source.is_file():
             errors.append(f"missing app-tui/data/{label}")

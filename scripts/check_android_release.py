@@ -41,6 +41,8 @@ CARGO_LOCK = ROOT / "Cargo.lock"
 FIXTURE = ROOT / "engine" / "tests" / "fixtures" / "takes.tsv"
 CONTENT = ROOT / "app-tui" / "data" / "content.tsv"
 TEMPLATES = ROOT / "app-tui" / "data" / "tone_templates.tsv"
+LESSONS = ROOT / "app-tui" / "data" / "lessons.tsv"
+ACTIVITIES = ROOT / "app-tui" / "data" / "activities.tsv"
 LIB = "libengine_ffi.so"
 ABIS = ("arm64-v8a", "x86_64")
 
@@ -110,6 +112,8 @@ def check_apk(errors: list[str], apk: Path) -> None:
             ("assets/takes.tsv", FIXTURE),
             ("assets/content.tsv", CONTENT),
             ("assets/tone_templates.tsv", TEMPLATES),
+            ("assets/lessons.tsv", LESSONS),
+            ("assets/activities.tsv", ACTIVITIES),
         ):
             if asset_name not in names:
                 errors.append(f"APK is missing {asset_name}")

@@ -99,6 +99,8 @@ jobs:
               "app-android/app/src/main/assets/takes.tsv",
               "app-android/app/src/main/assets/content.tsv",
               "app-android/app/src/main/assets/tone_templates.tsv",
+              "app-android/app/src/main/assets/lessons.tsv",
+              "app-android/app/src/main/assets/activities.tsv",
               "app-android/app/src/main/kotlin/org/polylect/app/AudioConfig.kt",
               "app-android/app/src/main/kotlin/org/polylect/app/MainActivity.kt",
               "app-android/build.gradle.kts",
@@ -108,6 +110,8 @@ jobs:
               "packaging/arch/PKGBUILD",
               "app-tui/data/content.tsv",
               "app-tui/data/tone_templates.tsv",
+              "app-tui/data/lessons.tsv",
+              "app-tui/data/activities.tsv",
               "app-tui/src/main.rs",
               "engine/Cargo.toml",
               "engine/ffi/Cargo.toml",
@@ -115,6 +119,8 @@ jobs:
               "engine/src/lib.rs",
               "engine/tests/fixtures/takes.tsv",
               "engine/tests/fixtures/tone_templates.tsv",
+              "packs/shanghainese/data/curriculum.yaml",
+              "packs/shanghainese/data/schema/curriculum.yaml",
               "pyproject.toml",
               "tests/fixtures/session.json",
           }
@@ -162,6 +168,8 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: TUI content is current
         run: python3 scripts/tui_content.py --check
+      - name: Curriculum view is current
+        run: python3 scripts/curriculum.py --check
       - name: Evaluation splits are current
         run: python3 scripts/eval_sets.py --check
       - name: Android packaging contract

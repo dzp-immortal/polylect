@@ -16,8 +16,12 @@ FIXTURE = ROOT / "engine" / "tests" / "fixtures" / "takes.tsv"
 ASSET = APP / "src" / "main" / "assets" / "takes.tsv"
 CONTENT = APP / "src" / "main" / "assets" / "content.tsv"
 TEMPLATES = APP / "src" / "main" / "assets" / "tone_templates.tsv"
+LESSONS = APP / "src" / "main" / "assets" / "lessons.tsv"
+ACTIVITIES = APP / "src" / "main" / "assets" / "activities.tsv"
 TUI_CONTENT = ROOT / "app-tui" / "data" / "content.tsv"
 TUI_TEMPLATES = ROOT / "app-tui" / "data" / "tone_templates.tsv"
+TUI_LESSONS = ROOT / "app-tui" / "data" / "lessons.tsv"
+TUI_ACTIVITIES = ROOT / "app-tui" / "data" / "activities.tsv"
 CONTENT_COLUMNS = 9
 
 
@@ -83,6 +87,10 @@ class ContentTest(unittest.TestCase):
     def test_practice_content_matches_the_tui(self) -> None:
         self.assertEqual(read(TUI_CONTENT), read(CONTENT))
         self.assertEqual(read(TUI_TEMPLATES), read(TEMPLATES))
+
+    def test_learning_content_matches_the_tui(self) -> None:
+        self.assertEqual(read(TUI_LESSONS), read(LESSONS))
+        self.assertEqual(read(TUI_ACTIVITIES), read(ACTIVITIES))
 
     def test_practice_content_is_real_scenario_items(self) -> None:
         rows = [

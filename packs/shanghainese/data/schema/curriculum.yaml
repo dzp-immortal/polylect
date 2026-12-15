@@ -1,0 +1,133 @@
+# 课程视图 schema —— 格式版本 1
+#
+# 用途：定义 `data/curriculum.yaml` 的课程层结构。课程层是现有
+# `scenarios.yaml`、`sentences.yaml`、`skills.yaml`、`lexicon.yaml`、
+# `practice-bank.yaml`、`teaching-scripts.yaml`、`contrasts.yaml`、
+# `audio-manifest.yaml` 与 `rubrics.yaml` 之上的视图，不复制事实源。
+#
+# 本文件不是内容，是结构说明；`scripts/curriculum.py` 不读它，
+# `tests/test_curriculum.py` 用它核对生成器的字段与枚举没有漂移。
+
+schema_version: 1
+
+root_fields:
+  - schema_version
+  - generated_by
+  - scope
+  - principles
+  - units
+  - lessons
+  - activities
+  - coverage_matrix
+  - assessment_blueprint
+
+unit_fields:
+  - id
+  - title
+  - scenario_id
+  - can_do
+
+lesson_fields:
+  - id
+  - unit_id
+  - order
+  - title
+  - objective
+
+activity_fields:
+  - id
+  - lesson_id
+  - order
+  - kind
+  - strand
+  - objective
+  - title
+  - instruction
+  - content
+  - materials
+  - success_criterion
+  - feedback_script_id
+  - assessment_role
+  - recording
+  - audio_requirement
+  - audio_status
+  - fallback
+  - practice_item_id
+  - scenario_id
+
+kind:
+  - explain
+  - input
+  - comprehension
+  - focus_form
+  - discrimination
+  - guided_output
+  - scenario_task
+  - transfer
+  - review
+
+strand:
+  - meaning_input
+  - meaning_output
+  - language_focus
+  - fluency
+
+assessment_role:
+  - practice
+  - formative
+  - summative
+  - placement
+
+recording:
+  - none
+  - optional
+  - required
+
+audio_requirement:
+  - none
+  - optional
+  - required
+
+audio_status:
+  - missing
+  - synthetic_only
+  - partial
+  - available
+
+material_kinds:
+  - scenario
+  - question
+  - branch
+  - sentence
+  - skill
+  - practice
+  - script
+  - contrast
+  - audio
+  - baseline
+
+coverage_dimensions:
+  - function
+  - phonology
+  - lexicon
+  - construction
+  - listening_speaking
+  - pragmatics
+  - strategies
+  - assessment_review
+
+# 结构规则（构建期校验，任何一项失败即构建失败）：
+#
+# [ ] units 恰好包含 1 个 Orientation 与每个 ScenarioId 对应的场景单元
+# [ ] Orientation 恰好 1 节课；每个场景单元恰好 5 节课，order 连续
+# [ ] 每节课至少 1 个活动；每个活动有 activity_fields 的全部字段
+# [ ] kind/strand/assessment_role/recording/audio_requirement/audio_status 在枚举内
+# [ ] materials 的每一项都是 kind:id 且能在现有 pack 数据中解析
+# [ ] feedback_script_id 与 practice_item_id 非空时必须可解析
+# [ ] practice_item_id 是 PracticeItemId（px-...），不是 ItemId（w0001）
+# [ ] content 是生成器从 materials 解析后渲染的派生显示文本，不是第二事实源
+# [ ] audio_status 由 audio-manifest.yaml 推导；无音频时 fallback 非空
+# [ ] recording 只出现在 guided_output/scenario_task/transfer，且不全课强制
+# [ ] 每个场景单元四股齐全；覆盖矩阵八维有内容或显式 gaps
+# [ ] coverage_matrix 与 assessment_blueprint 中的 ID 全部可解析
+# [ ] lessons.tsv / activities.tsv 双端字节一致、含 objective 与 practice_target_id
