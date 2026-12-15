@@ -32,34 +32,26 @@ class MainActivity : ComponentActivity() {
         ) {
             requestMicrophone.launch(Manifest.permission.RECORD_AUDIO)
         }
-        val rows = FixtureLoader.load(this)
+        val items = ContentLoader.loadItems(this)
+        val templates = ContentLoader.loadTemplates(this)
         val recorder: Recorder = MicrophoneRecorder()
         setContent {
             MaterialTheme {
-                PracticeApp(rows, recorder, AnalysisClient())
+                PracticeApp(items, templates, recorder, AnalysisClient())
             }
         }
     }
 }
 
-/** Load the fixture assets shipped with the app. */
-object FixtureLoader {
-    fun load(context: android.content.Context): List<FixtureRow> {
-        val text =
-            context.assets.open("takes.tsv").bufferedReader().use { reader ->
-                reader.readText()
-            }
-        return FixtureRow.parse(text)
-    }
-}
-
 @Composable
 fun PracticeApp(
-    rows: List<FixtureRow>,
+    items: List<PracticeItem>,
+    templates: List<ToneTemplate>,
     recorder: Recorder,
     client: AnalysisClient,
 ) {
-    var row by remember { mutableStateOf(rows.firstOrNull()) }
+    var scenarioId by remember { mutableStateOf(SCENARIOS.first().first) }
+    var itemIndex by remember { mutableStateOf(0) }
     var outcome by remember { mutableStateOf<TakeOutcome?>(null) }
     var refusal by remember { mutableStateOf<String?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
@@ -71,9 +63,18 @@ fun PracticeApp(
     val engine = remember { client.contentVersion() }
     val version = if (embedded == engine) embedded else "$embedded (engine $engine)"
 
+    val scenarioName = SCENARIOS.firstOrNull { it.first == scenarioId }?.second ?: scenarioId
+    val scenarioItems = remember(items, scenarioId) { PracticeItem.inScenario(items, scenarioId) }
+    val item = if (scenarioItems.isEmpty()) null else scenarioItems[itemIndex % scenarioItems.size]
+    val position = if (item == null) 0 else (itemIndex % scenarioItems.size) + 1
+
     val state =
         PracticeState(
-            row = row,
+            item = item,
+            scenarioId = scenarioId,
+            scenarioName = scenarioName,
+            position = position,
+            total = scenarioItems.size,
             outcome = outcome,
             refusal = refusal,
             error = error,
@@ -85,8 +86,17 @@ fun PracticeApp(
     PracticeScreen(
         state = state,
         onScenario = { id ->
-            val order = SCENARIOS.indexOfFirst { (scenarioId, _) -> scenarioId == id }
-            row = rows.getOrNull(order % rows.size.coerceAtLeast(1)) ?: rows.firstOrNull()
+            scenarioId = id
+            itemIndex = 0
+            outcome = null
+            refusal = null
+            error = null
+            calibration = null
+        },
+        onNext = {
+            if (scenarioItems.isNotEmpty()) {
+                itemIndex = (itemIndex + 1) % scenarioItems.size
+            }
             outcome = null
             refusal = null
             error = null
@@ -96,29 +106,35 @@ fun PracticeApp(
                 outcome = null
                 refusal = null
                 error = null
+                val currentItem = item
+                if (currentItem == null) {
+                    error = "这个场景没有可练习的条目"
+                    return@launch
+                }
+                val template = ToneTemplate.find(templates, currentItem.template)
+                if (template == null) {
+                    error = "找不到调型模板：${currentItem.template}"
+                    return@launch
+                }
                 try {
+                    val expected = PackTuning.expectedSeconds(currentItem.tone)
+                    val maxSeconds = maxOf(expected * 2.0, 1.0)
                     val take =
                         withContext(Dispatchers.Default) {
-                            trimSilence(recorder.record(AudioConfig.MAX_SECONDS.toDouble()))
+                            trimSilence(recorder.record(maxSeconds))
                         }
-                    val expected = row?.let { PackTuning.expectedSeconds(it.tone) } ?: 1.0
                     when (val gate = withContext(Dispatchers.Default) { client.gate(take, expected) }) {
                         is FfiGate.Refused -> refusal = gate.refusal.line
                         is FfiGate.Evaluable -> {
-                            val current = row
-                            if (current == null) {
-                                error = "没有可练习的条目"
-                            } else {
-                                if (calibration == null) {
-                                    calibration =
-                                        runCatching { withContext(Dispatchers.Default) { client.calibrate(take) } }
-                                            .getOrNull()
-                                }
-                                outcome =
-                                    withContext(Dispatchers.Default) {
-                                        client.analyse(take, current, calibration)
-                                    }
+                            if (calibration == null) {
+                                calibration =
+                                    runCatching { withContext(Dispatchers.Default) { client.calibrate(take) } }
+                                        .getOrNull()
                             }
+                            outcome =
+                                withContext(Dispatchers.Default) {
+                                    client.analyse(take, currentItem, template, calibration)
+                                }
                         }
                     }
                 } catch (failure: RecorderError) {

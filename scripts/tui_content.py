@@ -1,15 +1,17 @@
-"""Export the practice content the TUI consumes (T25c prep).
+"""Export the practice content the TUI and Android app consume.
 
-`app-tui` is GPL-3.0 app code; it may embed GPL content. To keep the
-app free of a YAML parser, the scripts export the generated YAML into
-two plain TSV files:
+Both apps are GPL-3.0 app code; they may embed GPL content. To keep the
+apps free of a YAML parser, the script exports the generated YAML into
+two plain TSV files for each app:
 
-    app-tui/data/content.tsv          one row per practice item
-    app-tui/data/tone_templates.tsv   tone template medians (same as engine)
+    app-tui/data/content.tsv                        one row per practice item
+    app-tui/data/tone_templates.tsv                 tone template medians
+    app-android/app/src/main/assets/content.tsv     same content for Android
+    app-android/app/src/main/assets/tone_templates.tsv
 
 The content rows come from `wordlist.yaml` (readings) filtered to items
 that belong to a scenario, so every practice target is a real word from
-the shipped lexicon. The app never invents readings.
+the shipped lexicon. The apps never invent readings.
 
 Run from the repository root:
 
@@ -27,7 +29,8 @@ import yaml  # type: ignore[import-untyped]
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "packs" / "shanghainese" / "data"
-OUTPUT = ROOT / "app-tui" / "data"
+TUI_OUTPUT = ROOT / "app-tui" / "data"
+ANDROID_OUTPUT = ROOT / "app-android" / "app" / "src" / "main" / "assets"
 HEADER = "id\thanzit\troman\tgloss\ttone5\tunits\ttemplate\tskills\tscenario"
 
 
@@ -105,28 +108,30 @@ def render(rows: list[list[str]], header: str = "") -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out", type=Path, default=OUTPUT)
+    parser.add_argument("--out", type=Path, action="append", default=None)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
+    outputs = args.out if args.out else [TUI_OUTPUT, ANDROID_OUTPUT]
     wordlist = load(DATA / "wordlist.yaml")
     lexicon = load(DATA / "lexicon.yaml")
     templates = load(DATA / "templates.yaml")
     content = render(item_rows(wordlist, lexicon), HEADER)
     template_text = render(template_rows(templates))
     failed = False
-    for name, text in (
-        ("content.tsv", content),
-        ("tone_templates.tsv", template_text),
-    ):
-        path = args.out / name
-        if args.check:
-            if not path.exists() or path.read_text(encoding="utf-8") != text:
-                print(f"error: {path} is stale; run scripts/tui_content.py")
-                failed = True
-        else:
-            args.out.mkdir(parents=True, exist_ok=True)
-            path.write_text(text, encoding="utf-8")
-            print(f"wrote {path.relative_to(ROOT)} ({len(text.splitlines())} lines)")
+    for output in outputs:
+        for name, text in (
+            ("content.tsv", content),
+            ("tone_templates.tsv", template_text),
+        ):
+            path = output / name
+            if args.check:
+                if not path.exists() or path.read_text(encoding="utf-8") != text:
+                    print(f"error: {path} is stale; run scripts/tui_content.py")
+                    failed = True
+            else:
+                output.mkdir(parents=True, exist_ok=True)
+                path.write_text(text, encoding="utf-8")
+                print(f"wrote {path.relative_to(ROOT)} ({len(text.splitlines())} lines)")
     return 1 if failed else 0
 
 

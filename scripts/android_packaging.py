@@ -27,6 +27,10 @@ GRADLE_WRAPPER = ANDROID / "gradle" / "wrapper" / "gradle-wrapper.properties"
 CARGO_LOCK = ROOT / "Cargo.lock"
 FIXTURE = ROOT / "engine" / "tests" / "fixtures" / "takes.tsv"
 ASSET = APP / "src" / "main" / "assets" / "takes.tsv"
+CONTENT = APP / "src" / "main" / "assets" / "content.tsv"
+TEMPLATES = APP / "src" / "main" / "assets" / "tone_templates.tsv"
+TUI_CONTENT = ROOT / "app-tui" / "data" / "content.tsv"
+TUI_TEMPLATES = ROOT / "app-tui" / "data" / "tone_templates.tsv"
 FASTLANE = ANDROID / "fastlane" / "metadata" / "android" / "en-US" / "full_description.txt"
 
 EXPECTED = {
@@ -157,6 +161,16 @@ def check_content(errors: list[str]) -> None:
         return
     if read(FIXTURE) != read(ASSET):
         errors.append("app asset takes.tsv is not the shared fixture")
+    for asset, source, label in (
+        (CONTENT, TUI_CONTENT, "content.tsv"),
+        (TEMPLATES, TUI_TEMPLATES, "tone_templates.tsv"),
+    ):
+        if not source.is_file():
+            errors.append(f"missing app-tui/data/{label}")
+        elif not asset.is_file():
+            errors.append(f"missing app/src/main/assets/{label}")
+        elif read(source) != read(asset):
+            errors.append(f"app asset {label} is not the shared practice content")
 
 
 def check_fastlane(errors: list[str]) -> None:

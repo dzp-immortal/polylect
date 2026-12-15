@@ -7,6 +7,7 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import uniffi.engine_ffi.FfiGate
+import uniffi.engine_ffi.FfiTemplate
 import uniffi.engine_ffi.contentVersion
 import uniffi.engine_ffi.diagnosisCodes
 
@@ -26,6 +27,16 @@ class SamePcmTest {
 
     private fun fixtureText(): String =
         javaClass.classLoader!!.getResourceAsStream("takes.tsv")!!
+            .bufferedReader()
+            .use { it.readText() }
+
+    private fun contentText(): String =
+        javaClass.classLoader!!.getResourceAsStream("content.tsv")!!
+            .bufferedReader()
+            .use { it.readText() }
+
+    private fun templatesText(): String =
+        javaClass.classLoader!!.getResourceAsStream("tone_templates.tsv")!!
             .bufferedReader()
             .use { it.readText() }
 
@@ -102,7 +113,13 @@ class SamePcmTest {
                 }
                 is FfiGate.Evaluable -> {
                     assertTrue("${row.id}: expected a refusal", !row.refused)
-                    val measurement = client.measure(row.pcm, row, calibration)
+                    val template =
+                        FfiTemplate(
+                            id = row.template,
+                            units = row.units.toUInt(),
+                            median = row.median,
+                        )
+                    val measurement = client.measure(row.pcm, template, row.tone, calibration)
                     val verdict = client.verdict(measurement)
                     if (row.expected == "pass") {
                         assertTrue("${row.id}: expected clean", client.isClean(verdict, measurement))
@@ -124,17 +141,61 @@ class SamePcmTest {
         val rows = FixtureRow.parse(fixtureText())
         val client = AnalysisClient()
         val clean = rows.first { it.expected == "pass" }
-        val without = client.measure(clean.pcm, clean, null)
+        val template =
+            FfiTemplate(
+                id = clean.template,
+                units = clean.units.toUInt(),
+                median = clean.median,
+            )
+        val without = client.measure(clean.pcm, template, clean.tone, null)
         assertNull("no shift without a speaker baseline", without.registerShift)
         val calibration = client.calibrate(clean.pcm)
-        val with = client.measure(clean.pcm, clean, calibration)
+        val with = client.measure(clean.pcm, template, clean.tone, calibration)
         assertNotNull("shift with a speaker baseline", with.registerShift)
         assertNotEquals(0.0, with.registerShift)
     }
 
     @Test
+    fun content_matches_the_tui_and_covers_every_scenario() {
+        val items = PracticeItem.parse(contentText())
+        val templates = ToneTemplate.parse(templatesText())
+        assertEquals(348, items.size)
+        assertEquals(25, templates.size)
+        for (index in 1..6) {
+            val scenario = "sc000$index"
+            assertTrue(scenario, PracticeItem.inScenario(items, scenario).isNotEmpty())
+        }
+        val first = PracticeItem.inScenario(items, "sc0001").first()
+        assertEquals("w0003", first.id)
+        assertEquals("茶", first.hanzi)
+        assertEquals("zo", first.roman)
+        assertEquals("YangQu", first.tone)
+        assertEquals("茶  zo", first.targetLine)
+        val second = PracticeItem.inScenario(items, "sc0002").first()
+        assertEquals("w0012", second.id)
+        assertEquals("爸", second.hanzi)
+        for (item in items) {
+            val template = ToneTemplate.find(templates, item.template)
+            assertNotNull("${item.id}: ${item.template}", template)
+            assertEquals(item.id, item.units, template!!.units)
+            assertEquals(item.id, item.units * 2, template.median.size)
+        }
+    }
+
+    @Test
     fun verdict_lines_have_no_score() {
-        val row = FixtureRow.parse(fixtureText()).first()
+        val item =
+            PracticeItem(
+                id = "w0003",
+                hanzi = "茶",
+                roman = "zo",
+                gloss = "",
+                tone = "YangQu",
+                units = 1,
+                template = "YangQu-1",
+                skills = listOf("tone:YangQu:single"),
+                scenario = "sc0001",
+            )
         val outcome =
             TakeOutcome(
                 code = "ToneContourWrong",
@@ -146,7 +207,11 @@ class SamePcmTest {
             )
         val state =
             PracticeState(
-                row = row,
+                item = item,
+                scenarioId = "sc0001",
+                scenarioName = "点饮料",
+                position = 1,
+                total = 71,
                 outcome = outcome,
                 refusal = null,
                 error = null,
@@ -164,7 +229,11 @@ class SamePcmTest {
     fun refusal_line_does_not_count() {
         val state =
             PracticeState(
-                row = null,
+                item = null,
+                scenarioId = "sc0001",
+                scenarioName = "点饮料",
+                position = 0,
+                total = 0,
                 outcome = null,
                 refusal = "环境噪声太大：换到安静的地方",
                 error = null,

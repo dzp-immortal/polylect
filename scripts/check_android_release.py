@@ -39,6 +39,8 @@ APP_BUILD = APP / "build.gradle.kts"
 GRADLE_WRAPPER = ANDROID / "gradle" / "wrapper" / "gradle-wrapper.properties"
 CARGO_LOCK = ROOT / "Cargo.lock"
 FIXTURE = ROOT / "engine" / "tests" / "fixtures" / "takes.tsv"
+CONTENT = ROOT / "app-tui" / "data" / "content.tsv"
+TEMPLATES = ROOT / "app-tui" / "data" / "tone_templates.tsv"
 LIB = "libengine_ffi.so"
 ABIS = ("arm64-v8a", "x86_64")
 
@@ -104,10 +106,17 @@ def check_apk(errors: list[str], apk: Path) -> None:
             size = archive.getinfo(member).file_size
             if size < MIN_LIBRARY_BYTES:
                 errors.append(f"APK {member} looks too small ({size} bytes)")
-        if "assets/takes.tsv" not in names:
-            errors.append("APK is missing assets/takes.tsv")
-        elif archive.read("assets/takes.tsv") != FIXTURE.read_bytes():
-            errors.append("APK asset takes.tsv differs from the shared fixture")
+        for asset_name, source in (
+            ("assets/takes.tsv", FIXTURE),
+            ("assets/content.tsv", CONTENT),
+            ("assets/tone_templates.tsv", TEMPLATES),
+        ):
+            if asset_name not in names:
+                errors.append(f"APK is missing {asset_name}")
+            elif archive.read(asset_name) != source.read_bytes():
+                errors.append(
+                    f"APK asset {asset_name} differs from {source.relative_to(ROOT)}"
+                )
         if "assets/dexopt/baseline.prof" not in names:
             errors.append("APK is missing the baseline profile")
     manifest = (APP / "src" / "main" / "AndroidManifest.xml").read_text(encoding="utf-8")

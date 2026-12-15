@@ -54,21 +54,36 @@ class AnalysisClient {
     fun gate(take: Pcm16Take, expectedSeconds: Double): FfiGate =
         gate(take.bytes, take.sampleRate.toUInt(), expectedSeconds)
 
+    /** Measure one take against one practice item and its tone template. */
+    fun measure(
+        take: Pcm16Take,
+        item: PracticeItem,
+        template: ToneTemplate,
+        calibration: FfiCalibration?,
+    ): FfiMeasurement =
+        measure(
+            take,
+            FfiTemplate(
+                id = item.template,
+                units = template.units.toUInt(),
+                median = template.median,
+            ),
+            item.tone,
+            calibration,
+        )
+
     /** Measure one take against one template. */
     fun measure(
         take: Pcm16Take,
-        row: FixtureRow,
+        template: FfiTemplate,
+        tone: String,
         calibration: FfiCalibration?,
     ): FfiMeasurement =
         measure(
             take.bytes,
             take.sampleRate.toUInt(),
-            FfiTemplate(
-                id = row.template,
-                units = row.units.toUInt(),
-                median = row.median,
-            ),
-            row.tone,
+            template,
+            tone,
             PackTuning.TONES.map { (name, duration, checked) ->
                 FfiTone(name = name, duration = duration, checked = checked)
             },
@@ -107,12 +122,17 @@ class AnalysisClient {
         verdict.evaluated && verdict.weakest == null && measurement.durationWrong != true
 
     /** Score one take, or return `null` when the gate refuses it. */
-    fun analyse(take: Pcm16Take, row: FixtureRow, calibration: FfiCalibration?): TakeOutcome? {
-        val expected = PackTuning.expectedSeconds(row.tone)
+    fun analyse(
+        take: Pcm16Take,
+        item: PracticeItem,
+        template: ToneTemplate,
+        calibration: FfiCalibration?,
+    ): TakeOutcome? {
+        val expected = PackTuning.expectedSeconds(item.tone)
         return when (val gate = gate(take, expected)) {
             is FfiGate.Refused -> null
             is FfiGate.Evaluable -> {
-                val measurement = measure(take, row, calibration)
+                val measurement = measure(take, item, template, calibration)
                 val verdict = verdict(measurement)
                 TakeOutcome(
                     code = verdict.primary,

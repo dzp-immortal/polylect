@@ -14,6 +14,11 @@ MANIFEST = APP / "src" / "main" / "AndroidManifest.xml"
 APP_BUILD = APP / "build.gradle.kts"
 FIXTURE = ROOT / "engine" / "tests" / "fixtures" / "takes.tsv"
 ASSET = APP / "src" / "main" / "assets" / "takes.tsv"
+CONTENT = APP / "src" / "main" / "assets" / "content.tsv"
+TEMPLATES = APP / "src" / "main" / "assets" / "tone_templates.tsv"
+TUI_CONTENT = ROOT / "app-tui" / "data" / "content.tsv"
+TUI_TEMPLATES = ROOT / "app-tui" / "data" / "tone_templates.tsv"
+CONTENT_COLUMNS = 9
 
 
 def read(path: Path) -> str:
@@ -74,6 +79,23 @@ class BuildTest(unittest.TestCase):
 class ContentTest(unittest.TestCase):
     def test_asset_is_the_shared_fixture(self) -> None:
         self.assertEqual(read(FIXTURE), read(ASSET))
+
+    def test_practice_content_matches_the_tui(self) -> None:
+        self.assertEqual(read(TUI_CONTENT), read(CONTENT))
+        self.assertEqual(read(TUI_TEMPLATES), read(TEMPLATES))
+
+    def test_practice_content_is_real_scenario_items(self) -> None:
+        rows = [
+            line.split("\t")
+            for line in read(CONTENT).splitlines()
+            if line and not line.startswith("id\t")
+        ]
+        self.assertGreater(len(rows), 100)
+        self.assertTrue(all(len(row) == CONTENT_COLUMNS for row in rows))
+        self.assertTrue(all(row[1] for row in rows), "every item has a hanzi target")
+        self.assertEqual(len({row[5] for row in rows}), 1, "content is single-syllable")
+        scenarios = {row[8] for row in rows}
+        self.assertEqual(scenarios, {f"sc000{i}" for i in range(1, 7)})
 
     def test_fixture_has_the_cross_platform_rows(self) -> None:
         rows = [line for line in read(FIXTURE).splitlines() if line and not line.startswith("id\t")]

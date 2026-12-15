@@ -13,15 +13,11 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import uniffi.engine_ffi.FfiCalibration
@@ -30,7 +26,8 @@ import uniffi.engine_ffi.FfiCalibration
  * One practice attempt shown to the learner (T27).
  *
  * The screen has three parts and no score:
- *  - what to say (hanzi, roman, gloss);
+ *  - what to say (one real character from the selected scenario, with
+ *    its Wu romanisation);
  *  - one verdict with its scope, plus the next action;
  *  - the six scenarios and their can-do state.
  *
@@ -38,7 +35,11 @@ import uniffi.engine_ffi.FfiCalibration
  * was evaluated and what was not (HC-9, PR19).
  */
 data class PracticeState(
-    val row: FixtureRow?,
+    val item: PracticeItem?,
+    val scenarioId: String,
+    val scenarioName: String,
+    val position: Int,
+    val total: Int,
     val outcome: TakeOutcome?,
     val refusal: String?,
     val error: String?,
@@ -64,7 +65,8 @@ fun verdictLines(state: PracticeState): List<String> {
     return when {
         state.refusal != null -> listOf("这次不计掌握度", state.refusal)
         state.error != null -> listOf("这次没有录上", state.error)
-        outcome == null -> listOf("按住按钮说一句")
+        state.item == null -> listOf("这个场景没有可练习的条目")
+        outcome == null -> listOf("跟读上面的字，按「录一条」")
         else ->
             listOf(
                 outcome.label,
@@ -91,6 +93,7 @@ fun nextAction(outcome: TakeOutcome): String =
 fun PracticeScreen(
     state: PracticeState,
     onScenario: (String) -> Unit,
+    onNext: () -> Unit,
     onRecord: () -> Unit,
 ) {
     Scaffold(
@@ -106,11 +109,29 @@ fun PracticeScreen(
         ) {
             Card(modifier = Modifier.fillMaxWidth()) {
                 Column(modifier = Modifier.padding(16.dp)) {
-                    Text("目标", style = MaterialTheme.typography.labelLarge)
                     Text(
-                        state.row?.let { "${it.id}  ${it.tone}" } ?: "先选一个场景",
-                        style = MaterialTheme.typography.bodyMedium,
+                        "${state.scenarioName} · 第 ${state.position}/${state.total} 条",
+                        style = MaterialTheme.typography.labelLarge,
                     )
+                    Text(
+                        state.item?.hanzi ?: "—",
+                        style = MaterialTheme.typography.displayMedium,
+                    )
+                    val roman = state.item?.roman.orEmpty()
+                    if (roman.isNotEmpty()) {
+                        Text(roman, style = MaterialTheme.typography.titleMedium)
+                    }
+                    val gloss = state.item?.gloss.orEmpty()
+                    if (gloss.isNotBlank()) {
+                        Text(gloss, style = MaterialTheme.typography.bodyMedium)
+                    }
+                    val target = state.item
+                    if (target != null) {
+                        Text(
+                            "声调：" + target.tone,
+                            style = MaterialTheme.typography.bodySmall,
+                        )
+                    }
                 }
             }
             Card(modifier = Modifier.fillMaxWidth()) {
@@ -120,22 +141,40 @@ fun PracticeScreen(
                     }
                 }
             }
-            Button(
-                onClick = onRecord,
+            Row(
                 modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
-                Text("录一条")
+                Button(
+                    onClick = onRecord,
+                    modifier = Modifier.weight(1f),
+                ) {
+                    Text("录一条")
+                }
+                OutlinedButton(
+                    onClick = onNext,
+                    modifier = Modifier.weight(1f),
+                ) {
+                    Text("下一条")
+                }
             }
             Spacer(modifier = Modifier.height(8.dp))
             Text("场景", style = MaterialTheme.typography.labelLarge)
-            LazyColumn(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            LazyColumn(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(6.dp),
+            ) {
                 items(SCENARIOS) { (id, name) ->
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.SpaceBetween,
                     ) {
-                        Button(onClick = { onScenario(id) }) { Text(name) }
-                        Text(state.canDo[id] ?: "可开始")
+                        Button(onClick = { onScenario(id) }) {
+                            Text(if (id == state.scenarioId) "● $name" else name)
+                        }
+                        Text(
+                            if (id == state.scenarioId) "当前" else state.canDo[id] ?: "可开始",
+                        )
                     }
                 }
             }
