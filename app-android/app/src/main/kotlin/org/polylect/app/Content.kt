@@ -91,4 +91,16 @@ object ContentLoader {
             .bufferedReader()
             .use { it.readText() }
             .let(ToneTemplate::parse)
+
+    fun loadLessons(context: android.content.Context): String =
+        context.assets
+            .open("lessons.tsv")
+            .bufferedReader()
+            .use { it.readText() }
+
+    fun loadActivities(context: android.content.Context): String =
+        context.assets
+            .open("activities.tsv")
+            .bufferedReader()
+            .use { it.readText() }
 }

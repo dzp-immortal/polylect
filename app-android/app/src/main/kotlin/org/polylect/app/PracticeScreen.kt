@@ -96,6 +96,7 @@ fun PracticeScreen(
     onPrevious: () -> Unit,
     onNext: () -> Unit,
     onRecord: () -> Unit,
+    onBackToCourse: (() -> Unit)? = null,
 ) {
     Scaffold(
         topBar = {
@@ -108,6 +109,14 @@ fun PracticeScreen(
             modifier = Modifier.fillMaxSize().padding(padding).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
+            if (onBackToCourse != null) {
+                OutlinedButton(
+                    onClick = onBackToCourse,
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    Text("返回课程")
+                }
+            }
             Card(modifier = Modifier.fillMaxWidth()) {
                 Column(modifier = Modifier.padding(16.dp)) {
                     Text(

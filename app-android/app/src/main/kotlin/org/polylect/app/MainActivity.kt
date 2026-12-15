@@ -28,10 +28,12 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         val items = ContentLoader.loadItems(this)
         val templates = ContentLoader.loadTemplates(this)
+        val lessons = ContentLoader.loadLessons(this)
+        val activities = ContentLoader.loadActivities(this)
         val recorder: Recorder = MicrophoneRecorder()
         setContent {
             MaterialTheme {
-                PracticeApp(items, templates, recorder, AnalysisClient())
+                PolylectApp(items, templates, lessons, activities, recorder, AnalysisClient())
             }
         }
     }
@@ -43,6 +45,7 @@ fun PracticeApp(
     templates: List<ToneTemplate>,
     recorder: Recorder,
     client: AnalysisClient,
+    onBackToCourse: (() -> Unit)? = null,
 ) {
     var scenarioId by remember { mutableStateOf(SCENARIOS.first().first) }
     var itemIndex by remember { mutableStateOf(0) }
@@ -177,5 +180,6 @@ fun PracticeApp(
                 startRecording()
             }
         },
+        onBackToCourse = onBackToCourse,
     )
 }
