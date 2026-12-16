@@ -277,7 +277,11 @@ class CurriculumViewTest(unittest.TestCase):
                     if reference.startswith("audio:")
                 )
                 asset = self.pack.audio_by_id[audio_reference]
-                self.assertIn(str(asset["id"]), activity["content"])
+                self.assertNotIn(str(asset["id"]), activity["content"])
+                if asset.get("source") == "synthesised":
+                    self.assertIn("合成声调哨", activity["content"])
+                else:
+                    self.assertIn("真人音频", activity["content"])
             elif activity["kind"] == "review" and activity["materials"]:
                 for reference in activity["materials"]:
                     kind, _, identifier = reference.partition(":")

@@ -53,6 +53,7 @@ fun PracticeApp(
     var refusal by remember { mutableStateOf<String?>(null) }
     var error by remember { mutableStateOf<String?>(null) }
     var calibration by remember { mutableStateOf<FfiCalibration?>(null) }
+    var recording by remember { mutableStateOf(false) }
     var pendingRecord by remember { mutableStateOf(false) }
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -83,48 +84,58 @@ fun PracticeApp(
         )
 
     val startRecording: () -> Unit = {
-        scope.launch {
-            outcome = null
-            refusal = null
-            error = null
-            val currentItem = item
-            if (currentItem == null) {
-                error = "这个场景没有可练习的条目"
-                return@launch
-            }
-            val template = ToneTemplate.find(templates, currentItem.template)
-            if (template == null) {
-                error = "找不到调型模板：${currentItem.template}"
-                return@launch
-            }
-            try {
-                val expected = PackTuning.expectedSeconds(currentItem.tone)
-                val maxSeconds = maxOf(expected * 2.0, 1.0)
-                // Keep the raw take: the gate estimates SNR from the
-                // quietest decile, so trimming away the surrounding silence
-                // makes speech look like background noise (false LowSnr).
-                val take =
-                    withContext(Dispatchers.Default) {
-                        recorder.record(maxSeconds)
+        if (!recording) {
+            scope.launch {
+                recording = true
+                outcome = null
+                refusal = null
+                error = null
+                try {
+                    val currentItem = item
+                    if (currentItem == null) {
+                        error = "这个场景没有可练习的条目"
+                        return@launch
                     }
-                when (val gate = withContext(Dispatchers.Default) { client.gate(take, expected) }) {
-                    is FfiGate.Refused -> refusal = gate.refusal.line
-                    is FfiGate.Evaluable -> {
-                        if (calibration == null) {
-                            calibration =
-                                runCatching { withContext(Dispatchers.Default) { client.calibrate(take) } }
-                                    .getOrNull()
+                    val template = ToneTemplate.find(templates, currentItem.template)
+                    if (template == null) {
+                        error = "找不到调型模板：${currentItem.template}"
+                        return@launch
+                    }
+                    val expected = PackTuning.expectedSeconds(currentItem.tone)
+                    val maxSeconds = maxOf(expected * 2.0, 1.0)
+                    // Keep the raw take: the engine's gate/estimate now
+                    // normalises voiced ratio and SNR over the speech span,
+                    // so leading/trailing silence does not cause false
+                    // LowSnr/LowVoicedRatio refusals.
+                    val take =
+                        withContext(Dispatchers.Default) {
+                            recorder.record(maxSeconds)
                         }
-                        outcome =
-                            withContext(Dispatchers.Default) {
-                                client.analyse(take, currentItem, template, calibration)
+                    when (
+                        val gate =
+                            withContext(Dispatchers.Default) { client.gate(take, expected) }
+                    ) {
+                        is FfiGate.Refused -> refusal = gate.refusal.line
+                        is FfiGate.Evaluable -> {
+                            if (calibration == null) {
+                                calibration =
+                                    runCatching {
+                                        withContext(Dispatchers.Default) { client.calibrate(take) }
+                                    }.getOrNull()
                             }
+                            outcome =
+                                withContext(Dispatchers.Default) {
+                                    client.analyse(take, currentItem, template, calibration)
+                                }
+                        }
                     }
+                } catch (failure: RecorderError) {
+                    error = failure.reason
+                } catch (failure: Exception) {
+                    error = "分析失败：" + (failure.message ?: failure.javaClass.simpleName)
+                } finally {
+                    recording = false
                 }
-            } catch (failure: RecorderError) {
-                error = failure.reason
-            } catch (failure: Exception) {
-                error = "分析失败：" + (failure.message ?: failure.javaClass.simpleName)
             }
         }
     }
@@ -169,17 +180,20 @@ fun PracticeApp(
             error = null
         },
         onRecord = {
-            val granted =
-                ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) ==
-                    PackageManager.PERMISSION_GRANTED
-            if (!granted) {
-                pendingRecord = true
-                error = "请允许 Polylect 使用麦克风"
-                permissionRequest.launch(Manifest.permission.RECORD_AUDIO)
-            } else {
-                startRecording()
+            if (!recording) {
+                val granted =
+                    ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) ==
+                        PackageManager.PERMISSION_GRANTED
+                if (!granted) {
+                    pendingRecord = true
+                    error = "请允许 Polylect 使用麦克风"
+                    permissionRequest.launch(Manifest.permission.RECORD_AUDIO)
+                } else {
+                    startRecording()
+                }
             }
         },
+        isRecording = recording,
         onBackToCourse = onBackToCourse,
     )
 }

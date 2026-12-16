@@ -43,7 +43,8 @@ impl Screen {
             attempt: attempt.clone(),
             total,
             next: NextStep {
-                text: "听完示范，再说一遍；先只盯一个焦点。".to_owned(),
+                text: "看目标读一遍；当前无真人示范时按文本/合成哨自检，先只盯一个焦点。"
+                    .to_owned(),
             },
         }
     }

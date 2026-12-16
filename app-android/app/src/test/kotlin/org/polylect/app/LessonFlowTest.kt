@@ -137,6 +137,24 @@ class LessonFlowTest {
     }
 
     @Test
+    fun lesson_content_helpers_are_beginner_friendly() {
+        val learning = LearningState(lessonsText(), activitiesText())
+        assertTrue(learning.openLessonById("les-sc0001-03"))
+        val activity = learning.currentActivityOrNull()!!
+        val lines = contentLines(activity.content)
+        assertTrue("content should have multiple readable lines", lines.size > 1)
+        assertTrue(lines.any { it.contains("文本回退") })
+        val items = PracticeItem.parse(contentText())
+        val target = items.firstOrNull { it.id == activity.practiceTargetId }
+        assertNotNull(target)
+        val hint = practiceTargetHint(target)
+        assertNotNull(hint)
+        assertTrue(hint!!.contains("录音目标："))
+        assertTrue(hint.contains(target!!.hanzi))
+        assertTrue(hint.contains(target.roman))
+    }
+
+    @Test
     fun lesson_action_hint_explains_no_audio_and_record_paths() {
         val learning = LearningState(lessonsText(), activitiesText())
         assertTrue(learning.openLessonById("les-sc0001-01"))

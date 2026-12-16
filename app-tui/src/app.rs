@@ -373,6 +373,7 @@ impl App {
                 "总进度：{overall_done}/{overall_total} 活动 · j/k 选课 · l/Enter 打开 · d 单字诊断 · t 地图 · q 退出"
             )),
             Line::from("无真人音频提示：文本回退只完成理解/自检，听力目标保持待补，不冒充听力训练。"),
+            Line::from("用法：先看活动内容；无录音活动按 s 完成自检；带录音活动才按 r 录当前单字。"),
             Line::from(""),
         ];
         let mut last_unit = String::new();
@@ -483,7 +484,32 @@ impl App {
             lines.push(Line::from(format!("标题：{}", activity.title)));
             lines.push(Line::from(format!("目标：{}", activity.objective)));
             lines.push(Line::from(format!("说明：{}", activity.instruction)));
-            lines.push(Line::from(format!("内容：{}", activity.content)));
+            if let Some(target_id) = activity.practice_target_id.as_deref() {
+                if let Some(item) = self.items.iter().find(|item| item.id == target_id) {
+                    let target = [
+                        item.hanzi.as_str(),
+                        item.roman.as_str(),
+                        item.gloss.as_str(),
+                    ]
+                    .into_iter()
+                    .filter(|part| !part.trim().is_empty())
+                    .collect::<Vec<_>>()
+                    .join("  ");
+                    lines.push(Line::from(format!(
+                        "录音目标：{target}（声调 {}；当前只检查这个单字的声调）",
+                        item.tone5
+                    )));
+                }
+            }
+            lines.push(Line::from("内容："));
+            for part in activity
+                .content
+                .split(['；', '\n'])
+                .map(str::trim)
+                .filter(|part| !part.is_empty())
+            {
+                lines.push(Line::from(format!("  · {part}")));
+            }
             let audio_line = match activity.audio_status.as_str() {
                 "missing" => {
                     "音频：missing（无真人音频）— 文本回退；听力目标待补，不冒充听力训练".to_owned()
@@ -541,7 +567,7 @@ impl App {
         }
         lines.push(Line::from(""));
         lines.push(Line::from(
-            "n 下一活动 · p 上一活动 · s 完成自检 · r 录音 · c 置信度 · b 返回课程 · t 地图 · q 退出",
+            "n 下一活动 · p 上一活动 · s 完成自检 · r 录音/重录 · c 置信度 · b 返回课程 · t 地图 · q 退出",
         ));
         let paragraph = Paragraph::new(lines)
             .block(Block::bordered().title(" 学习模式 "))

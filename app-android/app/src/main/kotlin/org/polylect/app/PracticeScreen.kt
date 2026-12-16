@@ -82,10 +82,10 @@ fun nextAction(outcome: TakeOutcome): String =
     when {
         outcome.clean -> "换一个词再测一次"
         outcome.code == "DurationWrong" -> "跟读长短对比，再读一遍"
-        outcome.code == "ToneRegisterWrong" -> "先听高低两档，再读一遍"
+        outcome.code == "ToneRegisterWrong" -> "用手势比一下高低，再读一遍"
         outcome.code == "ToneContourWrong" -> "跟着调型手势，再读一遍"
-        outcome.code == "EnteringMissing" -> "先听入声短促样本，再读一遍"
-        else -> "再听一遍示范，重读"
+        outcome.code == "EnteringMissing" -> "把入声读得短促一些，再读一遍"
+        else -> "保持放松，再读一遍"
     }
 
 @OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
@@ -96,6 +96,7 @@ fun PracticeScreen(
     onPrevious: () -> Unit,
     onNext: () -> Unit,
     onRecord: () -> Unit,
+    isRecording: Boolean = false,
     onBackToCourse: (() -> Unit)? = null,
 ) {
     Scaffold(
@@ -151,11 +152,18 @@ fun PracticeScreen(
                     }
                 }
             }
+            if (isRecording) {
+                Text(
+                    "正在录音：请对着麦克风说上面的字，说完稍候（正在分析）…",
+                    style = MaterialTheme.typography.bodyMedium,
+                )
+            }
             Button(
                 onClick = onRecord,
+                enabled = !isRecording,
                 modifier = Modifier.fillMaxWidth(),
             ) {
-                Text("录一条")
+                Text(if (isRecording) "录音中…" else "录一条")
             }
             Row(
                 modifier = Modifier.fillMaxWidth(),

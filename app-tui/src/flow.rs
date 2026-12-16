@@ -208,7 +208,9 @@ pub fn feedback_for(code: DiagnosisCode, rung: LadderRung) -> FeedbackBundle {
     }
     let plan = remediation(code);
     let chain = practice_chain(code);
-    let next = chain.first().map_or("再听一遍示范", |step| step.exercise);
+    let next = chain
+        .first()
+        .map_or("再读一遍当前目标", |step| step.exercise);
     let focus = intervention_name(plan.intervention).to_owned();
     let message = Feedback {
         kind: FeedbackKind::Correct,

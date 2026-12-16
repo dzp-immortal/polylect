@@ -159,6 +159,9 @@ fn lesson_practice_recording_reuses_diagnosis_feedback() {
     let text = app.render();
     assert!(text.contains("练习态录音"), "{text}");
     assert!(text.contains("复用现有诊断与反馈"), "{text}");
+    assert!(text.contains("录音目标："), "{text}");
+    assert!(text.contains("内容："), "{text}");
+    assert!(text.contains("· "), "{text}");
     assert!(text.contains("不是整句评分"), "{text}");
     app.key('r');
     let progress = app

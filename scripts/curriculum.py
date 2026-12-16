@@ -186,6 +186,15 @@ def _dimension_name(dimension: dict[str, Any]) -> str:
     return str(dimension.get("name") or dimension.get("dimension") or "")
 
 
+def _learner_dimension_name(name: str) -> str:
+    return {
+        "task_completion": "完成任务",
+        "production_intelligibility": "说得能听懂",
+        "fluency": "流利",
+        "politeness": "礼貌",
+    }.get(name, name)
+
+
 @dataclass(frozen=True)
 class PackData:
     """Indexed views of the pack files the curriculum references."""
@@ -508,7 +517,7 @@ def _render_reference(reference: str, kind: str, pack: PackData) -> str:  # noqa
     if namespace == "scenario":
         scenario = pack.scenario_by_id[identifier]
         target = _text(scenario["can_do"])
-        fragment = f"场景：{_text(scenario['name'])}（{identifier}）；目标：{target}"
+        fragment = f"场景：{_text(scenario['name'])}；目标：{target}"
         if kind == "input":
             transcript = "；".join(
                 f"{_text(turn.get('speaker', ''))}：{_text(turn.get('hanzi', ''))}"
@@ -521,63 +530,66 @@ def _render_reference(reference: str, kind: str, pack: PackData) -> str:  # noqa
         return fragment
     if namespace == "question":
         question = pack.question_by_id[identifier]
-        suffix = "" if kind == "input" else f"（答案：{_text(question.get('answer', ''))}）"
-        return f"问题{identifier}：{_text(question.get('question', ''))}{suffix}"
+        suffix = "" if kind == "input" else f"（参考答案：{_text(question.get('answer', ''))}）"
+        return f"问题：{_text(question.get('question', ''))}{suffix}"
     if namespace == "branch":
         branch = pack.branch_by_id[identifier]
+        label = {
+            "opening": "开场",
+            "new_response": "新回应",
+        }.get(str(branch.get("kind", "")), "回应")
         return (
-            f"回应分支{identifier}（{_text(branch.get('kind', ''))}）："
-            f"{_text(branch.get('hanzi', ''))} / {_text(branch.get('roman', ''))}"
+            f"{label}：{_text(branch.get('hanzi', ''))} / {_text(branch.get('roman', ''))}"
             f" / {_text(branch.get('gloss', ''))}"
         )
     if namespace == "sentence":
         sentence = pack.sentence_by_id[identifier]
         return (
-            f"句子{identifier}：{_text(sentence.get('hanzi', ''))}"
+            f"例句：{_text(sentence.get('hanzi', ''))}"
             f"（{_text(sentence.get('roman', ''))}，{_text(sentence.get('gloss', ''))}）"
         )
     if namespace == "skill":
         skill = pack.skill_by_id[identifier]
-        label = _text(skill.get("label", ""))
-        return f"形式{identifier}：{label}（{_text(skill.get('kind', ''))}）"
+        return f"学习重点：{_text(skill.get('label', ''))}"
     if namespace == "practice":
         item = pack.practice_by_id[identifier]
         word = pack.word_by_id.get(str(item.get("target")))
         target_text = ""
         if word:
-            target_text = (
-                f"{_text(word.get('hanzi_trad') or word.get('hanzi') or '')}"
-                f"（{_text(word.get('roman', {}).get('text', ''))}，"
-                f"{_text(word.get('gloss', ''))}）"
-            )
-        return f"练习{identifier}：目标 {_text(item.get('target', ''))} {target_text}"
+            hanzi = _text(word.get("hanzi_trad") or word.get("hanzi") or "")
+            roman = _text(word.get("roman", {}).get("text", ""))
+            gloss = _text(word.get("gloss", ""))
+            inside = f"{roman}，{gloss}" if gloss else roman
+            target_text = f"{hanzi}（{inside}）"
+        return f"跟读目标：{target_text}".strip()
     if namespace == "script":
         script = pack.script_by_id[identifier]
         return (
-            f"反馈脚本{identifier}：确认「{_text(script.get('confirm', ''))}」；"
+            f"反馈提示：确认「{_text(script.get('confirm', ''))}」；"
             f"提示「{_text(script.get('cue', ''))}」；行动「{_text(script.get('action', ''))}」"
         )
     if namespace == "contrast":
         contrast = pack.contrast_by_id[identifier]
+        raw_feature = str(contrast.get("differing_feature", ""))
+        feature = {"final": "韵母", "tone": "声调", "voicing": "清浊"}.get(
+            raw_feature, _text(raw_feature)
+        )
         return (
-            f"最小对立{identifier}（{_text(contrast.get('kind', ''))}）："
-            f"{_text(contrast.get('a', ''))} / {_text(contrast.get('b', ''))}；"
-            f"差异 {_text(contrast.get('differing_feature', ''))}"
+            f"最小对立：{_text(contrast.get('a', ''))} / {_text(contrast.get('b', ''))}"
+            f"（差异：{feature}）"
         )
     if namespace == "audio":
         asset = pack.audio_by_id[identifier]
         source = _text(asset.get("source", ""))
-        note = "，合成声调哨非真人示范" if source == "synthesised" else ""
-        return (
-            f"音频{identifier}：{_text(asset.get('kind', ''))}"
-            f"（{source}，目标 {_text(asset.get('item_id', ''))}）{note}"
-        )
+        if source == "synthesised":
+            return "音频：合成声调哨（只演示声调走向，不是真人示范）"
+        return "音频：真人音频（可播放时用于听辨）"
     if namespace == "baseline":
         baseline = pack.baseline_by_id[identifier]
         return (
-            f"基线{identifier}：{_text(baseline.get('exercise', ''))}/"
-            f"{_text(baseline.get('family', ''))}/{_text(baseline.get('mode', ''))}"
-            f"（线索 {_text(baseline.get('cue', ''))}，目标 {_text(baseline.get('target', ''))}）"
+            f"基线任务：{_text(baseline.get('exercise', ''))}"
+            f"（{_text(baseline.get('family', ''))}；"
+            f"线索 {_text(baseline.get('cue', ''))}，目标 {_text(baseline.get('target', ''))}）"
         )
     return ""
 
@@ -593,31 +605,43 @@ def render_content(  # noqa: PLR0913, PLR0917
     fragments = [_render_reference(reference, kind, pack) for reference in materials]
     scenario = pack.scenario_by_id.get(scenario_id or "")
     if scenario is not None and kind in {"scenario_task", "transfer"}:
-        strategies = "、".join(
-            str(strategy)
-            for strategy in scenario.get("input_pack", {}).get("repair_strategies") or []
-        )
+        phase_label = {
+            "rehearsal": "排练",
+            "formal": "正式任务",
+            "repair": "修复",
+        }
         cycles = "；".join(
-            f"{_text(cycle.get('phase', ''))}：{_text(cycle.get('note', ''))}"
+            f"{phase_label.get(str(cycle.get('phase', '')), _text(cycle.get('phase', '')))}："
+            f"{_text(cycle.get('note', ''))}"
             for cycle in scenario.get("cycles") or []
             if isinstance(cycle, dict)
         )
-        fragments.append(f"练习循环：{cycles}")
-        fragments.append(f"修复策略：{strategies}")
+        strategy_label = {
+            "request_repeat": "请对方重复",
+            "confirm_price": "确认价格",
+            "confirm_identity": "确认身份",
+            "ask_clarify": "请对方澄清",
+        }
+        strategies_zh = "、".join(
+            f"{strategy_label.get(str(strategy), str(strategy))}（{str(strategy)}）"
+            for strategy in scenario.get("input_pack", {}).get("repair_strategies") or []
+        )
+        fragments.append(f"练习步骤：{cycles}")
+        fragments.append(f"卡住时怎么说：{strategies_zh}")
         rubric = pack.rubric_for_scenario(scenario)
         if rubric:
             dimensions = "、".join(
-                f"{_text(_dimension_name(dimension))}({dimension.get('weight', '')})"
+                f"{_learner_dimension_name(_dimension_name(dimension))}"
+                f"({dimension.get('weight', '')})"
                 for dimension in rubric.get("dimensions") or []
                 if isinstance(dimension, dict)
             )
-            fragments.append(f"评分表 {_text(rubric['id'])}：{dimensions}")
+            fragments.append(f"自评维度：{dimensions}")
     if kind == "transfer":
         fragments.append("迁移：换新回应/新载体，首次尝试记 Test，不即时反馈或重试")
     if kind == "review":
         fragments.append(
-            "间隔复习：Day 1 / Day 3 / Day 7 / Day 30 只作提示，"
-            "本切片不持久化复习队列"
+            "复习提示：第 1 / 3 / 7 / 30 天回来看看（只作提示，当前版本不保存长期复习队列）"
         )
     if audio_status != "available" and fallback.strip():
         fragments.append(f"文本回退：{_text(fallback)}")

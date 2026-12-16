@@ -142,6 +142,34 @@ class SamePcmTest {
     }
 
     @Test
+    fun padded_clean_take_is_evaluable_through_ffi() {
+        if (library == null) {
+            println("skipping native replay: POLYLECT_ENGINE_LIB is not set")
+            return
+        }
+        System.setProperty("uniffi.component.engine_ffi.libraryOverride", library)
+        val client = AnalysisClient()
+        val row = FixtureRow.parse(fixtureText()).first { it.expected == "pass" }
+        // Android records a fixed 2x expected window; put the word after
+        // some leading silence and pad the rest to 2 seconds.
+        val targetBytes = 2 * row.sampleRate * 2
+        val paddedBytes = ByteArray(targetBytes)
+        val offset = 4_000
+        row.pcm.bytes.copyInto(paddedBytes, destinationOffset = offset)
+        val padded = Pcm16Take(paddedBytes, row.sampleRate)
+        val gate = client.gate(padded, PackTuning.expectedSeconds(row.tone))
+        assertTrue("padded clean take should be Evaluable, got $gate", gate is FfiGate.Evaluable)
+        val template =
+            FfiTemplate(
+                id = row.template,
+                units = row.units.toUInt(),
+                median = row.median,
+            )
+        val measurement = client.measure(padded, template, row.tone, null)
+        assertTrue("padded clean take should be measurable", measurement.observed.isNotEmpty())
+    }
+
+    @Test
     fun trimming_silence_before_the_gate_causes_false_low_snr() {
         if (library == null) {
             println("skipping native replay: POLYLECT_ENGINE_LIB is not set")

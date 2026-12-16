@@ -156,8 +156,11 @@ pub fn duration_out_of_range(actual_s: f64, expected_s: f64) -> bool {
 
 /// Compute the signal-to-noise ratio from frame energies.
 ///
-/// Voiced frames are the top half by energy; the noise floor is the
-/// bottom decile. Returns `None` when there is no energy at all.
+/// The speech level is the top decile of frame energies and the noise
+/// floor is the bottom decile. Using the top decile instead of the
+/// median keeps fixed-length takes with leading/trailing silence
+/// evaluable (a short word is often less than half of the take).
+/// Returns `None` when there is no energy at all.
 #[must_use]
 pub fn snr_db(frame_energies: &[f64]) -> Option<f64> {
     if frame_energies.is_empty() {
@@ -166,7 +169,7 @@ pub fn snr_db(frame_energies: &[f64]) -> Option<f64> {
     let mut sorted = frame_energies.to_vec();
     sorted.sort_by(f64::total_cmp);
     let noise = sorted[sorted.len() / 10].max(1e-12);
-    let signal = sorted[sorted.len() / 2].max(1e-12);
+    let signal = sorted[(sorted.len() * 9) / 10].max(1e-12);
     if signal <= noise {
         return Some(0.0);
     }

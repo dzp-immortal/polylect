@@ -442,6 +442,45 @@ mod tests {
     }
 
     #[test]
+    fn session_take_silence_padding_does_not_refuse_clean_speech() {
+        // Android/TUI record a fixed maximum length (2x expected) and keep
+        // leading/trailing silence raw. A 0.84 s syllable in a 2 s take is
+        // still a clean take; SNR and voiced ratio must not treat the
+        // padding as failure.
+        let mut padded = synth(&[0.0, 0.0, 0.0, 0.0], 0.84);
+        padded.samples.resize(32_000, 0.0);
+        let track = estimate(&padded.samples, padded.sample_rate).ok().flatten();
+        assert!(
+            matches!(
+                quality_gate(&padded, track.as_ref(), 1.0),
+                Verdict::Evaluable
+            ),
+            "padded clean take must be evaluable, got {:?}",
+            quality_gate(&padded, track.as_ref(), 1.0)
+        );
+        let measurement =
+            measure(&padded, &fixture_template(), &model(), "YinPing", None).expect("measure");
+        assert!(measurement.distance.is_finite());
+    }
+
+    #[test]
+    fn session_take_short_clean_word_in_long_take_is_evaluable() {
+        // Even a short 0.5 s word inside a 2 s take must be judged on the
+        // speech span, not on the empty padding around it.
+        let mut padded = synth(&[0.0, 0.0, 0.0, 0.0], 0.5);
+        padded.samples.resize(32_000, 0.0);
+        let track = estimate(&padded.samples, padded.sample_rate).ok().flatten();
+        assert!(
+            matches!(
+                quality_gate(&padded, track.as_ref(), 1.0),
+                Verdict::Evaluable
+            ),
+            "short clean word must be evaluable, got {:?}",
+            quality_gate(&padded, track.as_ref(), 1.0)
+        );
+    }
+
+    #[test]
     fn session_take_a_clean_take_triggers_nothing() {
         // A "pass" is a dimension scoring exactly 1.0. Scoring it 0.9
         // used to make every take a failure and push every learner into

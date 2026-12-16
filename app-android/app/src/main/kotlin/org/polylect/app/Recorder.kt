@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.media.AudioFormat
 import android.media.AudioRecord
 import android.media.MediaRecorder
+import android.os.SystemClock
 import java.io.ByteArrayOutputStream
 import kotlin.math.abs
 import kotlin.math.max
@@ -105,14 +106,32 @@ class MicrophoneRecorder : Recorder {
             } catch (failure: IllegalStateException) {
                 throw RecorderError("无法启动录音")
             }
+            val deadline =
+                SystemClock.elapsedRealtime() +
+                    ((maxSeconds + 1.0) * 1000.0).toLong()
+            var zeroReads = 0
             try {
-                while (samples < limit) {
+                while (samples < limit && SystemClock.elapsedRealtime() < deadline) {
                     val read = record.read(buffer, 0, buffer.size)
                     if (read < 0) {
                         lastError = read
                         break
                     }
-                    if (read == 0) break
+                    if (read == 0) {
+                        // Some devices briefly return 0 before the first
+                        // buffer is ready; do not turn that into an
+                        // instant "no audio" failure.
+                        zeroReads += 1
+                        if (zeroReads >= 100) break
+                        try {
+                            Thread.sleep(5)
+                        } catch (interrupted: InterruptedException) {
+                            Thread.currentThread().interrupt()
+                            throw RecorderError("录音被中断")
+                        }
+                        continue
+                    }
+                    zeroReads = 0
                     out.write(buffer, 0, read)
                     samples += read / AudioConfig.BYTES_PER_SAMPLE
                 }

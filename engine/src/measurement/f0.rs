@@ -11,9 +11,11 @@
 //!
 //! The first [`TONE_ONSET_SKIP_MS`] of the recording are discarded before
 //! measurement (HC-4), and a frame whose aperiodicity is above
-//! [`MAX_APERIODICITY`] is reported as `None`. When fewer than
-//! [`MIN_VOICED_RATIO`] of the analysed frames are voiced the whole
-//! utterance is unreliable and [`estimate`] returns `None`.
+//! [`MAX_APERIODICITY`] is reported as `None`. The voiced ratio is
+//! measured over the span between the first and last voiced frame, so
+//! fixed-length recordings with leading/trailing silence still work.
+//! When fewer than [`MIN_VOICED_RATIO`] of that speech span is voiced
+//! the whole utterance is unreliable and [`estimate`] returns `None`.
 
 /// Analysis frame length in milliseconds (PR5).
 pub const FRAME_MS: f64 = 25.0;
@@ -101,16 +103,25 @@ pub fn estimate(samples: &[f32], sample_rate: u32) -> Result<Option<PitchTrack>,
         raw.push(yin(window, rate, min_lag, max_lag));
         start += hop;
     }
-    let voiced: Vec<f64> = raw
+    let good: Vec<(usize, f64)> = raw
         .iter()
-        .filter_map(|item| *item)
-        .filter(|(_, aper)| *aper <= MAX_APERIODICITY)
-        .map(|(hz, _)| hz)
+        .enumerate()
+        .filter_map(|(index, item)| match item {
+            Some((hz, aper)) if *aper <= MAX_APERIODICITY => Some((index, *hz)),
+            _ => None,
+        })
         .collect();
-    let voiced_ratio = ratio(voiced.len(), raw.len());
-    if voiced.len() < 2 || voiced_ratio < MIN_VOICED_RATIO {
+    if good.len() < 2 {
         return Ok(None);
     }
+    let first = good.first().map_or(0, |(index, _)| *index);
+    let last = good.last().map_or(first, |(index, _)| *index);
+    let span = last.saturating_sub(first) + 1;
+    let voiced_ratio = ratio(good.len(), span.max(1));
+    if voiced_ratio < MIN_VOICED_RATIO {
+        return Ok(None);
+    }
+    let voiced: Vec<f64> = good.iter().map(|(_, hz)| *hz).collect();
     let median = median_hz(&voiced);
     if !median.is_finite() || median <= 0.0 {
         return Ok(None);

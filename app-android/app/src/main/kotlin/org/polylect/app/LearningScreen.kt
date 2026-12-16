@@ -60,6 +60,23 @@ fun courseOverviewLines(learning: LearningState): List<String> {
     return lines
 }
 
+/** Split generated activity content into readable lines for beginners. */
+fun contentLines(content: String): List<String> =
+    content
+        .split('；', '\n')
+        .map { it.trim() }
+        .filter { it.isNotEmpty() }
+
+/** Resolve the single-character target so the learner sees the word before recording. */
+fun practiceTargetHint(item: PracticeItem?): String? =
+    item?.let {
+        val parts =
+            listOf(it.hanzi, it.roman, it.gloss)
+                .filter { part -> part.isNotBlank() }
+                .joinToString("  ")
+        "录音目标：$parts（声调 ${it.tone}；当前只检查这个单字的声调）"
+    }
+
 /** One-line next step so a beginner knows how to use the activity. */
 fun lessonActionHint(activity: Activity): String =
     when {
@@ -94,19 +111,29 @@ fun PolylectApp(
 ) {
     val learning = remember(lessonsText, activitiesText) { LearningState(lessonsText, activitiesText) }
     var revision by remember { mutableStateOf(0) }
+    var recording by remember { mutableStateOf(false) }
     var pendingLessonRecord by remember { mutableStateOf(false) }
     val calibration = remember { mutableStateOf<FfiCalibration?>(null) }
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
 
     val recordLesson: () -> Unit = {
-        scope.launch {
-            withContext(Dispatchers.Default) {
-                learning.recordCurrent(items, templates) { item, template ->
-                    takeLessonAudio(item, template, recorder, client, calibration.value)
+        if (!recording) {
+            scope.launch {
+                recording = true
+                try {
+                    withContext(Dispatchers.Default) {
+                        learning.recordCurrent(items, templates) { item, template ->
+                            takeLessonAudio(item, template, recorder, client, calibration.value) { fresh ->
+                                calibration.value = fresh
+                            }
+                        }
+                    }
+                } finally {
+                    recording = false
+                    revision += 1
                 }
             }
-            revision += 1
         }
     }
     val permissionRequest =
@@ -125,16 +152,18 @@ fun PolylectApp(
             }
         }
     val requestLessonRecord: () -> Unit = {
-        val granted =
-            ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) ==
-                PackageManager.PERMISSION_GRANTED
-        if (!granted) {
-            pendingLessonRecord = true
-            learning.note("请允许 Polylect 使用麦克风")
-            revision += 1
-            permissionRequest.launch(Manifest.permission.RECORD_AUDIO)
-        } else {
-            recordLesson()
+        if (!recording) {
+            val granted =
+                ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) ==
+                    PackageManager.PERMISSION_GRANTED
+            if (!granted) {
+                pendingLessonRecord = true
+                learning.note("请允许 Polylect 使用麦克风")
+                revision += 1
+                permissionRequest.launch(Manifest.permission.RECORD_AUDIO)
+            } else {
+                recordLesson()
+            }
         }
     }
 
@@ -163,8 +192,10 @@ fun PolylectApp(
         AppScreen.LESSON ->
             LessonScreen(
                 learning = learning,
+                items = items,
                 revision = revision,
                 contentVersion = BuildConfig.CONTENT_VERSION,
+                isRecording = recording,
                 onBackToCourse = {
                     learning.backToCourse()
                     revision += 1
@@ -299,6 +330,7 @@ fun CourseScreen(
 @Composable
 fun LessonScreen(
     learning: LearningState,
+    items: List<PracticeItem>,
     revision: Int,
     contentVersion: String,
     onBackToCourse: () -> Unit,
@@ -306,6 +338,7 @@ fun LessonScreen(
     onNextActivity: () -> Unit,
     onComplete: () -> Unit,
     onRecord: () -> Unit,
+    isRecording: Boolean = false,
 ) {
     val lesson = remember(revision) { learning.currentLessonOrNull() }
     val activities = remember(revision) { learning.currentActivities() }
@@ -352,6 +385,8 @@ fun LessonScreen(
             if (activity == null) {
                 Text("本课没有活动")
             } else {
+                val targetItem =
+                    items.firstOrNull { it.id == activity.practiceTargetId }
                 Card(modifier = Modifier.fillMaxWidth()) {
                     Column(modifier = Modifier.padding(16.dp)) {
                         Text(
@@ -362,12 +397,24 @@ fun LessonScreen(
                         Text(activity.title, style = MaterialTheme.typography.titleMedium)
                         Text("目标：${activity.objective}", style = MaterialTheme.typography.bodyMedium)
                         Text("说明：${activity.instruction}", style = MaterialTheme.typography.bodySmall)
-                        Text("内容：${activity.content}", style = MaterialTheme.typography.bodyMedium)
+                        practiceTargetHint(targetItem)?.let {
+                            Text(it, style = MaterialTheme.typography.titleSmall)
+                        }
+                        Text("内容：", style = MaterialTheme.typography.bodySmall)
+                        for (line in contentLines(activity.content)) {
+                            Text("· $line", style = MaterialTheme.typography.bodyMedium)
+                        }
                         Text(activityAudioNotice(activity), style = MaterialTheme.typography.bodySmall)
                         if (activity.fallback.isNotBlank()) {
                             Text("回退：${activity.fallback}", style = MaterialTheme.typography.bodySmall)
                         }
                         Text(lessonActionHint(activity), style = MaterialTheme.typography.bodyMedium)
+                        if (isRecording) {
+                            Text(
+                                "正在录音：请对着麦克风说上面的目标字；说完稍候，正在分析…",
+                                style = MaterialTheme.typography.bodyMedium,
+                            )
+                        }
                         if (activity.canRecord) {
                             if (activity.isTestMode) {
                                 Text(
@@ -408,10 +455,18 @@ fun LessonScreen(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    OutlinedButton(onClick = onPreviousActivity, modifier = Modifier.weight(1f)) {
+                    OutlinedButton(
+                        onClick = onPreviousActivity,
+                        enabled = !isRecording,
+                        modifier = Modifier.weight(1f),
+                    ) {
                         Text("上一活动")
                     }
-                    OutlinedButton(onClick = onNextActivity, modifier = Modifier.weight(1f)) {
+                    OutlinedButton(
+                        onClick = onNextActivity,
+                        enabled = !isRecording,
+                        modifier = Modifier.weight(1f),
+                    ) {
                         Text("下一活动")
                     }
                 }
@@ -419,12 +474,28 @@ fun LessonScreen(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    OutlinedButton(onClick = onComplete, modifier = Modifier.weight(1f)) {
+                    OutlinedButton(
+                        onClick = onComplete,
+                        enabled = !isRecording,
+                        modifier = Modifier.weight(1f),
+                    ) {
                         Text(if (activity.canRecord) "完成自检" else "完成自检（不录音）")
                     }
                     if (activity.canRecord) {
-                        Button(onClick = onRecord, modifier = Modifier.weight(1f)) {
-                            Text(if (activity.isTestMode) "录一条（测试）" else "录一条（练习）")
+                        Button(
+                            onClick = onRecord,
+                            enabled = !isRecording,
+                            modifier = Modifier.weight(1f),
+                        ) {
+                            Text(
+                                if (isRecording) {
+                                    "录音中…"
+                                } else if (activity.isTestMode) {
+                                    "录一条（测试）"
+                                } else {
+                                    "录一条（练习）"
+                                },
+                            )
                         }
                     }
                 }
