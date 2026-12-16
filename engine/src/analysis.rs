@@ -464,6 +464,25 @@ mod tests {
     }
 
     #[test]
+    fn session_take_quiet_normal_voice_remains_evaluable() {
+        // Quiet normal phonation is just a smaller clean signal; the
+        // gate must not confuse low amplitude with whisper (no voicing).
+        let mut quiet = synth(&[0.0, 0.0, 0.0, 0.0], 0.84);
+        for sample in &mut quiet.samples {
+            *sample *= 0.01;
+        }
+        let track = estimate(&quiet.samples, quiet.sample_rate).ok().flatten();
+        assert!(
+            matches!(
+                quality_gate(&quiet, track.as_ref(), 1.0),
+                Verdict::Evaluable
+            ),
+            "quiet normal voice must remain evaluable: {:?}",
+            quality_gate(&quiet, track.as_ref(), 1.0)
+        );
+    }
+
+    #[test]
     fn session_take_short_clean_word_in_long_take_is_evaluable() {
         // Even a short 0.5 s word inside a 2 s take must be judged on the
         // speech span, not on the empty padding around it.
