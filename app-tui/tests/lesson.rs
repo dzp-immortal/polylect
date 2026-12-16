@@ -148,7 +148,7 @@ fn test_lesson_flow_tui() {
     assert_eq!(app.view, View::Picker);
     app.key('1');
     assert_eq!(app.view, View::Practice);
-    assert!(app.render().contains("录音 r"));
+    assert!(app.render().contains("录音/重录 r"));
 }
 
 #[test]
@@ -159,6 +159,7 @@ fn lesson_practice_recording_reuses_diagnosis_feedback() {
     let text = app.render();
     assert!(text.contains("练习态录音"), "{text}");
     assert!(text.contains("复用现有诊断与反馈"), "{text}");
+    assert!(text.contains("不是整句评分"), "{text}");
     app.key('r');
     let progress = app
         .learning

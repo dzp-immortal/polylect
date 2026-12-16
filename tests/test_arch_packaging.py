@@ -30,7 +30,12 @@ class PkgbuildTest(unittest.TestCase):
 
     def test_source_is_one_pinned_tarball(self) -> None:
         source = field("source")
-        self.assertIn("archive/refs/tags/v0.0.1-preview.9.tar.gz", source)
+        self.assertIn(
+            "::https://github.com/dzp-immortal/polylect/archive/refs/tags/"
+            "v0.0.1-preview.9.tar.gz",
+            source,
+        )
+        self.assertNotIn("$REPOSITORY", source, "makepkg does not define $REPOSITORY")
         self.assertNotIn("git+", source, "a moving git source is not reproducible")
 
     def test_checksum_is_a_full_sha256(self) -> None:

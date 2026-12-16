@@ -181,6 +181,20 @@ fn session_advance_cycles_through_items() {
 }
 
 #[test]
+fn session_previous_cycles_backwards_and_wraps() {
+    let mut session = session_for("sc0001");
+    let total = session.items.len();
+    assert!(total > 1);
+    session.previous();
+    assert_eq!(session.index, total - 1);
+    for expected in (0..total - 1).rev() {
+        session.previous();
+        assert_eq!(session.index, expected);
+    }
+    assert_eq!(session.streak, 0);
+}
+
+#[test]
 fn session_practice_chain_is_empty_before_a_diagnosis() {
     let session = session_for("sc0001");
     assert_eq!(session.practice_chain(), Vec::<String>::new());

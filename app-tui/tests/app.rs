@@ -69,7 +69,7 @@ fn app_picks_a_scenario_and_shows_the_first_item() {
     assert_eq!(app.view, View::Practice);
     let session = app.session.as_ref().expect("session");
     assert_ne!(session.items.len(), 0);
-    text_contains(&app.render(), "录音 r");
+    text_contains(&app.render(), "录音/重录 r");
 }
 
 #[test]
@@ -191,6 +191,56 @@ fn app_next_item_advances() {
         .map(|session| session.index)
         .expect("session");
     assert_ne!(before, after);
+}
+
+#[test]
+fn app_previous_item_moves_back() {
+    let mut app = app();
+    app.key('d');
+    app.key('1');
+    app.key('n');
+    let after_next = app
+        .session
+        .as_ref()
+        .map(|session| session.index)
+        .expect("session");
+    app.key('p');
+    let after_prev = app
+        .session
+        .as_ref()
+        .map(|session| session.index)
+        .expect("session");
+    assert_ne!(after_next, after_prev);
+    let text = app.render();
+    text_contains(&text, "上一条 p");
+    text_contains(&text, "下一条 n");
+}
+
+#[test]
+fn app_can_re_record_the_current_item() {
+    let mut app = App::new(
+        CONTENT,
+        TEMPLATES,
+        &scenarios(),
+        Box::new(ScriptedRecorder::new(vec![
+            Recording {
+                samples: vec![0.0; 16_000],
+                sample_rate: 16_000,
+            },
+            Recording {
+                samples: vec![0.0; 16_000],
+                sample_rate: 16_000,
+            },
+        ])),
+    );
+    app.key('d');
+    app.key('1');
+    app.key('r');
+    app.key('r');
+    let session = app.session.as_ref().expect("session");
+    assert_eq!(session.takes, 2, "second r re-records the same item");
+    assert_eq!(session.index, 0);
+    text_contains(&app.render(), "录音/重录 r");
 }
 
 #[test]

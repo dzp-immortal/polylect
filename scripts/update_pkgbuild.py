@@ -53,7 +53,7 @@ def update(text: str, tag: str, checksum: str) -> str:
     text = re.sub(r"^pkgver=.*$", f"pkgver={version}", text, flags=re.MULTILINE)
     text = re.sub(
         r'^source=\(".*"\)$',
-        f'source=("$pkgname-$pkgver.tar.gz::$REPOSITORY/archive/refs/tags/{tag}.tar.gz")',
+        f'source=("$pkgname-$pkgver.tar.gz::{REPOSITORY}/archive/refs/tags/{tag}.tar.gz")',
         text,
         flags=re.MULTILINE,
     )

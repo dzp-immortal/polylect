@@ -137,6 +137,28 @@ class LessonFlowTest {
     }
 
     @Test
+    fun lesson_action_hint_explains_no_audio_and_record_paths() {
+        val learning = LearningState(lessonsText(), activitiesText())
+        assertTrue(learning.openLessonById("les-sc0001-01"))
+        val reading = learning.currentActivityOrNull()!!
+        assertFalse(reading.canRecord)
+        val readingHint = lessonActionHint(reading)
+        assertTrue(readingHint.contains("阅读/理解"))
+        assertTrue(readingHint.contains("不录音"))
+        assertTrue(readingHint.contains("暂无真人示范音频"))
+
+        assertTrue(learning.openLessonById("les-sc0001-03"))
+        val practice = learning.currentActivityOrNull()!!
+        assertTrue(practice.canRecord)
+        assertTrue(lessonActionHint(practice).contains("录一条（练习）"))
+
+        assertTrue(learning.openLessonById("les-sc0001-04"))
+        val test = learning.currentActivityOrNull()!!
+        assertTrue(test.isTestMode)
+        assertTrue(lessonActionHint(test).contains("录一条（测试）"))
+    }
+
+    @Test
     fun lesson_test_mode_records_first_test_and_retries_as_practice() {
         val learning = LearningState(lessonsText(), activitiesText())
         val items = PracticeItem.parse(contentText())

@@ -93,9 +93,18 @@ jobs:
           file="polylect-tui-${version}-x86_64-linux.tar.gz"
           echo "path=$file" >> "$GITHUB_OUTPUT"
           echo "sha=$(sha256sum "$file" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      # Regenerate the PKGBUILD checksum for the release tag being built.
+      # A tag's own PKGBUILD cannot contain its own archive checksum (that
+      # would be a hash fixed-point), so compute it before makepkg runs.
+      - name: Refresh Arch PKGBUILD for release tag
+        run: |
+          tag="${{ github.ref_name }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            tag="${{ inputs.tag }}"
+          fi
+          python3 scripts/update_pkgbuild.py --tag "$tag"
       # makepkg refuses to run as root and needs an Arch userland, so the
       # package is built in an Arch container rather than on the runner.
-      # The PKGBUILD's checksum already pins the source tarball.
       - name: Build the Arch package
         run: |
           rm -rf dist/arch

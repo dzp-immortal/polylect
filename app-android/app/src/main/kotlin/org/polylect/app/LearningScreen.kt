@@ -45,7 +45,8 @@ fun courseOverviewLines(learning: LearningState): List<String> {
     val (done, total) = learning.overallCompletion()
     val lines = mutableListOf<String>()
     lines += "总进度：$done/$total 活动"
-    lines += "无真人音频提示：文本回退只完成理解/自检，听力目标保持待补，不冒充听力训练。"
+    lines += "用法：选课 → 看活动内容 → 无录音活动点「完成自检（不录音）」；带录音活动点「录一条」。"
+    lines += "无真人音频提示：当前没有可播放示范音；文本回退只完成理解/自检，听力目标保持待补，不冒充听力训练。"
     for (lesson in learning.curriculum.lessons) {
         val (lessonDone, lessonTotal) = learning.lessonCompletion(lesson)
         lines +=
@@ -58,6 +59,17 @@ fun courseOverviewLines(learning: LearningState): List<String> {
     }
     return lines
 }
+
+/** One-line next step so a beginner knows how to use the activity. */
+fun lessonActionHint(activity: Activity): String =
+    when {
+        activity.canRecord && activity.isTestMode ->
+            "下一步：先看内容；首次测试点「录一条（测试）」记录第一次尝试；也可点「完成自检」。"
+        activity.canRecord ->
+            "下一步：先看上面的内容；可点「录一条（练习）」跟读目标，或点「完成自检」。"
+        else ->
+            "下一步：先看上面的目标、说明和内容；本活动只需阅读/理解，然后点「完成自检（不录音）」；当前版本暂无真人示范音频。"
+    }
 
 /** Audio status text; missing/synthetic never claims listening mastery. */
 fun activityAudioNotice(activity: Activity): String =
@@ -355,6 +367,7 @@ fun LessonScreen(
                         if (activity.fallback.isNotBlank()) {
                             Text("回退：${activity.fallback}", style = MaterialTheme.typography.bodySmall)
                         }
+                        Text(lessonActionHint(activity), style = MaterialTheme.typography.bodyMedium)
                         if (activity.canRecord) {
                             if (activity.isTestMode) {
                                 Text(
@@ -363,13 +376,14 @@ fun LessonScreen(
                                 )
                             } else {
                                 Text(
-                                    "练习态录音：可选（不强制）· 目标 ${activity.practiceTargetId.orEmpty()} · 复用现有诊断与反馈",
+                                    "练习态录音（可选）：复用现有诊断与反馈；当前引擎只检查单字声调，" +
+                                        "目标 ${activity.practiceTargetId.orEmpty()}，不是整句评分",
                                     style = MaterialTheme.typography.bodySmall,
                                 )
                             }
                         } else {
                             Text(
-                                "本活动不录音：按「完成自检」继续（不生成掌握度 Attempt）",
+                                "本活动不录音：按「完成自检（不录音）」继续（不生成掌握度 Attempt）",
                                 style = MaterialTheme.typography.bodySmall,
                             )
                         }
@@ -406,7 +420,7 @@ fun LessonScreen(
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
                     OutlinedButton(onClick = onComplete, modifier = Modifier.weight(1f)) {
-                        Text("完成自检")
+                        Text(if (activity.canRecord) "完成自检" else "完成自检（不录音）")
                     }
                     if (activity.canRecord) {
                         Button(onClick = onRecord, modifier = Modifier.weight(1f)) {

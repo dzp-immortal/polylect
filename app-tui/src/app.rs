@@ -1,13 +1,17 @@
 //! Interactive session loop (T25c prep).
 //!
-//! The app has three views: scenario picker, practice, and the can-do
-//! map. Keys:
+//! The app has course-first learning views plus the legacy scenario
+//! picker, single-character practice and can-do map. Keys:
 //!
-//! - `1`..`6` — pick a scenario (picker)
-//! - `r` — record one take (practice)
+//! - `j/k`, `l`/space — select/open a course lesson (course)
+//! - `n/p`, `s`, `r` — next/previous activity, self-check, record (lesson)
+//! - `1`..`6` — pick a scenario (legacy picker)
+//! - `r` — record or re-record one take (legacy practice)
 //! - `c` — cycle confidence gesture (practice)
-//! - `n` — next item (practice)
+//! - `p/n` — previous/next item (legacy practice)
 //! - `t` — toggle the can-do map
+//! - `d` — old single-character diagnostic entry
+//! - `b` — back to course
 //! - `q` — quit
 //!
 //! Recording is injected as a [`Recorder`], so the loop is testable.
@@ -234,6 +238,11 @@ impl App {
             'n' | 'N' => {
                 if let Some(session) = &mut self.session {
                     session.advance();
+                }
+            }
+            'p' | 'P' => {
+                if let Some(session) = &mut self.session {
+                    session.previous();
                 }
             }
             _ => {}
@@ -497,7 +506,7 @@ impl App {
                 } else {
                     let target = activity.practice_target_id.as_deref().unwrap_or("");
                     lines.push(Line::from(format!(
-                        "练习态录音：可选（不强制）· 目标 {target} · 复用现有诊断与反馈"
+                        "练习态录音（可选）：复用现有诊断与反馈；当前引擎只检查单字声调，目标 {target}，不是整句评分"
                     )));
                 }
             } else {
@@ -601,7 +610,7 @@ impl App {
             areas[0],
         );
         let gesture = format!(
-            "录音 r   置信度 c（{}）   下一条 n   地图 t   退出 q",
+            "录音/重录 r   置信度 c（{}）   上一条 p   下一条 n   地图 t   退出 q",
             self.confidence.label()
         );
         frame.render_widget(Paragraph::new(gesture), areas[1]);
@@ -702,7 +711,7 @@ fn practice_feedback(session: &Session, error: Option<&str>) -> Vec<ratatui::tex
     use ratatui::text::{Line, Span};
     let mut lines: Vec<Line<'static>> = Vec::new();
     match &session.phase {
-        SessionPhase::Ready => lines.push(Line::from("按 r 录音。")),
+        SessionPhase::Ready => lines.push(Line::from("按 r 录音；录完可再按 r 重录当前字。")),
         SessionPhase::Recording => lines.push(Line::from("录音中…")),
         SessionPhase::Refused { line, .. } => {
             lines.push(Line::from(Span::styled(

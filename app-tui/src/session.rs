@@ -357,6 +357,17 @@ impl Session {
         self.perception_failed = false;
     }
 
+    /// Move to the previous item, wrapping at the first item.
+    pub fn previous(&mut self) {
+        if self.items.is_empty() {
+            return;
+        }
+        self.index = (self.index + self.items.len() - 1) % self.items.len();
+        self.phase = SessionPhase::Ready;
+        self.streak = 0;
+        self.perception_failed = false;
+    }
+
     /// Run one take through the gate and diagnosis.
     ///
     /// # Errors

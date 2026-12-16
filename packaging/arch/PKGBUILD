@@ -28,7 +28,7 @@ makedepends=('cargo' 'rust>=1.88')
 # The release profile uses fat LTO; letting makepkg add its own LTO on
 # top doubles build time for no gain.
 options=('!lto')
-source=("$pkgname-$pkgver.tar.gz::$REPOSITORY/archive/refs/tags/v0.0.1-preview.9.tar.gz")
+source=("$pkgname-$pkgver.tar.gz::https://github.com/dzp-immortal/polylect/archive/refs/tags/v0.0.1-preview.9.tar.gz")
 sha256sums=('23ebf17d4a4a912b1b2052baae84686100c25e2e4f491aad3c6bac25890f71c2')
 
 prepare() {
