@@ -13,7 +13,6 @@ AUDIO = APP / "src" / "main" / "kotlin" / "org" / "polylect" / "app" / "AudioCon
 MANIFEST = APP / "src" / "main" / "AndroidManifest.xml"
 APP_BUILD = APP / "build.gradle.kts"
 FIXTURE = ROOT / "engine" / "tests" / "fixtures" / "takes.tsv"
-ASSET = APP / "src" / "main" / "assets" / "takes.tsv"
 CONTENT = APP / "src" / "main" / "assets" / "content.tsv"
 TEMPLATES = APP / "src" / "main" / "assets" / "tone_templates.tsv"
 LESSONS = APP / "src" / "main" / "assets" / "lessons.tsv"
@@ -77,12 +76,16 @@ class BuildTest(unittest.TestCase):
         self.assertIn("x86_64", text)
 
     def test_release_minify_is_explicit(self) -> None:
-        self.assertIn("isMinifyEnabled = false", read(APP_BUILD))
+        text = read(APP_BUILD)
+        self.assertIn("isMinifyEnabled = true", text)
+        self.assertIn('create("preview")', text)
+        self.assertNotIn("ui-tooling", text)
 
 
 class ContentTest(unittest.TestCase):
-    def test_asset_is_the_shared_fixture(self) -> None:
-        self.assertEqual(read(FIXTURE), read(ASSET))
+    def test_fixture_is_not_shipped_as_a_main_asset(self) -> None:
+        self.assertTrue(FIXTURE.is_file())
+        self.assertFalse((APP / "src" / "main" / "assets" / "takes.tsv").exists())
 
     def test_practice_content_matches_the_tui(self) -> None:
         self.assertEqual(read(TUI_CONTENT), read(CONTENT))

@@ -48,19 +48,19 @@ jobs:
           sudo apt-get install -y --no-install-recommends libasound2-dev pkg-config
       - name: Build the native engine
         run: python3 scripts/build_android.py
-      - name: Assemble the debug APK
+      - name: Assemble the minified preview APK
         id: assemble
         run: |
           cd app-android
           set -o pipefail
-          ./gradlew --no-daemon --stacktrace assembleDebug 2>&1 | tee /tmp/assemble.log
+          ./gradlew --no-daemon --stacktrace assemblePreview 2>&1 | tee /tmp/assemble.log
       # Action logs need authentication to read; the job summary is
       # public, so a failure has to put its own tail there.
       - name: Show the build tail on failure
         if: failure()
         run: |
           {
-            echo "### assembleDebug failed"
+            echo "### assemblePreview failed"
             echo '```'
             tail -n 80 /tmp/assemble.log || true
             echo '```'
@@ -70,7 +70,7 @@ jobs:
         run: |
           version=$(cat VERSION)
           target="polylect-${version}-preview-debug.apk"
-          cp "app-android/app/build/outputs/apk/debug/app-debug.apk" "$target"
+          cp "app-android/app/build/outputs/apk/preview/app-preview.apk" "$target"
           sha=$(sha256sum "$target" | cut -d' ' -f1)
           echo "path=$target" >> "$GITHUB_OUTPUT"
           echo "sha=$sha" >> "$GITHUB_OUTPUT"

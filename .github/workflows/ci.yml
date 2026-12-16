@@ -96,7 +96,6 @@ jobs:
               "VERSION",
               "app-android/app/build.gradle.kts",
               "app-android/app/src/main/AndroidManifest.xml",
-              "app-android/app/src/main/assets/takes.tsv",
               "app-android/app/src/main/assets/content.tsv",
               "app-android/app/src/main/assets/tone_templates.tsv",
               "app-android/app/src/main/assets/lessons.tsv",

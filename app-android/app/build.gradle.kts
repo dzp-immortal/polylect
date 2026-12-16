@@ -26,8 +26,17 @@ android {
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+        }
+        // Preview builds keep the debug signing key so they are installable
+        // without the release keystore, but use R8 like release so the
+        // downloadable APK does not carry Compose tooling or dead code.
+        create("preview") {
+            initWith(getByName("release"))
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += listOf("release")
         }
     }
 
@@ -54,8 +63,11 @@ android {
     sourceSets {
         getByName("main") {
             jniLibs.srcDirs("src/main/jniLibs")
-            // The shared take fixture is also a unit-test resource.
-            resources.srcDirs("src/main/assets")
+        }
+        // Unit tests load the shared fixture from test resources; it is
+        // not shipped in the APK and must not be packaged twice.
+        getByName("test") {
+            resources.srcDirs("src/main/assets", "../../engine/tests/fixtures")
         }
     }
 
@@ -80,8 +92,6 @@ dependencies {
     implementation(platform("androidx.compose:compose-bom:2024.12.01"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.material3:material3")
-    implementation("androidx.compose.ui:ui-tooling-preview")
-    debugImplementation("androidx.compose.ui:ui-tooling")
 
     implementation("net.java.dev.jna:jna:5.18.1@aar")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")

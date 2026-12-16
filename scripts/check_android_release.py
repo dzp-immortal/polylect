@@ -108,8 +108,12 @@ def check_apk(errors: list[str], apk: Path) -> None:
             size = archive.getinfo(member).file_size
             if size < MIN_LIBRARY_BYTES:
                 errors.append(f"APK {member} looks too small ({size} bytes)")
+        if "assets/takes.tsv" in names or "takes.tsv" in names:
+            errors.append("test fixture takes.tsv must not be packaged in the APK")
+        for name in ("content.tsv", "tone_templates.tsv", "lessons.tsv", "activities.tsv"):
+            if name in names:
+                errors.append(f"APK asset {name} is duplicated at archive root")
         for asset_name, source in (
-            ("assets/takes.tsv", FIXTURE),
             ("assets/content.tsv", CONTENT),
             ("assets/tone_templates.tsv", TEMPLATES),
             ("assets/lessons.tsv", LESSONS),

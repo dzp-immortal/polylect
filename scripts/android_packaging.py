@@ -26,7 +26,6 @@ ROOT_BUILD = ANDROID / "build.gradle.kts"
 GRADLE_WRAPPER = ANDROID / "gradle" / "wrapper" / "gradle-wrapper.properties"
 CARGO_LOCK = ROOT / "Cargo.lock"
 FIXTURE = ROOT / "engine" / "tests" / "fixtures" / "takes.tsv"
-ASSET = APP / "src" / "main" / "assets" / "takes.tsv"
 CONTENT = APP / "src" / "main" / "assets" / "content.tsv"
 TEMPLATES = APP / "src" / "main" / "assets" / "tone_templates.tsv"
 LESSONS = APP / "src" / "main" / "assets" / "lessons.tsv"
@@ -110,8 +109,8 @@ def check_dependencies(errors: list[str]) -> None:
     for marker in DEVICE_ML_MARKERS:
         if marker in lowered:
             errors.append(f"build.gradle.kts: ML runtime dependency {marker}")
-    if "isMinifyEnabled = false" not in text:
-        errors.append("build.gradle.kts: release minify setting must be explicit")
+    if "isMinifyEnabled = true" not in text:
+        errors.append("build.gradle.kts: release/preview minify setting must be enabled")
 
 
 def check_toolchain(errors: list[str]) -> None:
@@ -159,12 +158,8 @@ def check_libs(errors: list[str]) -> None:
 def check_content(errors: list[str]) -> None:
     if not FIXTURE.is_file():
         errors.append("missing engine/tests/fixtures/takes.tsv")
-        return
-    if not ASSET.is_file():
-        errors.append("missing app/src/main/assets/takes.tsv")
-        return
-    if read(FIXTURE) != read(ASSET):
-        errors.append("app asset takes.tsv is not the shared fixture")
+    if (APP / "src" / "main" / "assets" / "takes.tsv").exists():
+        errors.append("takes.tsv is a test fixture and must not ship in main assets")
     for asset, source, label in (
         (CONTENT, TUI_CONTENT, "content.tsv"),
         (TEMPLATES, TUI_TEMPLATES, "tone_templates.tsv"),
