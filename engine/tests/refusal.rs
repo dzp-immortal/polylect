@@ -114,6 +114,9 @@ fn measurement_refusal_reason_and_suggestion_are_shown() {
         assert!(suggestion.len() > 6, "suggestion too short: {suggestion}");
         assert_ne!(label, suggestion);
     }
+    let whisper = RefusalReason::LowVoicedRatio;
+    assert!(whisper.label().contains("耳语"));
+    assert!(whisper.suggestion().contains("不要耳语"));
 }
 
 #[test]

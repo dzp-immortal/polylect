@@ -27,6 +27,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -46,6 +47,7 @@ fun courseOverviewLines(learning: LearningState): List<String> {
     val lines = mutableListOf<String>()
     lines += "总进度：$done/$total 活动"
     lines += "用法：选课 → 看活动内容 → 无录音活动点「完成自检（不录音）」；带录音活动点「录一条」。"
+    lines += "录音提示：正常出声、不要耳语；小声或耳语会被拒评（不计失败），可调整麦克风距离/音量后重录。"
     lines += "无真人音频提示：当前没有可播放示范音；文本回退只完成理解/自检，听力目标保持待补，不冒充听力训练。"
     for (lesson in learning.curriculum.lessons) {
         val (lessonDone, lessonTotal) = learning.lessonCompletion(lesson)
@@ -81,9 +83,9 @@ fun practiceTargetHint(item: PracticeItem?): String? =
 fun lessonActionHint(activity: Activity): String =
     when {
         activity.canRecord && activity.isTestMode ->
-            "下一步：先看内容；首次测试点「录一条（测试）」记录第一次尝试；也可点「完成自检」。"
+            "下一步：先看内容；首次测试点「录一条（测试）」记录第一次尝试；也可点「完成自检」。录音时正常出声，不要耳语。"
         activity.canRecord ->
-            "下一步：先看上面的内容；可点「录一条（练习）」跟读目标，或点「完成自检」。"
+            "下一步：先看上面的内容；可点「录一条（练习）」跟读目标，或点「完成自检」。录音时正常出声，不要耳语。"
         else ->
             "下一步：先看上面的目标、说明和内容；本活动只需阅读/理解，然后点「完成自检（不录音）」；当前版本暂无真人示范音频。"
     }
@@ -215,16 +217,21 @@ fun PolylectApp(
                 onRecord = requestLessonRecord,
             )
         AppScreen.DIAGNOSTIC ->
-            PracticeApp(
-                items = items,
-                templates = templates,
-                recorder = recorder,
-                client = client,
-                onBackToCourse = {
-                    learning.backToCourse()
-                    revision += 1
-                },
-            )
+            // Read `revision` inside this branch so the callback below can
+            // trigger a recomposition; otherwise `learning.screen` is a
+            // plain object and the "返回课程" button appears dead.
+            key(revision) {
+                PracticeApp(
+                    items = items,
+                    templates = templates,
+                    recorder = recorder,
+                    client = client,
+                    onBackToCourse = {
+                        learning.backToCourse()
+                        revision += 1
+                    },
+                )
+            }
     }
 }
 
@@ -411,7 +418,7 @@ fun LessonScreen(
                         Text(lessonActionHint(activity), style = MaterialTheme.typography.bodyMedium)
                         if (isRecording) {
                             Text(
-                                "正在录音：请对着麦克风说上面的目标字；说完稍候，正在分析…",
+                                "正在录音：正常出声（不要耳语），说上面的目标字；说完稍候，正在分析…",
                                 style = MaterialTheme.typography.bodyMedium,
                             )
                         }

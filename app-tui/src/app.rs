@@ -11,7 +11,8 @@
 //! - `p/n` — previous/next item (legacy practice)
 //! - `t` — toggle the can-do map
 //! - `d` — old single-character diagnostic entry
-//! - `b` — back to course
+//! - `b` — back to course from any view
+//! - `Esc` — step back (map/practice/picker -> previous screen)
 //! - `q` — quit
 //!
 //! Recording is injected as a [`Recorder`], so the loop is testable.
@@ -176,6 +177,25 @@ impl App {
         } else {
             self.map_return = self.view;
             self.view = View::Map;
+        }
+    }
+
+    /// Step back one screen (Esc). Returns whether the view changed.
+    pub fn back(&mut self) -> bool {
+        match self.view {
+            View::Course => false,
+            View::Lesson | View::Picker => {
+                self.view = View::Course;
+                true
+            }
+            View::Practice => {
+                self.view = View::Picker;
+                true
+            }
+            View::Map => {
+                self.view = self.map_return;
+                true
+            }
         }
     }
 
@@ -374,6 +394,7 @@ impl App {
             )),
             Line::from("无真人音频提示：文本回退只完成理解/自检，听力目标保持待补，不冒充听力训练。"),
             Line::from("用法：先看活动内容；无录音活动按 s 完成自检；带录音活动才按 r 录当前单字。"),
+            Line::from("录音提示：正常出声、不要耳语；耳语没有稳定声调，会被拒评，不算失败。"),
             Line::from(""),
         ];
         let mut last_unit = String::new();
@@ -585,7 +606,7 @@ impl App {
                 Style::default().add_modifier(Modifier::BOLD),
             )),
             Line::from(""),
-            Line::from("选一个场景（按 1–6），t 看 can-do 地图，q 退出。"),
+            Line::from("选一个场景（按 1–6），t 看 can-do 地图，b/Esc 返回课程，q 退出。"),
             Line::from(""),
         ];
         for (index, scenario) in self.scenarios.iter().enumerate() {
@@ -636,7 +657,7 @@ impl App {
             areas[0],
         );
         let gesture = format!(
-            "录音/重录 r   置信度 c（{}）   上一条 p   下一条 n   地图 t   退出 q",
+            "录音/重录 r   置信度 c（{}）   上一条 p   下一条 n   地图 t   b 返回课程（Esc 返回场景选择）   q 退出",
             self.confidence.label()
         );
         frame.render_widget(Paragraph::new(gesture), areas[1]);
@@ -687,7 +708,7 @@ impl App {
             }
         }
         lines.push(Line::from(""));
-        lines.push(Line::from("t 返回  q 退出"));
+        lines.push(Line::from("t 返回  b/Esc 返回课程  q 退出"));
         frame.render_widget(Paragraph::new(lines).block(Block::bordered()), frame.area());
     }
 }
@@ -737,7 +758,9 @@ fn practice_feedback(session: &Session, error: Option<&str>) -> Vec<ratatui::tex
     use ratatui::text::{Line, Span};
     let mut lines: Vec<Line<'static>> = Vec::new();
     match &session.phase {
-        SessionPhase::Ready => lines.push(Line::from("按 r 录音；录完可再按 r 重录当前字。")),
+        SessionPhase::Ready => lines.push(Line::from(
+            "按 r 录音（正常出声，不要耳语）；录完可再按 r 重录当前字。",
+        )),
         SessionPhase::Recording => lines.push(Line::from("录音中…")),
         SessionPhase::Refused { line, .. } => {
             lines.push(Line::from(Span::styled(
@@ -893,7 +916,7 @@ pub fn run_interactive(app: &mut App) -> std::io::Result<()> {
                     app.key(character);
                 }
                 if key.code == KeyCode::Esc {
-                    app.quit = true;
+                    app.back();
                 }
             }
         }

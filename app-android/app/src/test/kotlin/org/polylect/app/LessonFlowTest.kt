@@ -78,6 +78,7 @@ class LessonFlowTest {
         val overview = courseOverviewLines(learning)
         assertTrue(overview.any { it.contains("总进度") })
         assertTrue(overview.any { it.contains("无真人音频") })
+        assertTrue(overview.any { it.contains("耳语") })
         assertTrue(overview.any { it.contains("能点一杯饮料并确认价格") })
         assertTrue(overview.any { it.contains("知道先理解、再辨听、再产出的学习顺序") })
         assertTrue(overview.any { it.contains("can-do 地图") })
@@ -114,6 +115,8 @@ class LessonFlowTest {
         assertEquals(1 to 52, learning.overallCompletion())
         learning.openDiagnostic()
         assertEquals(AppScreen.DIAGNOSTIC, learning.screen)
+        learning.backToCourse()
+        assertEquals(AppScreen.COURSE, learning.screen)
 
         val items = PracticeItem.parse(contentText())
         val templates = ToneTemplate.parse(templatesText())
@@ -169,6 +172,7 @@ class LessonFlowTest {
         val practice = learning.currentActivityOrNull()!!
         assertTrue(practice.canRecord)
         assertTrue(lessonActionHint(practice).contains("录一条（练习）"))
+        assertTrue(lessonActionHint(practice).contains("不要耳语"))
 
         assertTrue(learning.openLessonById("les-sc0001-04"))
         val test = learning.currentActivityOrNull()!!

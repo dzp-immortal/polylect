@@ -62,6 +62,39 @@ fn app_diagnostic_entry_keeps_the_scenario_picker() {
 }
 
 #[test]
+fn app_can_go_back_from_legacy_modes() {
+    let mut app = app();
+    app.key('d');
+    assert_eq!(app.view, View::Picker);
+    text_contains(&app.render(), "b/Esc 返回课程");
+    assert!(app.back());
+    assert_eq!(app.view, View::Course);
+
+    app.key('d');
+    app.key('1');
+    assert_eq!(app.view, View::Practice);
+    text_contains(&app.render(), "b 返回课程");
+    text_contains(&app.render(), "Esc 返回场景选择");
+    assert!(app.back());
+    assert_eq!(app.view, View::Picker);
+    assert!(app.back());
+    assert_eq!(app.view, View::Course);
+    assert!(!app.back(), "course is the top screen for Esc");
+
+    app.key('t');
+    assert_eq!(app.view, View::Map);
+    text_contains(&app.render(), "b/Esc 返回课程");
+    assert!(app.back());
+    assert_eq!(app.view, View::Course);
+
+    // `b` remains a direct course jump from the old diagnostic practice.
+    app.key('d');
+    app.key('1');
+    app.key('b');
+    assert_eq!(app.view, View::Course);
+}
+
+#[test]
 fn app_picks_a_scenario_and_shows_the_first_item() {
     let mut app = app();
     app.key('d');

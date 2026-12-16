@@ -154,7 +154,7 @@ fun PracticeScreen(
             }
             if (isRecording) {
                 Text(
-                    "正在录音：请对着麦克风说上面的字，说完稍候（正在分析）…",
+                    "正在录音：正常出声（不要耳语），说上面的字，说完稍候（正在分析）…",
                     style = MaterialTheme.typography.bodyMedium,
                 )
             }

@@ -43,8 +43,8 @@ impl RefusalReason {
     #[must_use]
     pub fn label(self) -> &'static str {
         match self {
-            Self::LowSnr => "环境噪声太大",
-            Self::LowVoicedRatio => "没有检测到足够的嗓音",
+            Self::LowSnr => "声音太小或环境噪声太大",
+            Self::LowVoicedRatio => "没有检测到稳定嗓音（耳语/气声无法测声调）",
             Self::Clipping => "录音过载削波",
             Self::Duration => "录音时长不合适",
         }
@@ -54,8 +54,8 @@ impl RefusalReason {
     #[must_use]
     pub fn suggestion(self) -> &'static str {
         match self {
-            Self::LowSnr => "换到安静的地方，麦克风离嘴 10–15 厘米再录一次",
-            Self::LowVoicedRatio => "先正常发声（不要耳语），说完整个词再停",
+            Self::LowSnr => "靠近麦克风 10–15 厘米、正常出声再录一次；仍失败就换到更安静的地方",
+            Self::LowVoicedRatio => "请正常出声，不要耳语或气声；说完整个字再停",
             Self::Clipping => "离麦克风远一点或把输入音量调低，避免爆音",
             Self::Duration => "按提示的长度说：一个词不要拖长或截断",
         }
