@@ -29,7 +29,7 @@ makedepends=('cargo' 'rust>=1.88')
 # top doubles build time for no gain.
 options=('!lto')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/dzp-immortal/polylect/archive/refs/tags/v0.0.1-preview.9.tar.gz")
-sha256sums=('901c68f74f6ded3996c8475ccab67b96329d7b2db246872396fa9685c0f11ff5')
+sha256sums=('fcc12bc4e6ffb297bc5839cc3b984ded8aea47d39e9b58f4b950aa67d0fdbebe')
 
 prepare() {
   cd "$srcdir/polylect-0.0.1-preview.9"
