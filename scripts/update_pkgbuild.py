@@ -5,7 +5,7 @@ The PKGBUILD must point at one immutable tarball with a matching checksum.
 Both are derived from the tag, so a bump is a one-line change of `TAG`
 followed by this script. Run from the repository root:
 
-    python3 scripts/update_pkgbuild.py --tag v0.0.1-preview.3
+    python3 scripts/update_pkgbuild.py --tag v0.0.1-preview.9
     python3 scripts/update_pkgbuild.py --check
 """
 
@@ -73,7 +73,7 @@ def current_tag(text: str) -> str | None:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--tag", help="release tag, e.g. v0.0.1-preview.3")
+    parser.add_argument("--tag", help="release tag, e.g. v0.0.1-preview.9")
     parser.add_argument("--check", action="store_true", help="verify the checksum only")
     args = parser.parse_args()
 

@@ -17,7 +17,7 @@
 # Audio goes through ALSA; on PipeWire systems install `pipewire-alsa`.
 
 pkgname=polylect-tui
-pkgver=0.0.1preview.3
+pkgver=0.0.1preview.9
 pkgrel=1
 pkgdesc="Terminal workshop for the polylect Shanghai pronunciation trainer"
 arch=('x86_64' 'aarch64')
@@ -28,26 +28,26 @@ makedepends=('cargo' 'rust>=1.88')
 # The release profile uses fat LTO; letting makepkg add its own LTO on
 # top doubles build time for no gain.
 options=('!lto')
-source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v0.0.1-preview.3.tar.gz")
-sha256sums=('dc684fb6d7e77a824ce1f01367f3d77d3044aa4a4d87138de9c45268d6163e30')
+source=("$pkgname-$pkgver.tar.gz::$REPOSITORY/archive/refs/tags/v0.0.1-preview.9.tar.gz")
+sha256sums=('23ebf17d4a4a912b1b2052baae84686100c25e2e4f491aad3c6bac25890f71c2')
 
 prepare() {
-  cd "$srcdir/polylect-0.0.1-preview.3"
+  cd "$srcdir/polylect-0.0.1-preview.9"
   cargo fetch --locked
 }
 
 build() {
-  cd "$srcdir/polylect-0.0.1-preview.3"
+  cd "$srcdir/polylect-0.0.1-preview.9"
   cargo build --frozen --release -p app-tui
 }
 
 check() {
-  cd "$srcdir/polylect-0.0.1-preview.3"
+  cd "$srcdir/polylect-0.0.1-preview.9"
   cargo test --frozen -p app-tui
 }
 
 package() {
-  cd "$srcdir/polylect-0.0.1-preview.3"
+  cd "$srcdir/polylect-0.0.1-preview.9"
   install -Dm755 target/release/app-tui "$pkgdir/usr/bin/polylect-tui"
   install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
   install -Dm644 README.md "$pkgdir/usr/share/doc/$pkgname/README.md"

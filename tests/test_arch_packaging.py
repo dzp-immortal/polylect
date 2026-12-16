@@ -23,14 +23,14 @@ def field(name: str) -> str:
 
 class PkgbuildTest(unittest.TestCase):
     def test_preview_version_sorts_below_the_release(self) -> None:
-        # Arch vercmp: 0.0.1preview.3 < 0.0.1, but 0.0.1.preview.3 > 0.0.1.
+        # Arch vercmp: 0.0.1preview.9 < 0.0.1, but 0.0.1.preview.9 > 0.0.1.
         # A dot before "preview" would let a preview outrank the release.
-        self.assertEqual(field("pkgver"), "0.0.1preview.3")
+        self.assertEqual(field("pkgver"), "0.0.1preview.9")
         self.assertNotIn(".preview", field("pkgver"))
 
     def test_source_is_one_pinned_tarball(self) -> None:
         source = field("source")
-        self.assertIn("archive/refs/tags/v0.0.1-preview.3.tar.gz", source)
+        self.assertIn("archive/refs/tags/v0.0.1-preview.9.tar.gz", source)
         self.assertNotIn("git+", source, "a moving git source is not reproducible")
 
     def test_checksum_is_a_full_sha256(self) -> None:

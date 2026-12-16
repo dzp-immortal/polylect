@@ -12,7 +12,7 @@
 |---|---|
 | `polylect-0.0.1-preview-debug.apk` | Android（arm64-v8a、x86_64） |
 | `polylect-tui-0.0.1-x86_64-linux.tar.gz` | 任意 Linux 桌面，解压即用 |
-| `polylect-tui-0.0.1preview.3-1-x86_64.pkg.tar.zst` | Arch Linux 包 |
+| `polylect-tui-0.0.1preview.9-1-x86_64.pkg.tar.zst` | Arch Linux 包 |
 
 ### Android
 
@@ -33,7 +33,7 @@ tar xzf polylect-tui-0.0.1-x86_64-linux.tar.gz
 ### Arch Linux
 
 ```bash
-sudo pacman -U polylect-tui-0.0.1preview.3-1-x86_64.pkg.tar.zst
+sudo pacman -U polylect-tui-0.0.1preview.9-1-x86_64.pkg.tar.zst
 polylect-tui
 ```
 
@@ -69,5 +69,5 @@ polylect-tui
 
 ```bash
 sha256sum polylect-0.0.1-preview-debug.apk
-sha256sum polylect-tui-0.0.1preview.3-1-x86_64.pkg.tar.zst
+sha256sum polylect-tui-0.0.1preview.9-1-x86_64.pkg.tar.zst
 ```
