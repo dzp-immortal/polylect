@@ -160,6 +160,13 @@ class CurriculumError(ValueError):
     """Raised when the curriculum cannot be built from the pack."""
 
 
+def _is_synthetic_audio(asset: dict[str, Any]) -> bool:
+    """Prefer human audio over tone sweeps when both exist (D78)."""
+    return str(asset.get("source")) == "synthesised" or str(
+        asset.get("speaker_id")
+    ) == "synthetic"
+
+
 def _items(document: dict[str, Any], key: str) -> list[dict[str, Any]]:
     value = document.get(key)
     if not isinstance(value, list):
@@ -433,7 +440,11 @@ class PackData:
             return None
         ranked = sorted(
             assets,
-            key=lambda asset: (-counts[str(asset.get("tone5"))], str(asset["id"])),
+            key=lambda asset: (
+                _is_synthetic_audio(asset),
+                -counts[str(asset.get("tone5"))],
+                str(asset["id"]),
+            ),
         )
         return str(ranked[0]["id"])
 
@@ -735,9 +746,10 @@ def _orientation_activities(pack: PackData) -> list[dict[str, Any]]:
     first_skill = skills[0] if skills else ""
     second_skill = skills[1] if len(skills) > 1 else first_skill
     tone_name = first_skill.rsplit(":", 1)[-1]
-    matching_audio = [
-        asset for asset in audio if str(asset.get("tone5")) == tone_name
-    ]
+    matching_audio = sorted(
+        (asset for asset in audio if str(asset.get("tone5")) == tone_name),
+        key=lambda asset: (_is_synthetic_audio(asset), str(asset["id"])),
+    )
     audio_id = str((matching_audio or audio)[0]["id"]) if audio else None
     contrasts = sorted(pack.contrast_by_id)
     contrast_id = contrasts[0] if contrasts else None

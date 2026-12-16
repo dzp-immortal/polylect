@@ -81,6 +81,7 @@ cargo test --workspace
 - 录音不出设备：无上传路径、无遥测、无崩溃上报。
 - 生成数据来自 NGLI 等来源；参考语料不随仓库分发。
 - Android 只申请麦克风权限；没有网络权限，也没有遥测或崩溃上报。
+- 外部 WenetSpeech-Wu 语料按 D78 留在仓库外（如 `POLYLECT_CORPUS`）；只有书面许可、同意书依据和 `--redistributable` 齐全时，才由 `scripts/wenet_corpus.py` 筛出上海话子集并复制选中片段到 `packs/shanghainese/data/audio/`。仓库不包含 8,000 小时原始语料。
 
 ## 许可证
 

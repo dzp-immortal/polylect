@@ -73,11 +73,14 @@ generated_by: scripts/audio_manifest.py
 schema_version: 1
 summary:
   demo_items: 0
+  human_speakers: 0
   hvpt_items: 0
-  speakers: 1
+  speakers: 0
+  synthetic_assets: 5
   tone_sweeps: 5
   waivers:
   - asset: hvpt
     effect: 音段对立与 HVPT 标记为「音段未测」，不阻塞调型闭环。
-    reason: 0.0.0 没有真人音段素材：主数据集不可下载（WenetSpeech-Wu），YuBao 需登录，自录尚未进行。仅用合成调型哨。
-    remedy: 按 D48 自录或社区录音，每段记录许可与同意书；达到 5 个说话人后由 audio_manifest.py --check 放行。
+    reason: 当前快照尚未落地经许可核验与筛选的真人音段素材（WenetSpeech-Wu 主数据集接入见 D78/T36–T37）。仅用合成调型哨。
+    remedy: 取得 WenetSpeech-Wu 主数据集并保留许可证据后运行 scripts/wenet_corpus.py 生成经筛选的真人资产；达到每项至少
+      5 个说话人后由 audio_manifest.py --check 放行。

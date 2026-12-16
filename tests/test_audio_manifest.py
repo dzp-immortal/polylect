@@ -110,6 +110,79 @@ class HvptCountTest(unittest.TestCase):
         self.assertTrue(validate(document, {"w0001"}))
 
 
+class SummaryAndCorpusTest(unittest.TestCase):
+    def test_synthetic_summary_separates_human_and_synthetic(self) -> None:
+        document = build_synthetic(ALL_TONES)
+        summary = document["summary"]
+        self.assertEqual(summary["speakers"], 0)
+        self.assertEqual(summary["human_speakers"], 0)
+        self.assertEqual(summary["synthetic_assets"], len(document["assets"]))
+        self.assertEqual(summary["tone_sweeps"], len(document["assets"]))
+
+    def test_synthetic_hvpt_is_rejected(self) -> None:
+        document = _document(
+            [_asset(kind="hvpt", source="synthesised", speaker_id="synthetic")],
+            speakers=1,
+            hvpt_items=1,
+        )
+        errors = validate(document, {"w0001"})
+        self.assertTrue(any("synthetic" in error for error in errors), errors)
+
+    def test_corpus_asset_requires_provenance_and_valid_split(self) -> None:
+        corpus_asset = _asset(
+            kind="hvpt",
+            source="wenetspeech-wu",
+            speaker_id="wsw-test",
+            variety="上海",
+            split="train",
+            license_evidence="licence.pdf",
+            consent=True,
+            sha256="a" * 64,
+            duration_ms=500,
+        )
+        document = _document([corpus_asset], speakers=1, hvpt_items=1)
+        errors = validate(document, {"w0001"})
+        # Only the per-item/human speaker quota is missing; provenance is complete.
+        self.assertFalse(any("license_evidence" in error for error in errors), errors)
+        corpus_asset["split"] = "invalid"
+        errors = validate(document, {"w0001"})
+        self.assertTrue(any("split must be" in error for error in errors), errors)
+
+    def test_speaker_cannot_span_splits(self) -> None:
+        assets = [
+            _asset(
+                kind="hvpt",
+                id=f"aud-w0001-hvpt-s{index:02d}",
+                speaker_id=f"s{index:02d}",
+                source="wenetspeech-wu",
+                variety="上海",
+                split="train",
+                license_evidence="licence.pdf",
+                consent=True,
+                sha256="a" * 64,
+                duration_ms=500,
+            )
+            for index in range(5)
+        ]
+        assets.append(
+            _asset(
+                kind="hvpt",
+                id="aud-w0001-hvpt-s00-test",
+                speaker_id="s00",
+                source="wenetspeech-wu",
+                variety="上海",
+                split="test",
+                license_evidence="licence.pdf",
+                consent=True,
+                sha256="a" * 64,
+                duration_ms=500,
+            )
+        )
+        document = _document(assets, speakers=5, hvpt_items=6)
+        errors = validate(document, {"w0001"})
+        self.assertTrue(any("multiple splits" in error for error in errors), errors)
+
+
 class FallbackTest(unittest.TestCase):
     def test_synthetic_document_declares_the_waiver(self) -> None:
         document = build_synthetic([("w0001", "YinPing"), ("w0002", "YinQu")])
